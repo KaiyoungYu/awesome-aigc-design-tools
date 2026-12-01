@@ -1,0 +1,10 @@
+name: SpaceDesign
+url: https://spacedesign.art/
+type: single-tool
+category: create
+blurb: macOS app that gathers design assets and styles, then uses local agents to recreate prototypes and write PRDs.
+pricing: 素材库免费（新建设计与 PRD 各体验 1 次）；Pro 买断早鸟 ¥99（至 2026-12-15），之后 ¥199，后续版本免费更新
+reason: 把灵感素材、风格提取、原型复刻和需求文档收在本机一处，并可接入 Claude Code、Codex、Cursor、豆包工作等本地 Agent 出稿。
+notes: 仅 macOS 14+（Apple 芯片与 Intel）。应用暂未公证。数据默认存在本地「文稿/SpaceDesign」，仅在自备 API Key 生成或手动推送飞书时联网。Pro 激活码绑定 1 台 Mac。作者 空格.space（@kongge_space）。安装包与反馈 https://github.com/SpaceZephyr/space-design-releases。旧域名 design.konge.space 为同一产品。
+status: published
+updated: "2026-12-01"

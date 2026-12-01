@@ -27,6 +27,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费
   > 注意：ReactBits Creative Tools 的独立产品；不是完整 DAW 或自动配乐产品。
 
+- [SpaceDesign](https://spacedesign.art/) — macOS app that gathers design assets and styles, then uses local agents to recreate prototypes and write PRDs.
+  > 推荐理由：把灵感素材、风格提取、原型复刻和需求文档收在本机一处，并可接入 Claude Code、Codex、Cursor、豆包工作等本地 Agent 出稿。
+  > Pricing: 素材库免费（新建设计与 PRD 各体验 1 次）；Pro 买断早鸟 ¥99（至 2026-12-15），之后 ¥199，后续版本免费更新
+  > 注意：仅 macOS 14+（Apple 芯片与 Intel）。应用暂未公证。数据默认存在本地「文稿/SpaceDesign」，仅在自备 API Key 生成或手动推送飞书时联网。Pro 激活码绑定 1 台 Mac。作者 空格.space（@kongge_space）。安装包与反馈 https://github.com/SpaceZephyr/space-design-releases。旧域名 design.konge.space 为同一产品。
+
 - [Texture Lab](https://reactbits.dev/tools/texture-lab) — Style photos, videos or camera input with 160 one-click looks and 75+ stackable animated effects, then export image, video, GIF or a shareable style.
   > 推荐理由：把 ASCII、半调、故障、玻璃等风格素材制作做成可叠加的实时编辑器，不只展示组件而是能直接产出图片/视频/GIF，做不同质感视觉很省事。
   > Stack: React, WebGL · Pricing: 免费
