@@ -120,6 +120,11 @@ Collect great AIGC powered ui ux design tools.
 
 ## Motion
 
+- [60fps](https://60fps.design/) — Curated library of real app interaction shots you can slow-play, copy as prompts, and hand to AI agents via MCP.
+  > 推荐理由：从 499 款一流 App 里收录约 2150 条真实交互动效，播放器可慢放到 0.25x 看细节，shot 页可直接 Copy prompt；另有独立 MCP，能把动效拆解和按时序生成的 SwiftUI 交给 Cursor/Claude。适合做动效研究和给 AI 代理真实参考，而不是凭感觉猜时长。
+  > Pricing: 可免费浏览；PRO $15/月或 $150/年（筛选、storyboard、snippets 等）；MCP 另购 $29/月或 $69/季
+  > 注意：MCP 为独立订阅，不包含在 2026-09-12 之后购买的 PRO 里。此前购买的 PRO key 在订阅有效期内仍可用于 MCP。描述与动效拆解由模型读视频生成，官网提醒需自行核对。
+
 - [Motion Reference](https://motion-reference.takayustudio.jp/) — Takayu Studio's motion and easing dictionary — look up feel by name, speed, and easing, then copy CSS, AE recipes, and minimal code.
   > 推荐理由：把大量动画缓动按名称/速度/手感拆开查，可直接拷 CSS 缓动值、AE 配方和最小实现；告别凭玄学调参。作者 Takayu（takayustudio.jp）。
   > Stack: CSS, After Effects · Pricing: 免费
