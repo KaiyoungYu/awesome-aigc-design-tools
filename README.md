@@ -150,6 +150,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费浏览
   > 注意：目录本身不是 MCP 服务；MCP/agent 是站内收录的一类资源。designeer.org 为相关内容域。
 
+- [UI Style Guides](https://aresluna.org/ui-style-guides/) — A curated archive of historic UI style guides and interface guidelines, from the early 1980s to today, with PDFs and cleaned-up website mirrors.
+  > 推荐理由：把从 1980 年代初至今的界面规范收成一座可查的档案馆，截至 2026-11-26 已有 86 份 style guide；按主题和年代分组，附 PDF、Internet Archive 阅读器和作者整理过的网站镜像，还可打包下载。设计师 Marcin Wichary（Aresluna）整理，适合查原始 HIG、对照各时代设计语言，而不是只看二手截图。
+  > Pricing: 免费
+  > 注意：正文与策展未使用生成式 AI；仅在格式转换和破解专有格式以恢复文档时用到了一些 AI 技术。发布于 2026-11-25，页面标注更新于 2026-11-26。打包下载：https://aresluna.org/ui-style-guides/ui-style-guides.zip（压缩包还含页面未列出的少量杂项）。
+
 ## Learn
 
 - [KurTips (Kurt Wei)](https://kurtwei.com/) — Blender tutorial brand and personal site by Kurt Wei, a former product engineer turned 3D artist and educator.
