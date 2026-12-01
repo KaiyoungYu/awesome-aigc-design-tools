@@ -88,6 +88,11 @@ Collect great AIGC powered ui ux design tools.
   > Stack: React, Vue, Figma, MCP · Pricing: Freemium（免费 Stroke Rounded MIT；Pro 多风格按席位）
   > 注意：X @huge_icons；仓 github.com/hugeicons/hugeicons。Pro 不可作为可下载模板/开源包再分发。
 
+- [Ingot UI](https://ingotui.com/) — Nine dashboard design systems in Figma and matching React + Tailwind code, with an MCP server so AI agents can build the screens.
+  > 推荐理由：9 套来自真实后台产品的设计系统，Figma 约 2724 个组件、其中 2708 个有对齐的 React 19 + Tailwind v4 源码，另有 140 个页面模板；可拷图层、用 CLI 或 MCP 让 Cursor/Claude 按同一套 token 出屏。免费 Loopo 可先试，商用需 Pro 或 Lifetime。
+  > Stack: React, Tailwind CSS v4, Figma · Pricing: Loopo 免费（仅个人非商用；30 个代码组件、15 个模板、16395 个描边图标，MCP 每日 50 次）；Pro $59/年；Lifetime $99 买断（付费方案 7 天可退）
+  > 注意：免费版不可用于付费产品或客户项目。不可转售或再分发组件库本身。套件页按发版计数为 Figma 2724 / 代码 2708；定价页表格仍写 Figma 2694+。
+
 - [Liquid Glass](https://liquid-glass.glassapp.dev/) — WebGPU React/web/Electron glass surfaces and controls with live physical refraction (Clear/Regular, light/dark)—far beyond CSS blur.
   > 推荐理由：WebGPU 实时物理折射的玻璃材质，拖动时背景像凸透镜扭曲，质感吊打普通 CSS blur；Scene/Surface/Button/Toolbar/Tabs/Menu/Slider 等一整套可落地控件，演示站手感很顶。
   > Stack: React, WebGPU, TypeScript · Pricing: 免费 / 开源（MIT；npm `@glass-sdk/liquid-glass` ~0.0.2）

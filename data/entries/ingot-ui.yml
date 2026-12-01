@@ -1,0 +1,14 @@
+name: Ingot UI
+url: https://ingotui.com/
+type: single-tool
+category: components
+blurb: Nine dashboard design systems in Figma and matching React + Tailwind code, with an MCP server so AI agents can build the screens.
+stack:
+  - React
+  - Tailwind CSS v4
+  - Figma
+pricing: Loopo 免费（仅个人非商用；30 个代码组件、15 个模板、16395 个描边图标，MCP 每日 50 次）；Pro $59/年；Lifetime $99 买断（付费方案 7 天可退）
+reason: 9 套来自真实后台产品的设计系统，Figma 约 2724 个组件、其中 2708 个有对齐的 React 19 + Tailwind v4 源码，另有 140 个页面模板；可拷图层、用 CLI 或 MCP 让 Cursor/Claude 按同一套 token 出屏。免费 Loopo 可先试，商用需 Pro 或 Lifetime。
+notes: 免费版不可用于付费产品或客户项目。不可转售或再分发组件库本身。套件页按发版计数为 Figma 2724 / 代码 2708；定价页表格仍写 Figma 2694+。
+status: published
+updated: "2026-12-01"
