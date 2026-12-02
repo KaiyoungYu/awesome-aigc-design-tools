@@ -150,6 +150,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费浏览
   > 注意：目录本身不是 MCP 服务；MCP/agent 是站内收录的一类资源。designeer.org 为相关内容域。
 
+- [Topinspo](https://topinspo.design) — Design inspiration gallery curated by Ian, with a short tools list, GitHub skills for AI agents, and 105 visual design terms with interactive before/after examples you can turn into prompts.
+  > 推荐理由：Ian 策展的设计灵感画廊，并配有 Design Vocabulary：官方写明 105 条视觉设计术语，带交互式 Before/After，以及可直接给 AI 的 prompt，能把「说不清哪里不对」转成可执行指令，和只做作品集陈列的灵感站互补。
+  > Pricing: 免费浏览
+  > 注意：收录首页 https://topinspo.design，不要用带 ?feel=new 的分页。词汇页规范 URL 是 https://topinspo.design/vocabulary；?feel=new 只按最新 addedAt 日期筛选词条（源码中 2026-12-02 为 5 条）。Design Components / Design Prompts 导航标注 Coming soon。站点无定价页或许可证页；侧栏推广的 Design Engineer Notes 课程在 denotes.dev，不是本站定价。源码中画廊 latest 为 562 条，工具清单 80 个，Skills 88 个（starsCheckedAt: 2026-11-18）；这些是前端数据计数，站点未在对外文案中公布画廊或工具总数。作者在站内自称产品设计师 Ian（ianneo.xyz），并展示 Dribbble 10k+ followers、GitHub 10k+ stars、Twitter 10k+ followers。robots.txt Content-Signal: search=yes, ai-train=no, use=reference。
+
 ## Learn
 
 - [KurTips (Kurt Wei)](https://kurtwei.com/) — Blender tutorial brand and personal site by Kurt Wei, a former product engineer turned 3D artist and educator.
