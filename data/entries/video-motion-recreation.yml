@@ -1,0 +1,9 @@
+name: 视频动作拆解复刻
+type: prompt
+category: skill
+blurb: A prompt that has an agent extract video frames, analyze motion and easing, then recreate the sequence in HTML and CSS until the frames match.
+prompt: |
+  我传给你一段视频。用 ffmpeg 每隔几毫秒提取一帧，然后按顺序查看。告诉我什么在动、每个动作持续多久、用了什么加速度曲线、每个元素按什么顺序进场。然后用 HTML 和 CSS 重新做出来，再把你的帧和原视频的帧逐一对比，改到看不出差别为止。
+reason: 把参考视频拆成可度量的动作、时长和缓动，再在 HTML/CSS 里复刻并对帧，适合学动效和交待给 Agent 做还原。
+status: published
+updated: "2026-12-02"

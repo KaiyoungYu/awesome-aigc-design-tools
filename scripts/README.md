@@ -10,11 +10,11 @@ python3 scripts/generate_readme.py
 
 Requires Python 3 and [PyYAML](https://pypi.org/project/PyYAML/) (`pip install pyyaml`).
 
-Published entries are grouped by category. Each item shows the English blurb and a `推荐理由` line from `reason`. `stack`, `pricing`, and `notes` are included when set.
+Published entries are grouped by category. Each item shows the English blurb and a `推荐理由` line from `reason`. `stack`, `pricing`, and `notes` are included when set. Skill entries also include the full `prompt` in a fenced code block. Newlines in `prompt` are preserved; the generator does not fold that field the way it folds `blurb`, `reason`, and `notes`.
 
 ## Categories
 
-Categories are job/intent based, not packaging. The generator accepts only these seven values. `design-tool`, `toolsite`, and `designer-site` are not valid and are not aliases.
+Categories are job/intent based, not packaging. The generator accepts only these eight values. `design-tool`, `toolsite`, and `designer-site` are not valid and are not aliases.
 
 | `category` | README heading | Intent |
 | --- | --- | --- |
@@ -25,10 +25,13 @@ Categories are job/intent based, not packaging. The generator accepts only these
 | `inspiration` | Inspiration | Portfolios, galleries, and reference sites. 灵感与参考. |
 | `learn` | Learn | Teaching sites and tutorial brands that systematically teach software or creative craft. 教学与课程. |
 | `plugin` | Plugins | Figma, Framer, and Sketch host extensions. 宿主插件. |
+| `skill` | Skills | Curated design prompts for agents and practitioners. 设计类提示词. |
 
 `create` is for making or iterating UI and prototypes. `workspace` is for canvas-first AI workspaces that route generation, tools, assets, and tasks, and is not a UI-specific design product. Pure chat apps and one-shot image sites stay out of both.
 
 `learn` is for teaching hubs and tutorial brands. `inspiration` stays portfolios, galleries, and aesthetic reference — not teaching channels. One-off blog posts and bare docs sites are not `learn`.
+
+`skill` is the eighth category. It is for curated design prompts, not products. `url` is optional. `prompt` is required and non-empty, and the README prints that text in a fenced code block. The name is a markdown link only when `url` is set; a skill with no `url` is skipped by the duplicate-url check.
 
 A collection expands to individual entries. Showcase sites are usually not entries unless they are inspiration sources.
 
@@ -37,13 +40,14 @@ A collection expands to individual entries. Showcase sites are usually not entri
 | Field | Required | Notes |
 | --- | --- | --- |
 | `name` | yes | Display name |
-| `url` | yes | Canonical `https` URL |
-| `type` | yes | `single-tool`, `component`, or `collection`. `single-tool` is a single-purpose product (单一目的的产品). |
-| `category` | yes | `create`, `workspace`, `components`, `motion`, `inspiration`, `learn`, or `plugin` |
+| `url` | yes, except `skill` | Canonical `https` URL. Required for every category other than `skill`, and must be `https` whenever it is set. Optional for `skill`: omit it to publish a prompt with no link. A skill with no `url` is not rendered as a markdown link and is skipped by the duplicate-url check. A skill that does set `url` keeps the usual link rendering and uniqueness rules. |
+| `type` | yes | `single-tool`, `component`, `collection`, or `prompt`. `single-tool` is a single-purpose product (单一目的的产品). `prompt` is a reusable prompt. |
+| `category` | yes | `create`, `workspace`, `components`, `motion`, `inspiration`, `learn`, `plugin`, or `skill` |
 | `blurb` | yes | Short English one-liner |
 | `stack` | no | List of strings |
 | `pricing` | no | Short note |
 | `reason` | yes | Recommendation reason (Chinese or English) |
 | `notes` | no | Risks or caveats |
+| `prompt` | required for `skill` | Full prompt text. Required and non-empty when `category` is `skill`. Not allowed on other categories. Newlines are preserved. |
 | `status` | yes | `published` |
 | `updated` | yes | ISO date (`YYYY-MM-DD`) |
