@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ENTRIES_DIR = ROOT / "data" / "entries"
 README_PATH = ROOT / "README.md"
 
-TYPES = {"single-tool", "component", "collection"}
+TYPES = {"single-tool", "component", "collection", "prompt"}
 CATEGORIES = (
     "create",
     "workspace",
@@ -26,6 +26,7 @@ CATEGORIES = (
     "inspiration",
     "learn",
     "plugin",
+    "skill",
 )
 CATEGORY_TITLES = {
     "create": "Create",
@@ -35,6 +36,7 @@ CATEGORY_TITLES = {
     "inspiration": "Inspiration",
     "learn": "Learn",
     "plugin": "Plugins",
+    "skill": "Skills",
 }
 REQUIRED = (
     "name",
@@ -72,7 +74,12 @@ def load_entries() -> list[dict]:
         if not isinstance(data, dict):
             fail(f"{path.name}: expected a mapping")
 
-        missing = [key for key in REQUIRED if not as_text(data.get(key))]
+        missing = []
+        for key in REQUIRED:
+            if key == "url" and data.get("category") == "skill":
+                continue
+            if not as_text(data.get(key)):
+                missing.append(key)
         if missing:
             fail(f"{path.name}: missing {', '.join(missing)}")
 
@@ -83,9 +90,18 @@ def load_entries() -> list[dict]:
         if data["status"] != "published":
             fail(f"{path.name}: status must be 'published'")
 
-        url = as_text(data["url"])
-        if not url.startswith("https://"):
+        url = as_text(data.get("url"))
+        if url and not url.startswith("https://"):
             fail(f"{path.name}: url must be an https URL")
+
+        if data["category"] == "skill":
+            prompt = data.get("prompt")
+            if not isinstance(prompt, str) or not prompt.strip():
+                fail(f"{path.name}: prompt is required for skill entries and must be a non-empty string")
+        elif "prompt" in data:
+            fail(f"{path.name}: prompt is only allowed on skill entries")
+        else:
+            prompt = ""
 
         updated = data["updated"]
         if isinstance(updated, dt.date):
@@ -107,10 +123,11 @@ def load_entries() -> list[dict]:
         name_key = name.casefold()
         if name_key in seen_names:
             fail(f"{path.name}: duplicate name {name!r} (also in {seen_names[name_key]})")
-        if url in seen_urls:
-            fail(f"{path.name}: duplicate url {url} (also in {seen_urls[url]})")
+        if url:
+            if url in seen_urls:
+                fail(f"{path.name}: duplicate url {url} (also in {seen_urls[url]})")
+            seen_urls[url] = path.name
         seen_names[name_key] = path.name
-        seen_urls[url] = path.name
 
         notes = data.get("notes")
         if notes is not None and not isinstance(notes, str):
@@ -131,12 +148,32 @@ def load_entries() -> list[dict]:
                 "pricing": as_text(pricing),
                 "reason": " ".join(as_text(data["reason"]).split()),
                 "notes": " ".join(as_text(notes).split()),
+                # Keep prompt newlines. Do not fold whitespace the way blurb/reason/notes are.
+                "prompt": prompt,
                 "status": "published",
                 "updated": updated,
             }
         )
 
     return entries
+
+
+def fence_for(prompt: str) -> str:
+    longest = 0
+    for line in prompt.splitlines():
+        stripped = line.strip()
+        if stripped and set(stripped) == {"`"}:
+            longest = max(longest, len(stripped))
+    return "`" * max(3, longest + 1)
+
+
+def prompt_block(prompt: str) -> list[str]:
+    fence = fence_for(prompt)
+    block = ["", f"  {fence}"]
+    for line in prompt.splitlines():
+        block.append(f"  {line}" if line else "")
+    block.append(f"  {fence}")
+    return block
 
 
 def render(entries: list[dict]) -> str:
@@ -159,7 +196,10 @@ def render(entries: list[dict]) -> str:
         lines.append(f"## {CATEGORY_TITLES[category]}")
         lines.append("")
         for entry in items:
-            lines.append(f"- [{entry['name']}]({entry['url']}) — {entry['blurb']}")
+            if entry["url"]:
+                lines.append(f"- [{entry['name']}]({entry['url']}) — {entry['blurb']}")
+            else:
+                lines.append(f"- {entry['name']} — {entry['blurb']}")
             lines.append(f"  > 推荐理由：{entry['reason']}")
             meta: list[str] = []
             if entry["stack"]:
@@ -170,6 +210,8 @@ def render(entries: list[dict]) -> str:
                 lines.append("  > " + " · ".join(meta))
             if entry["notes"]:
                 lines.append(f"  > 注意：{entry['notes']}")
+            if entry["prompt"]:
+                lines.extend(prompt_block(entry["prompt"]))
             lines.append("")
 
     return "\n".join(lines).rstrip() + "\n"

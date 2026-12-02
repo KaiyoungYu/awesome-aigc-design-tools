@@ -166,3 +166,12 @@ Collect great AIGC powered ui ux design tools.
   > 推荐理由：这是一个做成「小灶 OS」桌面/手机系统界面的个人站，品牌定位是面向职场人群的 AI 实战内容品牌，技巧教程、上线案例和各平台入口都放在这个界面里，适合当实战教学入口来查，而不是一个可安装的 UI 组件库。
   > Pricing: 免费
   > 注意：站点自称面向职场人群的 AI 实战内容品牌；本身不是 UI/UX 工具。终端公开数据：全网粉丝 50,000+，精选实战教程 10+，同步更新平台 5 个。Safari「上线效果」列出 23 个案例标题，说明是从本地 Claude Fable / Claude Design 工程提取。团队名片为大师、红豆、Jadon7。桌面版 https://dsxzai.com/小灶 OS · 电脑版.html，手机会跳到手机版。
+
+## Skills
+
+- 视频动作拆解复刻 — A prompt that has an agent extract video frames, analyze motion and easing, then recreate the sequence in HTML and CSS until the frames match.
+  > 推荐理由：把参考视频拆成可度量的动作、时长和缓动，再在 HTML/CSS 里复刻并对帧，适合学动效和交待给 Agent 做还原。
+
+  ```
+  我传给你一段视频。用 ffmpeg 每隔几毫秒提取一帧，然后按顺序查看。告诉我什么在动、每个动作持续多久、用了什么加速度曲线、每个元素按什么顺序进场。然后用 HTML 和 CSS 重新做出来，再把你的帧和原视频的帧逐一对比，改到看不出差别为止。
+  ```
