@@ -161,3 +161,8 @@ Collect great AIGC powered ui ux design tools.
   > 推荐理由：把从 1980 年代初至今的界面规范收成一座可查的档案馆，截至 2026-11-26 已有 86 份 style guide；按主题和年代分组，附 PDF、Internet Archive 阅读器和作者整理过的网站镜像，还可打包下载。设计师 Marcin Wichary（Aresluna）整理，适合查原始 HIG、对照各时代设计语言，而不是只看二手截图。
   > Pricing: 免费
   > 注意：正文与策展未使用生成式 AI；仅在格式转换和破解专有格式以恢复文档时用到了一些 AI 技术。发布于 2026-11-25，页面标注更新于 2026-11-26。打包下载：https://aresluna.org/ui-style-guides/ui-style-guides.zip（压缩包还含页面未列出的少量杂项）。
+
+- [大师的AI小灶](https://dsxzai.com/) — A desktop-OS-styled personal site for an AI how-to brand aimed at working professionals, with tutorials, interactive cases, and links out to the team's social channels.
+  > 推荐理由：这是一个做成「小灶 OS」桌面/手机系统界面的个人站，品牌定位是面向职场人群的 AI 实战内容品牌，技巧教程、上线案例和各平台入口都放在这个界面里，适合当实战教学入口来查，而不是一个可安装的 UI 组件库。
+  > Pricing: 免费
+  > 注意：站点自称面向职场人群的 AI 实战内容品牌；本身不是 UI/UX 工具。终端公开数据：全网粉丝 50,000+，精选实战教程 10+，同步更新平台 5 个。Safari「上线效果」列出 23 个案例标题，说明是从本地 Claude Fable / Claude Design 工程提取。团队名片为大师、红豆、Jadon7。桌面版 https://dsxzai.com/小灶 OS · 电脑版.html，手机会跳到手机版。
