@@ -155,6 +155,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费浏览
   > 注意：收录首页 https://topinspo.design，不要用带 ?feel=new 的分页。词汇页规范 URL 是 https://topinspo.design/vocabulary；?feel=new 只按最新 addedAt 日期筛选词条（源码中 2026-12-02 为 5 条）。Design Components / Design Prompts 导航标注 Coming soon。站点无定价页或许可证页；侧栏推广的 Design Engineer Notes 课程在 denotes.dev，不是本站定价。源码中画廊 latest 为 562 条，工具清单 80 个，Skills 88 个（starsCheckedAt: 2026-11-18）；这些是前端数据计数，站点未在对外文案中公布画廊或工具总数。作者在站内自称产品设计师 Ian（ianneo.xyz），并展示 Dribbble 10k+ followers、GitHub 10k+ stars、Twitter 10k+ followers。robots.txt Content-Signal: search=yes, ai-train=no, use=reference。
 
+- [Zachary Zhang](https://zacharyzhang.com/) — Personal homepage of AI founder Zachary Zhang (張揚), with a resume, a product index, a photography portfolio, and a short blog on AI engineering and interface craft.
+  > 推荐理由：这是 Zachary Zhang（页脚写作張揚）的个人主页，不是设计工具，也不是系统化教学品牌。首页是从协议到产品的 Agent / 桌面与组件项目索引，简历写明做产品定义和 UI/UX，博客里有可复制的前端设计规范和动效帖；作品集则是纽约摄影和翻唱，不是 UI 画廊。按 Inspiration 里的个人作品集站来收，链到首页。
+  > Pricing: 免费
+  > 注意：站点可免费访问，未见定价页或付费墙；页脚版权 © 2026 by Zachary Zhang。站内无“最后更新”字段，博客最新一篇标注 2026-12-01。官方英文名 Zachary Zhang，中文名張揚来自页脚 “BUILT REAL 張揚 MADE INTENTIONAL”，不要从域名猜测。自称 AI founder · Product & technology lead，现居纽约。页脚社交：LinkedIn / X @ZacharyZhang / Instagram / GitHub Raiden-MeixElysia / 小红书 / YouTube；邮箱 yang@zacharyzhang.com。作者给出的项目数字仅作背景、不是本站指标：Ely GPUI 1,272 个组件、43 章画廊、MIT；Mujica UI 100 个组件、MIT；8bit UI 500 个像素风组件、22 个类别；OmarchyCN 自称上线两天近一万次系统下载。博客目前列出 5 篇。本身不是 UI/UX 工具；若要收可落地组件库，应另开 Ely GPUI / Mujica UI / 8bit UI，不要和本条做成 collection。
+
 ## Learn
 
 - [KurTips (Kurt Wei)](https://kurtwei.com/) — Blender tutorial brand and personal site by Kurt Wei, a former product engineer turned 3D artist and educator.
