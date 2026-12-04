@@ -14,6 +14,11 @@ Collect great AIGC powered ui ux design tools.
   > Stack: React · Pricing: 免费
   > 注意：ReactBits Creative Tools 的独立产品，正式名称是 Center Stage（不是 Center Satge）。
 
+- [MotionSites Studio](https://studio.motionsites.ai) — AI website agent that restyles a MotionSites design with your brand, copy, images, and video, then lets you download the finished site code.
+  > 推荐理由：同一团队在提示词库之外做的浏览器 AI 建站代理：选定 MotionSites 设计后，用 AI 改品牌、文案和媒体，再下载完整代码，适合不想自己把提示词贴进 Cursor / Claude 的人。
+  > Pricing: 2026-12-04 定价页仍显示 Black Friday 49% off；当前月付 Starter $25、Plus $49、Pro $99（划线价 $49/$89/$149）；年付 $250/$490/$990。不含托管和域名。促销结束后价格可能变化。
+  > 注意：与 https://motionsites.ai 是同一团队的两个产品，应分开收录，不要合并。套餐中的 Background Studio access 不是库里已有的 ReactBits Background Studio（https://reactbits.dev/tools/background-studio）。官方 FAQ 写明不托管站点、不配置域名；你下载代码并自行托管，网站归你所有。
+
 - [Onlook](https://onlook.com/) — The Cursor for Designers
   > 推荐理由：定位清晰的「设计师版 Cursor」，把 AI 直接嵌进设计制作流程。
 
@@ -123,6 +128,13 @@ Collect great AIGC powered ui ux design tools.
   > Stack: SVG, React, Figma · Pricing: 免费（Remix Icon License，可商用）
   > 注意：X @remixdesigner；仓 github.com/Remix-Design/RemixIcon；亦有 @remixicon/react。
 
+## Fonts
+
+- [Fontshare](https://fontshare.com) — Free font service from the Indian Type Foundry, offering quality families for personal and commercial use.
+  > 推荐理由：ITF 出品的高质量免费字体库，可商用，适合做站点与界面的字体选型和自托管。注意这不是 AIGC 工具，和 Anyway.Fonts（本机字体预览）不是同一类产品。
+  > Pricing: 免费（个人与商用；请按家族查看 EULA）
+  > 注意：官方公开 API https://api.fontshare.com/v2/fonts 在 2026-12-04 列出 100 个家族；按 API styles 数组合计为 926 个 styles（非官网对外宣传数字）。64 个为 ITF Free Font License（闭源，不可修改或再分发字体文件，第三方需自行从 Fontshare 下载），36 个为 SIL OFL。许可页：https://www.fontshare.com/licenses/ffs-ffl
+
 ## Motion
 
 - [60fps](https://60fps.design/) — Curated library of real app interaction shots you can slow-play, copy as prompts, and hand to AI agents via MCP.
@@ -145,10 +157,25 @@ Collect great AIGC powered ui ux design tools.
 
 ## Inspiration
 
+- [CTA.gallery](https://cta.gallery) — Curated gallery of call-to-action designs — buttons, forms, pricing modules, signup sections, and more — for conversion-focused inspiration.
+  > 推荐理由：专门收集网站 CTA 的灵感图库，覆盖按钮、定价模块、注册表单、弹窗等转化组件，做落地页或营销页时很适合对照参考。
+  > Pricing: 免费浏览；可投稿
+  > 注意：官网未公布作品总数。2026-12-04 的 sitemap 中有 523 个 /cta/{slug} 详情页，这是 sitemap 计数，不是官方宣传数字。规范 URL 用 https://cta.gallery（会跳到 www）。创始人 Salim Lunat 在 About 页写过受到 footer.design 启发，但本条与 Footer 仍是两个独立站点，不要合并。
+
 - [Designeer](https://designeer.xyz/) — Hand-curated catalogue of design inspiration, UI/motion resources, tools, and portfolios for designers and developers.
   > 推荐理由：手挑的设计工程师向目录——灵感站、UI/动效/字体资源、工具与作品集（数百条量级），缺灵感时翻一圈很管用；站内也收录 Agents/MCP 相关工具。
   > Pricing: 免费浏览
   > 注意：目录本身不是 MCP 服务；MCP/agent 是站内收录的一类资源。designeer.org 为相关内容域。
+
+- [Footer](https://www.footer.design) — Curated gallery of website footer inspiration, sortable by type and style.
+  > 推荐理由：专门收集网站页脚的灵感图库，可按类型和风格筛选，做站点收尾或对照页脚结构时很直接。
+  > Pricing: 免费浏览
+  > 注意：官方品牌名是 Footer；首页 H1 也写过 Footer Design。官网未公布作品总数。2026-12-04 的 sitemap 中有 776 个 /sites/{slug} 页面，这是 sitemap 计数，不是官方宣传数字。https://footer.design 会跳到 www。Info 页：https://www.footer.design/info。与 CTA.gallery 相关但相互独立，不要合并。
+
+- [MotionSites](https://motionsites.ai) — Library of 1,000+ cinematic website templates, 3D sites, and video backgrounds delivered as prompts you copy into AI coding tools.
+  > 推荐理由：面向 Lovable、Cursor、Claude、v0 等 AI 编程工具的电影感 3D 网站提示词和图库，复制即可生成整站起点，和只做静态灵感收藏的站点互补。
+  > Pricing: 2026-12-04 的 /unlimited 仍显示 50% off；当前 3 个月 $129（每天 3 次复制的公平使用）、年付 $279、终身 $399（划线价 $759）。另有 2/5/10 次下载的 prompt packs，页面默认显示 $49。促销结束后价格可能变化。
+  > 注意：官方对外口径是 1,000+ templates / 3D sites / video backgrounds（首页 meta，2026-12-04），不要写未核对的精确目录总数。与 MotionSites Studio（https://studio.motionsites.ai）是同一团队的两个产品：本条是复制到外部工具使用的提示词库，Studio 是浏览器里代为改站并导出代码的 AI 代理，应分开收录，不要合并，也不要做成 skill 或 collection。Yearly 和 Lifetime 含 $10 Studio credits。运营者在页脚写明为 Viktor Oddy, sole trader。
 
 - [Topinspo](https://topinspo.design) — Design inspiration gallery curated by Ian, with a short tools list, GitHub skills for AI agents, and 105 visual design terms with interactive before/after examples you can turn into prompts.
   > 推荐理由：Ian 策展的设计灵感画廊，并配有 Design Vocabulary：官方写明 105 条视觉设计术语，带交互式 Before/After，以及可直接给 AI 的 prompt，能把「说不清哪里不对」转成可执行指令，和只做作品集陈列的灵感站互补。
@@ -161,6 +188,11 @@ Collect great AIGC powered ui ux design tools.
   > 注意：站点可免费访问，未见定价页或付费墙；页脚版权 © 2026 by Zachary Zhang。站内无“最后更新”字段，博客最新一篇标注 2026-12-01。官方英文名 Zachary Zhang，中文名張揚来自页脚 “BUILT REAL 張揚 MADE INTENTIONAL”，不要从域名猜测。自称 AI founder · Product & technology lead，现居纽约。页脚社交：LinkedIn / X @ZacharyZhang / Instagram / GitHub Raiden-MeixElysia / 小红书 / YouTube；邮箱 yang@zacharyzhang.com。作者给出的项目数字仅作背景、不是本站指标：Ely GPUI 1,272 个组件、43 章画廊、MIT；Mujica UI 100 个组件、MIT；8bit UI 500 个像素风组件、22 个类别；OmarchyCN 自称上线两天近一万次系统下载。博客目前列出 5 篇。本身不是 UI/UX 工具；若要收可落地组件库，应另开 Ely GPUI / Mujica UI / 8bit UI，不要和本条做成 collection。
 
 ## Learn
+
+- [Codrops](https://tympanus.net/codrops/) — A web design and frontend publication, founded in 2009, with tutorials, demos, case studies, and a curated exhibition of standout websites.
+  > 推荐理由：2009 年起面向网页设计与前端的教程和实验性交互刊物，既有分步教程和可下载 demo，也有精选站点展览，适合对照高质量手写动效与交互，而不是只看 AI 速成案例。
+  > Pricing: 免费浏览；可通过 Patreon 支持
+  > 注意：规范 URL 用 https://tympanus.net/codrops/（站点 canonical；不要用 http）。About 页自称 publication，创办于 2009 年。栏目包括 Creative Hub、Webzibition、Case Studies、Tutorials、Courses、Creative Spotlights、Studio Stories。官网写明 Webzibition 是精选的 over 2,000 standout websites，不要改成未核对的精确总数。许可页：可下载 demo 默认 MIT（另有说明除外）；design freebies 可用于个人或商用，但不可再分发或转售素材本身；文章允许摘录，不可整篇转载。合作课程是第三方课程（带折扣码），不是 Codrops 自身定价。支持入口：https://www.patreon.com/bePatron?u=2516316 。GitHub：https://github.com/codrops。
 
 - [KurTips (Kurt Wei)](https://kurtwei.com/) — Blender tutorial brand and personal site by Kurt Wei, a former product engineer turned 3D artist and educator.
   > 推荐理由：中国影响力最大的 Blender 教学频道之一，官网沉淀课程品牌与路径，审美与完成度高，适合作为 3D 创作学习入口。

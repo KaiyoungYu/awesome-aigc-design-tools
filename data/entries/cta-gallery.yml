@@ -1,0 +1,10 @@
+name: CTA.gallery
+url: https://cta.gallery
+type: single-tool
+category: inspiration
+blurb: Curated gallery of call-to-action designs — buttons, forms, pricing modules, signup sections, and more — for conversion-focused inspiration.
+pricing: 免费浏览；可投稿
+reason: 专门收集网站 CTA 的灵感图库，覆盖按钮、定价模块、注册表单、弹窗等转化组件，做落地页或营销页时很适合对照参考。
+notes: "官网未公布作品总数。2026-12-04 的 sitemap 中有 523 个 /cta/{slug} 详情页，这是 sitemap 计数，不是官方宣传数字。规范 URL 用 https://cta.gallery（会跳到 www）。创始人 Salim Lunat 在 About 页写过受到 footer.design 启发，但本条与 Footer 仍是两个独立站点，不要合并。"
+status: published
+updated: "2026-12-04"

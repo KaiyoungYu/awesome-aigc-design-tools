@@ -14,13 +14,14 @@ Published entries are grouped by category. Each item shows the English blurb and
 
 ## Categories
 
-Categories are job/intent based, not packaging. The generator accepts only these eight values. `design-tool`, `toolsite`, and `designer-site` are not valid and are not aliases.
+Categories are job/intent based, not packaging. The generator accepts only these nine values. `design-tool`, `toolsite`, and `designer-site` are not valid and are not aliases.
 
 | `category` | README heading | Intent |
 | --- | --- | --- |
 | `create` | Create | Products you open to make or iterate UI and prototypes (wireframe, hi-fi, edit). 创作工具. |
 | `workspace` | Workspace | Canvas-first AI workspaces that route generation, tools, assets, and tasks. Not UI-specific design products. 画布工作台. |
 | `components` | Components | Shippable kits or parts for a project or design file. 可交付组件. Static shippable parts belong here. |
+| `font` | Fonts | Type libraries and font services. 字体库与字体服务. |
 | `motion` | Motion | Cursor, scroll, transition, and micro-interaction. 动效与交互. |
 | `inspiration` | Inspiration | Portfolios, galleries, and reference sites. 灵感与参考. |
 | `learn` | Learn | Teaching sites and tutorial brands that systematically teach software or creative craft. 教学与课程. |
@@ -29,9 +30,11 @@ Categories are job/intent based, not packaging. The generator accepts only these
 
 `create` is for making or iterating UI and prototypes. `workspace` is for canvas-first AI workspaces that route generation, tools, assets, and tasks, and is not a UI-specific design product. Pure chat apps and one-shot image sites stay out of both.
 
+`font` is for type libraries and font services you choose or self-host. Font preview and typesetting tools you open to inspect type stay in `create`.
+
 `learn` is for teaching hubs and tutorial brands. `inspiration` stays portfolios, galleries, and aesthetic reference — not teaching channels. One-off blog posts and bare docs sites are not `learn`.
 
-`skill` is the eighth category. It is for curated design prompts, not products. `url` is optional. `prompt` is required and non-empty, and the README prints that text in a fenced code block. The name is a markdown link only when `url` is set; a skill with no `url` is skipped by the duplicate-url check.
+`skill` is the ninth category. It is for curated design prompts, not products. `url` is optional. `prompt` is required and non-empty, and the README prints that text in a fenced code block. The name is a markdown link only when `url` is set; a skill with no `url` is skipped by the duplicate-url check.
 
 A collection expands to individual entries. Showcase sites are usually not entries unless they are inspiration sources.
 
@@ -42,7 +45,7 @@ A collection expands to individual entries. Showcase sites are usually not entri
 | `name` | yes | Display name |
 | `url` | yes, except `skill` | Canonical `https` URL. Required for every category other than `skill`, and must be `https` whenever it is set. Optional for `skill`: omit it to publish a prompt with no link. A skill with no `url` is not rendered as a markdown link and is skipped by the duplicate-url check. A skill that does set `url` keeps the usual link rendering and uniqueness rules. |
 | `type` | yes | `single-tool`, `component`, `collection`, or `prompt`. `single-tool` is a single-purpose product (单一目的的产品). `prompt` is a reusable prompt. |
-| `category` | yes | `create`, `workspace`, `components`, `motion`, `inspiration`, `learn`, `plugin`, or `skill` |
+| `category` | yes | `create`, `workspace`, `components`, `font`, `motion`, `inspiration`, `learn`, `plugin`, or `skill` |
 | `blurb` | yes | Short English one-liner |
 | `stack` | no | List of strings |
 | `pricing` | no | Short note |
