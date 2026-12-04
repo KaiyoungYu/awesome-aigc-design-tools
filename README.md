@@ -189,6 +189,11 @@ Collect great AIGC powered ui ux design tools.
 
 ## Learn
 
+- [Codrops](https://tympanus.net/codrops/) — A web design and frontend publication, founded in 2009, with tutorials, demos, case studies, and a curated exhibition of standout websites.
+  > 推荐理由：2009 年起面向网页设计与前端的教程和实验性交互刊物，既有分步教程和可下载 demo，也有精选站点展览，适合对照高质量手写动效与交互，而不是只看 AI 速成案例。
+  > Pricing: 免费浏览；可通过 Patreon 支持
+  > 注意：规范 URL 用 https://tympanus.net/codrops/（站点 canonical；不要用 http）。About 页自称 publication，创办于 2009 年。栏目包括 Creative Hub、Webzibition、Case Studies、Tutorials、Courses、Creative Spotlights、Studio Stories。官网写明 Webzibition 是精选的 over 2,000 standout websites，不要改成未核对的精确总数。许可页：可下载 demo 默认 MIT（另有说明除外）；design freebies 可用于个人或商用，但不可再分发或转售素材本身；文章允许摘录，不可整篇转载。合作课程是第三方课程（带折扣码），不是 Codrops 自身定价。支持入口：https://www.patreon.com/bePatron?u=2516316 。GitHub：https://github.com/codrops。
+
 - [KurTips (Kurt Wei)](https://kurtwei.com/) — Blender tutorial brand and personal site by Kurt Wei, a former product engineer turned 3D artist and educator.
   > 推荐理由：中国影响力最大的 Blender 教学频道之一，官网沉淀课程品牌与路径，审美与完成度高，适合作为 3D 创作学习入口。
   > Pricing: 免费
