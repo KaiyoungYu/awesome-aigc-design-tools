@@ -1,0 +1,10 @@
+name: MotionSites Studio
+url: https://studio.motionsites.ai
+type: single-tool
+category: create
+blurb: AI website agent that restyles a MotionSites design with your brand, copy, images, and video, then lets you download the finished site code.
+pricing: 2026-12-04 定价页仍显示 Black Friday 49% off；当前月付 Starter $25、Plus $49、Pro $99（划线价 $49/$89/$149）；年付 $250/$490/$990。不含托管和域名。促销结束后价格可能变化。
+reason: 同一团队在提示词库之外做的浏览器 AI 建站代理：选定 MotionSites 设计后，用 AI 改品牌、文案和媒体，再下载完整代码，适合不想自己把提示词贴进 Cursor / Claude 的人。
+notes: "与 https://motionsites.ai 是同一团队的两个产品，应分开收录，不要合并。套餐中的 Background Studio access 不是库里已有的 ReactBits Background Studio（https://reactbits.dev/tools/background-studio）。官方 FAQ 写明不托管站点、不配置域名；你下载代码并自行托管，网站归你所有。"
+status: published
+updated: "2026-12-04"

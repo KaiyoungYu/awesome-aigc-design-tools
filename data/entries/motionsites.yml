@@ -1,0 +1,10 @@
+name: MotionSites
+url: https://motionsites.ai
+type: single-tool
+category: inspiration
+blurb: Library of 1,000+ cinematic website templates, 3D sites, and video backgrounds delivered as prompts you copy into AI coding tools.
+pricing: 2026-12-04 的 /unlimited 仍显示 50% off；当前 3 个月 $129（每天 3 次复制的公平使用）、年付 $279、终身 $399（划线价 $759）。另有 2/5/10 次下载的 prompt packs，页面默认显示 $49。促销结束后价格可能变化。
+reason: 面向 Lovable、Cursor、Claude、v0 等 AI 编程工具的电影感 3D 网站提示词和图库，复制即可生成整站起点，和只做静态灵感收藏的站点互补。
+notes: "官方对外口径是 1,000+ templates / 3D sites / video backgrounds（首页 meta，2026-12-04），不要写未核对的精确目录总数。与 MotionSites Studio（https://studio.motionsites.ai）是同一团队的两个产品：本条是复制到外部工具使用的提示词库，Studio 是浏览器里代为改站并导出代码的 AI 代理，应分开收录，不要合并，也不要做成 skill 或 collection。Yearly 和 Lifetime 含 $10 Studio credits。运营者在页脚写明为 Viktor Oddy, sole trader。"
+status: published
+updated: "2026-12-04"

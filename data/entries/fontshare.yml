@@ -1,0 +1,10 @@
+name: Fontshare
+url: https://fontshare.com
+type: single-tool
+category: font
+blurb: Free font service from the Indian Type Foundry, offering quality families for personal and commercial use.
+pricing: 免费（个人与商用；请按家族查看 EULA）
+reason: ITF 出品的高质量免费字体库，可商用，适合做站点与界面的字体选型和自托管。注意这不是 AIGC 工具，和 Anyway.Fonts（本机字体预览）不是同一类产品。
+notes: "官方公开 API https://api.fontshare.com/v2/fonts 在 2026-12-04 列出 100 个家族；按 API styles 数组合计为 926 个 styles（非官网对外宣传数字）。64 个为 ITF Free Font License（闭源，不可修改或再分发字体文件，第三方需自行从 Fontshare 下载），36 个为 SIL OFL。许可页：https://www.fontshare.com/licenses/ffs-ffl"
+status: published
+updated: "2026-12-04"

@@ -1,0 +1,10 @@
+name: Footer
+url: https://www.footer.design
+type: single-tool
+category: inspiration
+blurb: Curated gallery of website footer inspiration, sortable by type and style.
+pricing: 免费浏览
+reason: 专门收集网站页脚的灵感图库，可按类型和风格筛选，做站点收尾或对照页脚结构时很直接。
+notes: "官方品牌名是 Footer；首页 H1 也写过 Footer Design。官网未公布作品总数。2026-12-04 的 sitemap 中有 776 个 /sites/{slug} 页面，这是 sitemap 计数，不是官方宣传数字。https://footer.design 会跳到 www。Info 页：https://www.footer.design/info。与 CTA.gallery 相关但相互独立，不要合并。"
+status: published
+updated: "2026-12-04"
