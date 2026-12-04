@@ -187,6 +187,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 2026-12-04 的 /unlimited 仍显示 50% off；当前 3 个月 $129（每天 3 次复制的公平使用）、年付 $279、终身 $399（划线价 $759）。另有 2/5/10 次下载的 prompt packs，页面默认显示 $49。促销结束后价格可能变化。
   > 注意：官方对外口径是 1,000+ templates / 3D sites / video backgrounds（首页 meta，2026-12-04），不要写未核对的精确目录总数。与 MotionSites Studio（https://studio.motionsites.ai）是同一团队的两个产品：本条是复制到外部工具使用的提示词库，Studio 是浏览器里代为改站并导出代码的 AI 代理，应分开收录，不要合并，也不要做成 skill 或 collection。Yearly 和 Lifetime 含 $10 Studio credits。运营者在页脚写明为 Viktor Oddy, sole trader。
 
+- [perfolios](https://directoryyy.com) — A hand-picked directory of designer, developer, and studio portfolio sites, filterable by style, for inspiration.
+  > 推荐理由：这是一个精选作品集导航站，按风格收录设计师、开发者和工作室的个人站，适合找灵感时翻看。它不是某一个设计师的个人主页，按 Inspiration 里的灵感目录来收，链到首页。
+  > Pricing: 免费浏览
+  > 注意：官方品牌名是 perfolios，域名是 directoryyy.com；JSON-LD 把 directoryyy、perfolios.、directoryyy.com 列为别名。规范 URL 用 https://directoryyy.com（https://www.directoryyy.com 无法正常打开）。首页文案写 353 portfolios and counting；2026-12-04 的 JSON-LD ItemList 也是 353 条，这是当时的官方计数，不要写成未核对的 309 或把 353 写成固定总数。风格筛选为 All、Minimal、Thoughtful、Playful、Creative、Showcase；Minimal 只是其中一个筛选（当天页内数据为 76 条），不要把整站写成只收极简站。浏览免费，未见定价页或付费墙。投稿入口在首页 “Know one that belongs here? / submit it”，没有独立 /submit 页。有赞助位（当天展示 Kobra）。页脚写 curated by shawn，X 为 @zzzzshawn，作者站是 https://shwn.design；Shawn 本人的作品集也在目录里，不要和本条合并。也不要把目录里的站点拆成 collection，或逐条收进 Portfolios。
+
 - [Topinspo](https://topinspo.design) — Design inspiration gallery curated by Ian, with a short tools list, GitHub skills for AI agents, and 105 visual design terms with interactive before/after examples you can turn into prompts.
   > 推荐理由：Ian 策展的设计灵感画廊，并配有 Design Vocabulary：官方写明 105 条视觉设计术语，带交互式 Before/After，以及可直接给 AI 的 prompt，能把「说不清哪里不对」转成可执行指令，和只做作品集陈列的灵感站互补。
   > Pricing: 免费浏览
