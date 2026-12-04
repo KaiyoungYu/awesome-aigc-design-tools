@@ -1,0 +1,10 @@
+name: Yi Xiang
+url: https://xiangyidesign.com/
+type: single-tool
+category: inspiration
+blurb: Personal portfolio of product designer Yi Xiang, with selected work from TikTok.com and Google Search AI Mode, plus a gallery of creative-coding experiments.
+pricing: 免费浏览
+reason: 这是 Yi Xiang 的个人作品集，不是设计工具，也不是系统化教学品牌。首页是设计师作品与履历，另有 Vibe Coding 实验画廊，按 Inspiration 里的个人作品集站来收，链到首页。
+notes: "规范 URL 用 https://xiangyidesign.com/（https://www.xiangyidesign.com 的证书与主机名不匹配，无法正常打开）。站点 title 是 Yi's Portfolio；官方名 Yi Xiang 来自首页署名，角色写作 Product Designer，同时写明 Currently at / Sr. UX Designer / Google Search AI Mode。不要从域名猜测中文名。精选作品包含 TikTok.com 等案例，Vibe Coding Gallery 在 /vibe-coding。免费浏览，未见定价页或付费墙。页内社交为 X @yixiang6688、LinkedIn、Instagram @xxiang_yix；Contact 的邮箱是 yix2614@gmail.com。HTML 壳没有 canonical 或 Open Graph 标签，是托管在 Vercel 上的前端应用；2026-12-04 看到的页面 Last-Modified 为 2026-11-25。同作者其他项目或站点不要和本条合并。"
+status: published
+updated: "2026-12-04"
