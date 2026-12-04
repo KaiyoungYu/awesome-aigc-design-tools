@@ -1,0 +1,10 @@
+name: HUMAN.md
+url: https://www.human-md.ai/
+type: single-tool
+category: inspiration
+blurb: A working manifesto on what humans still bring to creative work in the age of AI, staged as a scrollable, animated website.
+pricing: 免费浏览
+reason: 不是工具也不是灵感图库，而是一份可以慢慢逛、把玩的互动宣言站点，本身完成度很高，适合作为设计师的审美和叙事参考。
+notes: "规范 URL 用 https://www.human-md.ai/（https://human-md.ai 会 308 跳到 www；站点 canonical 与 og:url 也是 www）。官方名是 HUMAN.md，作者 Briana (Mazzio) May，页面日期 APR 28, 2026。站点自称 a working manifesto / notes-to-self，不是课程或作品集索引。免费浏览，未见定价页或付费墙。"
+status: published
+updated: "2026-12-04"
