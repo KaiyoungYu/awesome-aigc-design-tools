@@ -1,0 +1,15 @@
+name: Beautiful UI
+url: https://www.beautifului.dev
+type: single-tool
+category: components
+blurb: Copy-paste React primitives for AI-native interfaces — thinking traces, streaming answers, approvals, tool calls, and a live agent-chat harness.
+stack:
+  - React
+  - Next.js
+  - Tailwind CSS v4
+  - TypeScript
+pricing: 免费（MIT）
+reason: 面向 AI 应用和对话界面的开源组件库，覆盖思考过程、流式回答、人机确认、工具调用和任务状态等，可用 shadcn CLI 或拷贝源码接入自己的 Agent。和通用后台组件库互补。
+notes: "规范 URL 用 https://www.beautifului.dev（https://beautifului.dev 会跳到 www）。这不是 https://beautiful-ui.dev（Notchset / 含 Pro 方案）那个产品，不要合并或混用数字。许可页写明 MIT，Copyright (c) 2026 Shane Levine；README 写明 Built by Turbo（https://turbodesign.co）。官方仓库 https://github.com/slev12397/beautiful-ui。2026-12-04 的官方 registry https://www.beautifului.dev/r/registry.json 列出 27 项：1 个 foundation、6 个共享 UI 积木、20 个可安装 component。首页画廊还有 Agent Screen，同日未出现在该 registry 索引中。README 提醒 SidebarNav 使用付费图标库 @central-icons-react，npm install 会做许可校验，需配置 CENTRAL_LICENSE_KEY 或自行替换图标。"
+status: published
+updated: "2026-12-04"

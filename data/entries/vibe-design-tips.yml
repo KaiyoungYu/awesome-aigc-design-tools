@@ -1,0 +1,10 @@
+name: Vibe Design Tips
+url: https://vibedesign.tips/
+type: single-tool
+category: learn
+blurb: A series of interface-craft tips with live demos and prompts you can paste into AI coding tools, plus installable Design Skills.
+pricing: 免费浏览；登录后可收藏、划线和下载 Skills
+reason: 面向 vibe coding 产品的界面细节教程站，每期讲一个交互或视觉细节，带可交互演示和可粘贴提示词，还有成套 Design Skills，适合系统学习如何把 AI 做出来的界面打磨得更有质感。
+notes: "规范 URL 用 https://vibedesign.tips/。官方品牌名是 Vibe Design Tips，页脚版权 © 2026 Kubai，X @kubai087。官网口径是 999 small design tips 系列；2026-12-04 首页进度条写明 28 of 999，这是当时已发布期数，不要把 999 写成已完成总数。浏览免费，无需登录；登录（Google / GitHub / X）只为收藏、划线和下载 Skills。Skills 合集与各期技能在 https://vibedesign.tips/skills/，仓库 https://github.com/kubai087/vibedesign-skills。另有中文等语言版本（如 /zh/）。Kubai Icons、Glasswork、Pro Threads 是同一作者的其他项目，不要和本条合并。"
+status: published
+updated: "2026-12-04"

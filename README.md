@@ -74,6 +74,11 @@ Collect great AIGC powered ui ux design tools.
   > Stack: React, WebGL · Pricing: 免费
   > 注意：ReactBits Creative Tools 的独立产品；本条不重复收录其父级 ReactBits 组件库。
 
+- [Beautiful UI](https://www.beautifului.dev) — Copy-paste React primitives for AI-native interfaces — thinking traces, streaming answers, approvals, tool calls, and a live agent-chat harness.
+  > 推荐理由：面向 AI 应用和对话界面的开源组件库，覆盖思考过程、流式回答、人机确认、工具调用和任务状态等，可用 shadcn CLI 或拷贝源码接入自己的 Agent。和通用后台组件库互补。
+  > Stack: React, Next.js, Tailwind CSS v4, TypeScript · Pricing: 免费（MIT）
+  > 注意：规范 URL 用 https://www.beautifului.dev（https://beautifului.dev 会跳到 www）。这不是 https://beautiful-ui.dev（Notchset / 含 Pro 方案）那个产品，不要合并或混用数字。许可页写明 MIT，Copyright (c) 2026 Shane Levine；README 写明 Built by Turbo（https://turbodesign.co）。官方仓库 https://github.com/slev12397/beautiful-ui。2026-12-04 的官方 registry https://www.beautifului.dev/r/registry.json 列出 27 项：1 个 foundation、6 个共享 UI 积木、20 个可安装 component。首页画廊还有 Agent Screen，同日未出现在该 registry 索引中。README 提醒 SidebarNav 使用付费图标库 @central-icons-react，npm install 会做许可校验，需配置 CENTRAL_LICENSE_KEY 或自行替换图标。
+
 - [Bencho](https://bencho.dev/) — Live React UI components and micro-interactions you can tune, copy as source, and pull into projects via MCP.
   > 推荐理由：约 158 个可现场调参的 live block（非录屏），免费可直接拷进项目；Pro 用 MCP 让 Cursor/Claude 按需搜块贴代码，对在乎手感的设计/前端很实用。独立作者 Lorenzo Cabra，另有 Finds 画廊、合成 UI 音效、Bench 并排调参画布。
   > Stack: React · Pricing: 部分免费（MIT）；Pro €99/年；Forever €129 买断（全量源码 + MCP）
@@ -172,6 +177,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费浏览
   > 注意：官方品牌名是 Footer；首页 H1 也写过 Footer Design。官网未公布作品总数。2026-12-04 的 sitemap 中有 776 个 /sites/{slug} 页面，这是 sitemap 计数，不是官方宣传数字。https://footer.design 会跳到 www。Info 页：https://www.footer.design/info。与 CTA.gallery 相关但相互独立，不要合并。
 
+- [HUMAN.md](https://www.human-md.ai/) — A working manifesto on what humans still bring to creative work in the age of AI, staged as a scrollable, animated website.
+  > 推荐理由：不是工具也不是灵感图库，而是一份可以慢慢逛、把玩的互动宣言站点，本身完成度很高，适合作为设计师的审美和叙事参考。
+  > Pricing: 免费浏览
+  > 注意：规范 URL 用 https://www.human-md.ai/（https://human-md.ai 会 308 跳到 www；站点 canonical 与 og:url 也是 www）。官方名是 HUMAN.md，作者 Briana (Mazzio) May，页面日期 APR 28, 2026。站点自称 a working manifesto / notes-to-self，不是课程或作品集索引。免费浏览，未见定价页或付费墙。
+
 - [MotionSites](https://motionsites.ai) — Library of 1,000+ cinematic website templates, 3D sites, and video backgrounds delivered as prompts you copy into AI coding tools.
   > 推荐理由：面向 Lovable、Cursor、Claude、v0 等 AI 编程工具的电影感 3D 网站提示词和图库，复制即可生成整站起点，和只做静态灵感收藏的站点互补。
   > Pricing: 2026-12-04 的 /unlimited 仍显示 50% off；当前 3 个月 $129（每天 3 次复制的公平使用）、年付 $279、终身 $399（划线价 $759）。另有 2/5/10 次下载的 prompt packs，页面默认显示 $49。促销结束后价格可能变化。
@@ -203,6 +213,11 @@ Collect great AIGC powered ui ux design tools.
   > 推荐理由：把从 1980 年代初至今的界面规范收成一座可查的档案馆，截至 2026-11-26 已有 86 份 style guide；按主题和年代分组，附 PDF、Internet Archive 阅读器和作者整理过的网站镜像，还可打包下载。设计师 Marcin Wichary（Aresluna）整理，适合查原始 HIG、对照各时代设计语言，而不是只看二手截图。
   > Pricing: 免费
   > 注意：正文与策展未使用生成式 AI；仅在格式转换和破解专有格式以恢复文档时用到了一些 AI 技术。发布于 2026-11-25，页面标注更新于 2026-11-26。打包下载：https://aresluna.org/ui-style-guides/ui-style-guides.zip（压缩包还含页面未列出的少量杂项）。
+
+- [Vibe Design Tips](https://vibedesign.tips/) — A series of interface-craft tips with live demos and prompts you can paste into AI coding tools, plus installable Design Skills.
+  > 推荐理由：面向 vibe coding 产品的界面细节教程站，每期讲一个交互或视觉细节，带可交互演示和可粘贴提示词，还有成套 Design Skills，适合系统学习如何把 AI 做出来的界面打磨得更有质感。
+  > Pricing: 免费浏览；登录后可收藏、划线和下载 Skills
+  > 注意：规范 URL 用 https://vibedesign.tips/。官方品牌名是 Vibe Design Tips，页脚版权 © 2026 Kubai，X @kubai087。官网口径是 999 small design tips 系列；2026-12-04 首页进度条写明 28 of 999，这是当时已发布期数，不要把 999 写成已完成总数。浏览免费，无需登录；登录（Google / GitHub / X）只为收藏、划线和下载 Skills。Skills 合集与各期技能在 https://vibedesign.tips/skills/，仓库 https://github.com/kubai087/vibedesign-skills。另有中文等语言版本（如 /zh/）。Kubai Icons、Glasswork、Pro Threads 是同一作者的其他项目，不要和本条合并。
 
 - [大师的AI小灶](https://dsxzai.com/) — A desktop-OS-styled personal site for an AI how-to brand aimed at working professionals, with tutorials, interactive cases, and links out to the team's social channels.
   > 推荐理由：这是一个做成「小灶 OS」桌面/手机系统界面的个人站，品牌定位是面向职场人群的 AI 实战内容品牌，技巧教程、上线案例和各平台入口都放在这个界面里，适合当实战教学入口来查，而不是一个可安装的 UI 组件库。
