@@ -1,0 +1,10 @@
+name: Zodiak
+url: https://www.fontshare.com/fonts/zodiak
+type: single-tool
+category: font
+blurb: Sturdy serif family from Fontshare / ITF — text-friendly mid weights plus display extremes, free commercially.
+pricing: 免费（ITF Free Font License / Closed Source；个人与商用）
+reason: 衬线结构扎实，中间字重可跑正文，极端字重适合标题，英文站点换衬线时很能抬气质。
+notes: "规范页 https://www.fontshare.com/fonts/zodiak（apex 与 www 均可打开）。Fontshare API：license_type=itf_ffl，category=Serif，12 static + 2 variable；设计师列表 Jérémie Hornus、Gaetan Baehr、Jean-Baptiste Morizot、Alisa Nowak、Theo Guillard，页面署名 Indian Type Foundry。许可 ITF FFL（https://www.fontshare.com/licenses/itf-free-font-license）：可商用与自托管；不可修改或再分发字体文件；第三方须自行从 Fontshare 下载。不要并入 Fontshare 总条目。"
+status: published
+updated: "2026-12-05"

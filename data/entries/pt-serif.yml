@@ -1,0 +1,10 @@
+name: PT Serif
+url: https://fonts.google.com/specimen/PT+Serif
+type: single-tool
+category: font
+blurb: Transitional text serif from ParaType — compact four-style family under SIL OFL.
+pricing: 免费（SIL OFL 1.1；可商用）
+reason: 经典可读衬线，Regular/Italic/Bold/Bold Italic 四件套够用，适合正文、博客和偏传统的站点气质。
+notes: "Google Fonts METADATA designer 为 ParaType；OFL 版权页写 ParaType Ltd.，并声明 Reserved Font Names \"PT Sans\", \"PT Serif\" and \"ParaType\"（https://github.com/google/fonts/blob/main/ofl/ptserif/OFL.txt）。可商用；修改后再分发时不得使用保留字体名，除非获得书面许可。标本页未在抓取结果中单独列出个人设计师姓名，故不臆造。"
+status: published
+updated: "2026-12-05"
