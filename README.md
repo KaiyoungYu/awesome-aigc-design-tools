@@ -22,6 +22,11 @@ Collect great AIGC powered ui ux design tools.
 - [Onlook](https://onlook.com/) — The Cursor for Designers
   > 推荐理由：定位清晰的「设计师版 Cursor」，把 AI 直接嵌进设计制作流程。
 
+- [Orkas (UIDesigner)](https://orkas.ai/agents/ui-designer/) — In the Orkas desktop workspace, UIDesigner turns product briefs, screenshots, or Figma references into editable HTML interface prototypes.
+  > 推荐理由：适合从产品需求、截图或 Figma 参考起步，在一个本地项目中产出可编辑的 HTML 界面原型和设计规格，再由产品、设计和开发人员一起复核。
+  > Pricing: 桌面核心功能可免费使用；模型服务与可选云功能按各自条款计费。
+  > 注意：UIDesigner 内置于 Orkas。参考素材用于说明需求。交付物为可在浏览器预览的 HTML 原型与设计规格。原型的响应式行为和可访问性仍需人工验证。
+
 - [Shape Magic](https://reactbits.dev/tools/shape-magic) — Logo mark editor using smart shapes, patterns, text or imported SVG with chrome, glass, neon and animated backgrounds; exports SVG, PNG, favicon, video or React.
   > 推荐理由：在浏览器里把几何标记、图案与材质串成一条视觉制作链路，导出不止位图，还有 SVG、favicon 和 React，适合快速做品牌小图形与页面视觉。
   > Stack: React · Pricing: 免费

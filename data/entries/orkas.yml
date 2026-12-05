@@ -1,0 +1,10 @@
+name: Orkas (UIDesigner)
+url: https://orkas.ai/agents/ui-designer/
+type: single-tool
+category: create
+blurb: In the Orkas desktop workspace, UIDesigner turns product briefs, screenshots, or Figma references into editable HTML interface prototypes.
+pricing: 桌面核心功能可免费使用；模型服务与可选云功能按各自条款计费。
+reason: 适合从产品需求、截图或 Figma 参考起步，在一个本地项目中产出可编辑的 HTML 界面原型和设计规格，再由产品、设计和开发人员一起复核。
+notes: UIDesigner 内置于 Orkas。参考素材用于说明需求。交付物为可在浏览器预览的 HTML 原型与设计规格。原型的响应式行为和可访问性仍需人工验证。
+status: published
+updated: '2026-12-05'
