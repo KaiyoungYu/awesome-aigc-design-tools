@@ -1,0 +1,10 @@
+name: Public Sans
+url: https://fonts.google.com/specimen/Public+Sans
+type: single-tool
+category: font
+blurb: Strong neutral UI sans from the U.S. Web Design System — Libre Franklin–derived, SIL OFL.
+pricing: 免费（SIL OFL 1.1；可商用）
+reason: 专为界面与正文准备的中性无衬线，美国政府 USWDS 出品气质，适合后台、文档和偏「官方产品」的站点。
+notes: "Google Fonts 标注 USWDS、Dan Williams、Pablo Impallari、Rodrigo Fuenzalida。许可 SIL OFL 1.1（https://github.com/google/fonts/blob/main/ofl/publicsans/OFL.txt）。亦见于 Fontshare（SIL OFL）；规范 URL 用 Google Fonts。可商用；不可单独售卖字体文件。"
+status: published
+updated: "2026-12-05"

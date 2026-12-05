@@ -1,0 +1,10 @@
+name: Figtree
+url: https://fonts.google.com/specimen/Figtree
+type: single-tool
+category: font
+blurb: Geometric sans by Erik Kennedy — clean UI text with a full italic axis, free under SIL OFL.
+pricing: 免费（SIL OFL 1.1；可商用）
+reason: 比 Inter / Roboto 更新鲜的几何无衬线，字重齐全还带斜体，做站点和产品界面正文很省事；Google Fonts 可嵌可自托管。
+notes: "设计师 Erik Kennedy（Google Fonts / METADATA）。许可为 SIL Open Font License 1.1（https://github.com/google/fonts/blob/main/ofl/figtree/OFL.txt）。Google Fonts FAQ 明确可商用、可用于 logo（https://developers.google.com/fonts/faq）。不可单独转售字体文件；改名再分发受 OFL 保留名规则约束。本站也提供可变字重。"
+status: published
+updated: "2026-12-05"

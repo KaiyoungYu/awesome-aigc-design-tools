@@ -135,10 +135,75 @@ Collect great AIGC powered ui ux design tools.
 
 ## Fonts
 
+- [Brygada 1918](https://fonts.google.com/specimen/Brygada+1918) — Contemporary revival serif from the Brygada 1918 project — editorial polish under SIL OFL.
+  > 推荐理由：有历史渊源又适合现代排版的衬线，做标题、引言和稍正式的英文阅读体验很加分。
+  > Pricing: 免费（SIL OFL 1.1；可商用）
+  > 注意：Google Fonts 标注 Capitalics、Mateusz Machalski、Borys Kosmynka、Ania Wieluńska、Przemysław Hoffer。许可 SIL OFL 1.1（https://github.com/google/fonts/blob/main/ofl/brygada1918/OFL.txt）。可商用；不可单独售卖字体文件。
+
+- [Figtree](https://fonts.google.com/specimen/Figtree) — Geometric sans by Erik Kennedy — clean UI text with a full italic axis, free under SIL OFL.
+  > 推荐理由：比 Inter / Roboto 更新鲜的几何无衬线，字重齐全还带斜体，做站点和产品界面正文很省事；Google Fonts 可嵌可自托管。
+  > Pricing: 免费（SIL OFL 1.1；可商用）
+  > 注意：设计师 Erik Kennedy（Google Fonts / METADATA）。许可为 SIL Open Font License 1.1（https://github.com/google/fonts/blob/main/ofl/figtree/OFL.txt）。Google Fonts FAQ 明确可商用、可用于 logo（https://developers.google.com/fonts/faq）。不可单独转售字体文件；改名再分发受 OFL 保留名规则约束。本站也提供可变字重。
+
 - [Fontshare](https://fontshare.com) — Free font service from the Indian Type Foundry, offering quality families for personal and commercial use.
   > 推荐理由：ITF 出品的高质量免费字体库，可商用，适合做站点与界面的字体选型和自托管。注意这不是 AIGC 工具，和 Anyway.Fonts（本机字体预览）不是同一类产品。
   > Pricing: 免费（个人与商用；请按家族查看 EULA）
   > 注意：官方公开 API https://api.fontshare.com/v2/fonts 在 2026-12-04 列出 100 个家族；按 API styles 数组合计为 926 个 styles（非官网对外宣传数字）。64 个为 ITF Free Font License（闭源，不可修改或再分发字体文件，第三方需自行从 Fontshare 下载），36 个为 SIL OFL。许可页：https://www.fontshare.com/licenses/ffs-ffl
+
+- [Gambarino](https://www.fontshare.com/fonts/gambarino) — Condensed single-weight headline serif by Théo Guillard on Fontshare — free for commercial use under ITF FFL.
+  > 推荐理由：窄幅单字重标题衬线，做大标题和展示排版很有辨识度；和文本衬线搭配时层次清楚。
+  > Pricing: 免费（ITF Free Font License / Closed Source；个人与商用）
+  > 注意：规范页 https://www.fontshare.com/fonts/gambarino。Fontshare API：license_type=itf_ffl，仅 1 个 Regular static，无 variable；设计师 Théo Guillard，story 亦写明由其设计，页面署名 Indian Type Foundry。许可 ITF FFL（https://www.fontshare.com/licenses/itf-free-font-license）：可商用与自托管；不可修改或再分发字体文件。只有单字重，不适合当长文正文家族。不要并入 Fontshare 总条目。
+
+- [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) — High-contrast transitional display serif by Claus Eggers Sørensen — dramatic headings under SIL OFL.
+  > 推荐理由：高对比度展示衬线，做大标题、封面和强调排版效果立刻拉开质感，是换字体里性价比很高的一招。
+  > Pricing: 免费（SIL OFL 1.1；可商用）
+  > 注意：设计师 Claus Eggers Sørensen。许可 SIL OFL 1.1，Reserved Font Name "Playfair Display"（https://github.com/google/fonts/blob/main/ofl/playfairdisplay/OFL.txt）。可商用；改名再分发受保留名规则约束。偏展示用途，长文正文需另配文本衬线。
+
+- [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) — Geometric sans by Tokotype — originally for Jakarta’s +Jakarta identity, free under SIL OFL.
+  > 推荐理由：几何无衬线完成度高，字重与斜体齐全，当代产品站和品牌界面都很常用，是换掉默认系统无衬线的好选择。
+  > Pricing: 免费（SIL OFL 1.1；可商用）
+  > 注意：Google Fonts 标注 Designed by Tokotype；许可 SIL OFL 1.1（https://github.com/google/fonts/blob/main/ofl/plusjakartasans/OFL.txt）。亦见于 Fontshare（SIL OFL）；规范 URL 用 Google Fonts。可商用；不可单独售卖字体文件。
+
+- [PT Serif](https://fonts.google.com/specimen/PT+Serif) — Transitional text serif from ParaType — compact four-style family under SIL OFL.
+  > 推荐理由：经典可读衬线，Regular/Italic/Bold/Bold Italic 四件套够用，适合正文、博客和偏传统的站点气质。
+  > Pricing: 免费（SIL OFL 1.1；可商用）
+  > 注意：Google Fonts METADATA designer 为 ParaType；OFL 版权页写 ParaType Ltd.，并声明 Reserved Font Names "PT Sans", "PT Serif" and "ParaType"（https://github.com/google/fonts/blob/main/ofl/ptserif/OFL.txt）。可商用；修改后再分发时不得使用保留字体名，除非获得书面许可。标本页未在抓取结果中单独列出个人设计师姓名，故不臆造。
+
+- [Public Sans](https://fonts.google.com/specimen/Public+Sans) — Strong neutral UI sans from the U.S. Web Design System — Libre Franklin–derived, SIL OFL.
+  > 推荐理由：专为界面与正文准备的中性无衬线，美国政府 USWDS 出品气质，适合后台、文档和偏「官方产品」的站点。
+  > Pricing: 免费（SIL OFL 1.1；可商用）
+  > 注意：Google Fonts 标注 USWDS、Dan Williams、Pablo Impallari、Rodrigo Fuenzalida。许可 SIL OFL 1.1（https://github.com/google/fonts/blob/main/ofl/publicsans/OFL.txt）。亦见于 Fontshare（SIL OFL）；规范 URL 用 Google Fonts。可商用；不可单独售卖字体文件。
+
+- [Quicksand](https://fonts.google.com/specimen/Quicksand) — Geometric display sans by Andrew Paglinawan — rounded, friendly, SIL OFL with reserved name Quicksand.
+  > 推荐理由：圆润几何无衬线，做轻松一点的标题、品牌和展示排版很出效果，成本几乎为零。
+  > Pricing: 免费（SIL OFL 1.1；可商用）
+  > 注意：设计师 Andrew Paglinawan。许可 SIL OFL 1.1，且声明 Reserved Font Name “Quicksand”（https://github.com/google/fonts/blob/main/ofl/quicksand/OFL.txt）。可商用；修改后再分发时不得使用保留字体名，除非获得书面许可。亦见于 Fontshare（SIL OFL）；规范 URL 用 Google Fonts。
+
+- [Rubik](https://fonts.google.com/specimen/Rubik) — Soft geometric sans with rounded terminals — approachable UI and display text under SIL OFL.
+  > 推荐理由：圆角几何无衬线，亲和力强，适合产品界面、标题和稍轻松一点的品牌感，又不至于太卡通。
+  > Pricing: 免费（SIL OFL 1.1；可商用）
+  > 注意：Google Fonts 标注设计者 Hubert and Fischer、Meir Sadan、Cyreal、Daniel Grumer、Omaima Dajani。许可 SIL OFL 1.1（https://github.com/google/fonts/blob/main/ofl/rubik/OFL.txt）。可商用；不可单独售卖字体文件。
+
+- [Satoshi](https://www.fontshare.com/fonts/satoshi) — Modernist grotesk/geometric sans by Deni Anggara for ITF — popular free commercial face on Fontshare.
+  > 推荐理由：现在很常见的高质量免费商用无衬线，现代感强，适合品牌、编辑排版和落地页；字重从 Light 到 Black 并带斜体与可变版。
+  > Pricing: 免费（ITF Free Font License / Closed Source；个人与商用）
+  > 注意：规范页 https://www.fontshare.com/fonts/satoshi；Fontshare story 写明 Deni Anggara 为 Indian Type Foundry 设计，API license_type=itf_ffl。许可同 ITF FFL（https://www.fontshare.com/licenses/itf-free-font-license）：可商用与自托管，不可改字、不可再分发字体文件，第三方须自行从 Fontshare 下载。不要并入 Fontshare 总条目。
+
+- [Switzer](https://www.fontshare.com/fonts/switzer) — Neo-grotesk sans from Fontshare / Indian Type Foundry — 18 static styles plus variable, free for commercial use.
+  > 推荐理由：经典 neo-grotesk 气质，字重与斜体很全，换掉 Inter 做站点与界面标题/正文都很稳；Fontshare 独家闭源免费家族。
+  > Pricing: 免费（ITF Free Font License / Closed Source；个人与商用）
+  > 注意：规范页 https://www.fontshare.com/fonts/switzer；Fontshare API 标 license_type=itf_ffl，设计师 Jérémie Hornus，页面署名 Indian Type Foundry。许可：ITF Free Font License（https://www.fontshare.com/licenses/itf-free-font-license）明确可个人与商用、可自托管于自有站点/应用；不可修改字体、不可把字体文件再分发给客户或第三方（对方需自行从 Fontshare 下载并同意 EULA），也不可在 SaaS/设计工具里作为可选字体提供给外部用户。不要把本条并入 Fontshare 总条目。
+
+- [Work Sans](https://fonts.google.com/specimen/Work+Sans) — Early-grotesque-inspired sans by Wei Huang — screen-optimized mid weights under SIL OFL.
+  > 推荐理由：偏早期 grotesque 的无衬线，中等字重适合屏幕正文，极端字重适合标题，做产品站和文档界面都很实用。
+  > Pricing: 免费（SIL OFL 1.1；可商用）
+  > 注意：设计师 Wei Huang（Google Fonts METADATA）。许可 SIL OFL 1.1（https://github.com/google/fonts/blob/main/ofl/worksans/OFL.txt）。亦见于 Fontshare（Open Source / SIL OFL）；本条以 Google Fonts 标本页为规范 URL。可商用；不可单独售卖字体文件。
+
+- [Zodiak](https://www.fontshare.com/fonts/zodiak) — Sturdy serif family from Fontshare / ITF — text-friendly mid weights plus display extremes, free commercially.
+  > 推荐理由：衬线结构扎实，中间字重可跑正文，极端字重适合标题，英文站点换衬线时很能抬气质。
+  > Pricing: 免费（ITF Free Font License / Closed Source；个人与商用）
+  > 注意：规范页 https://www.fontshare.com/fonts/zodiak（apex 与 www 均可打开）。Fontshare API：license_type=itf_ffl，category=Serif，12 static + 2 variable；设计师列表 Jérémie Hornus、Gaetan Baehr、Jean-Baptiste Morizot、Alisa Nowak、Theo Guillard，页面署名 Indian Type Foundry。许可 ITF FFL（https://www.fontshare.com/licenses/itf-free-font-license）：可商用与自托管；不可修改或再分发字体文件；第三方须自行从 Fontshare 下载。不要并入 Fontshare 总条目。
 
 ## Motion
 

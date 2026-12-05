@@ -1,0 +1,10 @@
+name: Work Sans
+url: https://fonts.google.com/specimen/Work+Sans
+type: single-tool
+category: font
+blurb: Early-grotesque-inspired sans by Wei Huang — screen-optimized mid weights under SIL OFL.
+pricing: 免费（SIL OFL 1.1；可商用）
+reason: 偏早期 grotesque 的无衬线，中等字重适合屏幕正文，极端字重适合标题，做产品站和文档界面都很实用。
+notes: "设计师 Wei Huang（Google Fonts METADATA）。许可 SIL OFL 1.1（https://github.com/google/fonts/blob/main/ofl/worksans/OFL.txt）。亦见于 Fontshare（Open Source / SIL OFL）；本条以 Google Fonts 标本页为规范 URL。可商用；不可单独售卖字体文件。"
+status: published
+updated: "2026-12-05"
