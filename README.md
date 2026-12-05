@@ -14,6 +14,11 @@ Collect great AIGC powered ui ux design tools.
   > Stack: React · Pricing: 免费
   > 注意：ReactBits Creative Tools 的独立产品，正式名称是 Center Stage（不是 Center Satge）。
 
+- [Impeccable](https://impeccable.style) — A design vocabulary for coding agents — steer UI with named commands, review with critique and audit, and catch slop with a deterministic detector.
+  > 推荐理由：这是给 coding agent 用的界面设计工具，不是一条提示词。安装后可以用 bolder、critique、audit、polish 等 24 条命令来做和改界面，同时带有不用模型的检测器、Chrome 扩展，以及浏览器里的 live 迭代。按 Create 收，作为一条产品，不要拆成 Skills，也不要放到 Plugins。
+  > Pricing: Apache 2.0，免费，无需账号
+  > 注意：官方名是 Impeccable；规范 URL 用 https://impeccable.style（文档在 https://impeccable.style/docs）。源仓库是 https://github.com/pbakaus/impeccable，作者是 Paul Bakaus（https://www.paulbakaus.com，@pbakaus）。许可 Apache 2.0，无需账号，安装命令是 npx impeccable install。仓库里有给 Cursor、Claude Code、Codex、GitHub Copilot、Grok Build 等许多 harness 的 skill 和插件发行物，但产品本身不是 Figma / Framer / Sketch 宿主插件，不要收到 Plugins。Skills 分类只收设计类提示词，也不要把这 24 条命令拆开单列。项目从 Anthropic 的 frontend-design skill 发展而来，不要和那个源仓库混淆。CLI 检测器官方写了 62 条确定性规则，不需要 LLM 或 API key；源文件扫描和需要渲染页面的规则（如对比度）范围不同，不要写成所有规则都能在纯源码上跑完。Live mode 只应用于本地 checkout，不要注入已部署站点。安装时遥测默认开启，用于方向目录的学习；可用 npx impeccable telemetry off、DO_NOT_TRACK=1 或配置关闭，关闭后新设计拿不到 catalog directions。项目名、文件、代码和 PRODUCT.md 官方称不会发送。2026-12-05 时 GitHub 显示约 122187 star，这是当天计数，不要写成永久数字。
+
 - [MotionSites Studio](https://studio.motionsites.ai) — AI website agent that restyles a MotionSites design with your brand, copy, images, and video, then lets you download the finished site code.
   > 推荐理由：同一团队在提示词库之外做的浏览器 AI 建站代理：选定 MotionSites 设计后，用 AI 改品牌、文案和媒体，再下载完整代码，适合不想自己把提示词贴进 Cursor / Claude 的人。
   > Pricing: 2026-12-04 定价页仍显示 Black Friday 49% off；当前月付 Starter $25、Plus $49、Pro $99（划线价 $49/$89/$149）；年付 $250/$490/$990。不含托管和域名。促销结束后价格可能变化。
