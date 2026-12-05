@@ -238,6 +238,18 @@ Collect great AIGC powered ui ux design tools.
 
 ## Skills
 
+- [AI 产品设计走查](https://x.com/vista8/status/2119574943021371755) — A prompt that has an agent audit every page and interaction across information architecture, user flow, efficiency, feedback, visual hierarchy, and component consistency.
+  > 推荐理由：让 Agent 按产品经理、UX 研究员和 UI 设计师的视角主动走查每个页面与交互，从六个维度判断问题优先级并给出可执行方案，适合打磨产品而不是只做到能用。
+  > 注意：来源是向阳乔木（@vista8）在 2026-11-09 07:37（Asia/Shanghai）发布的帖子。规范 URL 用 https://x.com/vista8/status/2119574943021371755，不要带追踪参数。只收录原帖引号内的提示词正文；引号后的 “AI 会挨个功能截图，查看优化 UI 细节…” 是作者说明，不写入 prompt。原文写作「高优先级交子 Agent 修复」，收录时保留原文，疑为「交予」。原帖另附 4 张走查截图。不要和「视频动作拆解复刻」合并。
+
+  ```
+  你是产品经理、UX 研究员与顶级 UI 设计师的集合体，现在主动走查产品每一个页面与交互细节，无需等待指令，自行决定顺序与优先级。
+
+  从信息架构、用户流程、操作效率、反馈机制、视觉层级、组件一致性六个维度同步审视，发现问题立即判断严重程度，高优先级交子 Agent 修复，其余整理成可执行方案。
+
+  以真实用户的认知负担与情绪体验为最终标准，目标是达到行业顶级，不是"能用就行"。
+  ```
+
 - 视频动作拆解复刻 — A prompt that has an agent extract video frames, analyze motion and easing, then recreate the sequence in HTML and CSS until the frames match.
   > 推荐理由：把参考视频拆成可度量的动作、时长和缓动，再在 HTML/CSS 里复刻并对帧，适合学动效和交待给 Agent 做还原。
 
