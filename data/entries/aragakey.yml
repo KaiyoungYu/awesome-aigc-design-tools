@@ -1,0 +1,10 @@
+name: Aragakey
+url: https://wxad.design/abc/
+type: single-tool
+category: portfolio
+blurb: Personal design blog 设计垂点 by Aragakey, a Design Engineer at Tencent's WeChat Ads team, with essays and interactive demos on UI motion, design systems, and making interfaces with AI.
+reason: 这是 Aragakey 的设计博客「设计垂点」，不是设计工具，也不是系统化教学品牌。作者在个人介绍页写作 Design Engineer @ Tencent，并说明在微信广告团队做 design engineer（UX engineer）。按 Portfolios 里的个人站点来收，链到这篇博客本身，不要链到微信广告设计团队首页，也不要把文章拆开单列。
+notes: "官方站点 title 是「设计垂点」；meta description 以 abc 开头，并写有「过设计点 A，作业务目标 BC 的思考辅助垂线。它们的交点即设计垂点。」规范 URL 用 https://wxad.design/abc/（无尾斜线会 301 到带尾斜线的地址）。https://www.wxad.design 在 2026-12-07 出现 TLS 失败，不要用 www。http://wxad.design/abc/ 同日返回 500，只用 https。https://wxad.design/ 是微信广告设计团队站点（title「微信广告设计」），下面还挂着许多内部工具和实验，不要和本条合并，也不要改收团队首页。作者公开署名是 Aragakey.，有时写作 Aragakey.@wxad.design；个人介绍页是 https://jiangyijie27.github.io/aragakey/（title「hi, i'm aragakey.」），不要把介绍页改成本条主链接，也不要从 GitHub 用户名 jiangyijie27 猜测中文名。CodePen 是 https://codepen.io/aragakey。2026-12-07 首页列出 30 篇可点开的文章，另有 crafts 入口未计入这篇数；这是当天首页计数，不要写成永久数字。免费浏览，未见定价页或付费墙。"
+pricing: 免费浏览
+status: published
+updated: "2026-12-07"
