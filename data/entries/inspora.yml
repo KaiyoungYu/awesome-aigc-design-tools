@@ -1,0 +1,10 @@
+name: Inspora
+url: https://www.inspora.design
+type: single-tool
+category: inspiration
+blurb: A curated archive of recent visual design inspiration — websites, product UI, logos, app icons, and other creative work — with creator profiles you can browse and save to.
+pricing: 免费浏览
+reason: 这是一个策展过的设计灵感墙，覆盖网页、产品界面、标识和视觉案例，适合找参考时翻看，而不是某一个设计师的个人主页。按 Inspiration 里的灵感目录来收，链到首页，不要把作品拆开单列，也不要收到 Portfolios。
+notes: "官方名是 Inspora；站点 title 是 Design, Website & Logo Inspiration | Inspora。h1 写 Inspora is a curated archive of recent visual design inspiration and creative work。规范 URL 用 https://www.inspora.design（站点 canonical 与 og:url 均为该地址，不带尾斜线；https://www.inspora.design 无尾斜线返回 200）。https://inspora.design 与 https://inspora.design/ 会 308 跳到 www。http://inspora.design/ 在 2026-12-07 返回 500，只用 https。导航分类有 Web、Branding、Product、Motion、Illustration、3D、Print，另有 Latest / Featured 以及 /websites、/logos。浏览首页不需要账号；登录后可收藏灵感并管理创作者主页（Clerk 认证，可选连接 X 或 Google）。隐私政策写明当支付功能可用时由 Stripe 处理结账，但 2026-12-07 未见对外写明的本站定价方案；首页出现的「10% OFF Pro」是赞助位 affectUI 的优惠，不要写成 Inspora 自己的 Pro 方案。不要把目录里的作品或创作者主页拆开单列。"
+status: published
+updated: "2026-12-07"
