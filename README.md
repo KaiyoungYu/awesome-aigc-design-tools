@@ -302,6 +302,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费浏览
   > 注意：官方名是 Inspora；站点 title 是 Design, Website & Logo Inspiration | Inspora。h1 写 Inspora is a curated archive of recent visual design inspiration and creative work。规范 URL 用 https://www.inspora.design（站点 canonical 与 og:url 均为该地址，不带尾斜线；https://www.inspora.design 无尾斜线返回 200）。https://inspora.design 与 https://inspora.design/ 会 308 跳到 www。http://inspora.design/ 在 2026-12-07 返回 500，只用 https。导航分类有 Web、Branding、Product、Motion、Illustration、3D、Print，另有 Latest / Featured 以及 /websites、/logos。浏览首页不需要账号；登录后可收藏灵感并管理创作者主页（Clerk 认证，可选连接 X 或 Google）。隐私政策写明当支付功能可用时由 Stripe 处理结账，但 2026-12-07 未见对外写明的本站定价方案；首页出现的「10% OFF Pro」是赞助位 affectUI 的优惠，不要写成 Inspora 自己的 Pro 方案。不要把目录里的作品或创作者主页拆开单列。
 
+- [Layers](https://layers.to/) — A design community for browsing and saving UI, product, and brand work from other designers, with topic feeds for components and patterns.
+  > 推荐理由：设计师社区与灵感站，可按主题（如 Mobile UI、Dashboard、Templates）翻看组件与界面参考，适合找灵感时刷稿，而不是某一位设计师的个人主页或可安装的 agent 工具。按 Inspiration 收目录本身，链到首页。
+  > Pricing: 免费浏览与加入；另有 Layers Plus 订阅（站内有 Plus 相关入口，2026-12-08 未见独立 /pricing 页）
+  > 注意：官方名是 Layers；站点 title 是 Layers | A home for designers；tagline / meta 写 A home for designers、Explore the latest design layers from the community。规范 URL 用 https://layers.to/（og:url 带尾斜杠）；https://www.layers.to/ 会 301 到 https://layers.to/。创始人 Liam McCabe，About 写明 2022 年启动，面向设计师与 maker，可分享进行中或完成的作品、关注、反馈，并有 /jobs。浏览与注册免费；另有 Layers Plus（站内有 Plus badge / 相关资源），2026-12-08 访问 /pricing 为 404，不要把第三方评测里的具体月费写成站内已核对定价。/topics 提供按主题聚合的灵感（当天可见 mobile-ui、dashboard、templates、bento-grid、hero-section 等约 50 个主题 slug），适合按组件类型找参考，不要把主题页或单个设计师作品拆成 collection / Portfolios。法律页在 /legal/privacy-policy 与 /legal/terms-and-conditions。不要和 Dribbble、Behance、Inspora、Topinspo 合并。
+
 - [Motionin](https://www.motionin.design) — Premium library of physics-based, cursor-responsive web sections — copy each section's prompt and spec into an AI coding tool to rebuild it.
   > 推荐理由：面向 Claude Code、Codex、Cursor 等 AI 编程工具的付费动效区块提示词库，每个区块附好 prompt 和 spec，复制即可做出同款；和只做静态灵感收藏的站、以及整站级提示词库 MotionSites 互补。按 Inspiration 收，不要收到 Motion 分类或 Skills。
   > Pricing: 2026-12-08 的 /pricing：月付 $9（每月解锁 3 个区块，已解锁的可保留）；Lifetime 创始价 $99 一次（文案写 Founding rate — $149 after Sunday, December 13）；另有 Motion Club 代建服务（与本条库分开）。促销或创始价结束后价格可能变化。

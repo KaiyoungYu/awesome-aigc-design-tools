@@ -1,0 +1,10 @@
+name: Layers
+url: https://layers.to/
+type: single-tool
+category: inspiration
+blurb: A design community for browsing and saving UI, product, and brand work from other designers, with topic feeds for components and patterns.
+pricing: 免费浏览与加入；另有 Layers Plus 订阅（站内有 Plus 相关入口，2026-12-08 未见独立 /pricing 页）
+reason: 设计师社区与灵感站，可按主题（如 Mobile UI、Dashboard、Templates）翻看组件与界面参考，适合找灵感时刷稿，而不是某一位设计师的个人主页或可安装的 agent 工具。按 Inspiration 收目录本身，链到首页。
+notes: "官方名是 Layers；站点 title 是 Layers | A home for designers；tagline / meta 写 A home for designers、Explore the latest design layers from the community。规范 URL 用 https://layers.to/（og:url 带尾斜杠）；https://www.layers.to/ 会 301 到 https://layers.to/。创始人 Liam McCabe，About 写明 2022 年启动，面向设计师与 maker，可分享进行中或完成的作品、关注、反馈，并有 /jobs。浏览与注册免费；另有 Layers Plus（站内有 Plus badge / 相关资源），2026-12-08 访问 /pricing 为 404，不要把第三方评测里的具体月费写成站内已核对定价。/topics 提供按主题聚合的灵感（当天可见 mobile-ui、dashboard、templates、bento-grid、hero-section 等约 50 个主题 slug），适合按组件类型找参考，不要把主题页或单个设计师作品拆成 collection / Portfolios。法律页在 /legal/privacy-policy 与 /legal/terms-and-conditions。不要和 Dribbble、Behance、Inspora、Topinspo 合并。"
+status: published
+updated: "2026-12-08"
