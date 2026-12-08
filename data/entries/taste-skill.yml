@@ -1,0 +1,10 @@
+name: Taste Skill
+url: https://tasteskill.dev
+type: single-tool
+category: create
+blurb: An agent skill that builds company sites with a dealt design system, real photographs, and browser self-checks instead of generic AI landing pages.
+pricing: MIT 开源免费；无需 API key
+reason: 给 coding agent 用的站点设计 skill：配色/字体/版式与素材库，再在真浏览器里按多宽度自检边距与空段，适合做落地页而不是再写一条提示词。按 Create 收产品，不要拆成 Skills，也不要放到 Plugins。
+notes: "官方名是 Taste Skill；规范 URL 用 https://tasteskill.dev（仓库 homepage）。源仓库 https://github.com/Leonxlnx/taste-skill，作者 Leonxlnx（X @lexnlin）。许可 MIT。当前主技能安装名为 design-taste-frontend：npx skills add Leonxlnx/taste-skill（文档亦写 npx skills add … --skill \"design-taste-frontend\"）。需要 Node 22+ 与 Chrome/Edge/Chromium；可选 ffmpeg。旧版 taste / redesign / output / soft 等已迁到 taste-skill-classics、imagegen-skills、unlazy 等仓库，不要把它们拆成额外条目。同作者另有 Earshot 与 TasteCode（tastecode.dev 桌面应用），本条只收 Taste Skill，不要合并。不要把作者邮箱写进条目。2026-12-08 时 GitHub 显示约 126907 star，这是当天计数，不要写成永久数字。"
+status: published
+updated: "2026-12-08"

@@ -1,0 +1,10 @@
+name: UI Skills
+url: https://www.ui-skills.com/
+type: single-tool
+category: inspiration
+blurb: A curated catalog of design-engineering agent skills — with CLI and MCP — spanning UI polish, accessibility, motion, and frontend craft.
+pricing: 免费浏览与连接；未见独立付费墙
+reason: 面向设计工程的 Agent Skills 目录站，可浏览并经 CLI / MCP 接到 agent；适合挑技能、对照主题，而不是某一条提示词。按 Inspiration 收目录本身，不要拆 registry 里的技能，也不要收到 Skills。
+notes: "官方名是 UI Skills；规范 URL 用 https://www.ui-skills.com/（https://ui-skills.com/ 会 301 到 www）。2026-12-08 的 /skills/registry.json 列出约 864 条技能（含 baseline-ui、fixing-accessibility、frontend-design、impeccable 等第三方条目），这是当天目录计数，不要写成永久数字，也不要把「约 15 个自有 skill」写成产品口径。站内另有 CLI 与 MCP 入口；本条收目录站，不要和 Visual Skills（https://visualskills.dev/）合并，也不要把 Impeccable 等已单独收录的产品再拆进 Skills。"
+status: published
+updated: "2026-12-08"
