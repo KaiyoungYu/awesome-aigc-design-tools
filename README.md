@@ -287,6 +287,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费浏览
   > 注意：目录本身不是 MCP 服务；MCP/agent 是站内收录的一类资源。designeer.org 为相关内容域。
 
+- [DesignPrompts](https://designprompts.dev/) — A free landing-page Builder that pairs page templates with visual Looks, then copies a full prompt for your coding agent — with Pro adding LandingKit React blocks and Premium Gallery Systems.
+  > 推荐理由：面向 coding agent 的落地页风格与提示词生成站：同一套模板数据换不同 Look 预览，再复制完整提示词。按 Inspiration 收站点本身，不要把单个 Look / 模板拆进 Skills，也不要收到 Create 或 Components。
+  > Pricing: 免费使用 Builder（无需注册）；Pro 订阅含 LandingKit 与 Premium Gallery（年付 $180 或季付 $60，站内定价页 2026-12-08）
+  > 注意：官方名是 DesignPrompts；站点 title 是 DesignPrompts；meta description 写 Choose a landing-page template and a look, preview the result, then get a prompt for your coding agent. Free to use, with no sign-up.；h1 口径是 Choose a design. Get the prompt.。规范 URL 用 https://designprompts.dev/（og:url 带尾斜杠）；https://www.designprompts.dev/ 会 308 到 https://designprompts.dev/。About 写明由 Kenneth Wang 制作；页脚/法律材料可见 Mellow Studios LLC。免费 Builder：站内标 Page template (12) 与 Look (48)（当天计数，不要写成永久数字），可预览后复制提示词，无需注册。Pro 另含 LandingKit（21 styles 的 React/Tailwind 组件，经 shadcn CLI 安装）与 Premium Gallery Systems（完整落地页工程、资源、设计规则、提示词与 agent skills）；定价页 2026-12-08 写年付 $180 或季付 $60，另有按月展示 $15。法律页在 /privacy 与 /terms。不要把各 Look、模板或 LandingKit 风格拆成 Skills / Components 条目，也不要和 Visual Skills、UI Skills 合并。
+
 - [Footer](https://www.footer.design) — Curated gallery of website footer inspiration, sortable by type and style.
   > 推荐理由：专门收集网站页脚的灵感图库，可按类型和风格筛选，做站点收尾或对照页脚结构时很直接。
   > Pricing: 免费浏览
