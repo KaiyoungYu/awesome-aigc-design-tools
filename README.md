@@ -19,6 +19,11 @@ Collect great AIGC powered ui ux design tools.
   > Stack: React · Pricing: 免费
   > 注意：ReactBits Creative Tools 的独立产品，正式名称是 Center Stage（不是 Center Satge）。
 
+- [Earshot](https://leonxlnx.github.io/earshot-site/) — Ask a coding agent in plain words for UI and product sound effects; it renders from a 922-design catalogue, including a ready ui set of taps, toggles, notifications and errors.
+  > 推荐理由：给 UI 微交互补界面声响的 agent 工具：用自然语言要 tap / hover / toggle / success / error 等，自带 ui 套装与 webm/mp3 sprite 导出，和浏览器里调参的 Sound Lab 互补。按 Create 收，作为一条产品，不要拆成 Skills，也不要放到 Plugins。
+  > Pricing: MIT 开源免费；渲染出的音效可商用、无需署名
+  > 注意：官方名是 earshot；规范 URL 用 https://leonxlnx.github.io/earshot-site/（仓库 homepage）。源仓库是 https://github.com/Leonxlnx/earshot，作者 Leonxlnx。许可 MIT；文档写明渲染出的音效归渲染者、可商用且无需署名。安装须从 GitHub（PyPI 上的 earshot 是别的项目）：pip install "earshot @ git+https://github.com/Leonxlnx/earshot"；另有 MCP、Claude Code 插件，以及 npx skills add Leonxlnx/earshot。核心对列表读者有用的是 ui 套装（约 17 个界面声）与 agent 工作流；仓库也覆盖游戏/影视 foley，不要写成纯 DAW 或自动配乐产品，也不要和 Sound Lab（https://reactbits.dev/tools/sound-lab）合并。make 走本机 CPU 目录渲染、不加载生成式音频模型；build/listen 会下载 CLAP/AST 等听音模型。2026-12-08 时 GitHub 显示约 6669 star，这是当天计数，不要写成永久数字。
+
 - [Font In Logo](https://www.fontinlogo.com) — Look up which typefaces famous brand logos use, then preview and generate logo-style text in the browser.
   > 推荐理由：查大牌 Logo 用字很直接，还能在站内文字生成器里试同款风格；和 Anyway.Fonts 这类字体预览工具同类，偏「打开就能查/试」而不是字体文件仓库。按 Create 收，不要收到 Fonts（Fonts 分类留给字库与字体服务本身）。
   > Pricing: 查询与预览免费、无需账号；Pro 去水印下载为月付 $9、年付 $29、Lifetime $99（2026-12-08 /pricing）

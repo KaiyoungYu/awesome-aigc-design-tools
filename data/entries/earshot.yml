@@ -1,0 +1,10 @@
+name: Earshot
+url: https://leonxlnx.github.io/earshot-site/
+type: single-tool
+category: create
+blurb: Ask a coding agent in plain words for UI and product sound effects; it renders from a 922-design catalogue, including a ready ui set of taps, toggles, notifications and errors.
+pricing: MIT 开源免费；渲染出的音效可商用、无需署名
+reason: 给 UI 微交互补界面声响的 agent 工具：用自然语言要 tap / hover / toggle / success / error 等，自带 ui 套装与 webm/mp3 sprite 导出，和浏览器里调参的 Sound Lab 互补。按 Create 收，作为一条产品，不要拆成 Skills，也不要放到 Plugins。
+notes: "官方名是 earshot；规范 URL 用 https://leonxlnx.github.io/earshot-site/（仓库 homepage）。源仓库是 https://github.com/Leonxlnx/earshot，作者 Leonxlnx。许可 MIT；文档写明渲染出的音效归渲染者、可商用且无需署名。安装须从 GitHub（PyPI 上的 earshot 是别的项目）：pip install \"earshot @ git+https://github.com/Leonxlnx/earshot\"；另有 MCP、Claude Code 插件，以及 npx skills add Leonxlnx/earshot。核心对列表读者有用的是 ui 套装（约 17 个界面声）与 agent 工作流；仓库也覆盖游戏/影视 foley，不要写成纯 DAW 或自动配乐产品，也不要和 Sound Lab（https://reactbits.dev/tools/sound-lab）合并。make 走本机 CPU 目录渲染、不加载生成式音频模型；build/listen 会下载 CLAP/AST 等听音模型。2026-12-08 时 GitHub 显示约 6669 star，这是当天计数，不要写成永久数字。"
+status: published
+updated: "2026-12-08"
