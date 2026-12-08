@@ -49,6 +49,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 2026-12-04 定价页仍显示 Black Friday 49% off；当前月付 Starter $25、Plus $49、Pro $99（划线价 $49/$89/$149）；年付 $250/$490/$990。不含托管和域名。促销结束后价格可能变化。
   > 注意：与 https://motionsites.ai 是同一团队的两个产品，应分开收录，不要合并。套餐中的 Background Studio access 不是库里已有的 ReactBits Background Studio（https://reactbits.dev/tools/background-studio）。官方 FAQ 写明不托管站点、不配置域名；你下载代码并自行托管，网站归你所有。
 
+- [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) — A Claude Code skill that generates UI in a Nothing-inspired design language — monochrome, typographic, and industrial — as HTML/CSS, SwiftUI, or React/Tailwind.
+  > 推荐理由：可安装的 agent 设计系统 skill：把瑞士排版、OLED 黑、分段进度条与点阵等 Nothing 风格规则打包成 /nothing-design，适合生成界面，而不是一条可粘贴提示词。按 Create 收技能包，不要塞进 Skills，也不要拆 references 单列。
+  > Pricing: MIT 开源免费
+  > 注意：官方名是 Nothing Design Skill；仓库 description 写 A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.。规范 URL 用 https://github.com/dominikmartn/nothing-design-skill（无独立产品站；作者个人站 dominikmart.in 不要当本条规范 URL）。作者 dominikmartn（X @dominikmartn）。许可 MIT。安装是把 nothing-design 目录复制到 ~/.claude/skills/（README：git clone 后 cp -r nothing-design-skill/nothing-design ~/.claude/skills/）。触发方式为 /nothing-design 或说 Nothing style；SKILL.md 写明不要对泛用 UI 任务自动触发。包内含 SKILL.md 与 references/tokens.md、components.md、platform-mapping.md；文档写输出可为 HTML/CSS、SwiftUI 或 React/Tailwind，字体栈含 Space Grotesk、Space Mono、Doto。同作者另有 Ocelli、hue、Harp，不要和本条合并。2026-12-08 时 GitHub 显示约 2927 star，这是当天计数，不要写成永久数字。
+
 - [Onlook](https://onlook.com/) — The Cursor for Designers
   > 推荐理由：定位清晰的「设计师版 Cursor」，把 AI 直接嵌进设计制作流程。
 

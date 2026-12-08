@@ -1,0 +1,10 @@
+name: Nothing Design Skill
+url: https://github.com/dominikmartn/nothing-design-skill
+type: single-tool
+category: create
+blurb: A Claude Code skill that generates UI in a Nothing-inspired design language — monochrome, typographic, and industrial — as HTML/CSS, SwiftUI, or React/Tailwind.
+pricing: MIT 开源免费
+reason: 可安装的 agent 设计系统 skill：把瑞士排版、OLED 黑、分段进度条与点阵等 Nothing 风格规则打包成 /nothing-design，适合生成界面，而不是一条可粘贴提示词。按 Create 收技能包，不要塞进 Skills，也不要拆 references 单列。
+notes: "官方名是 Nothing Design Skill；仓库 description 写 A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.。规范 URL 用 https://github.com/dominikmartn/nothing-design-skill（无独立产品站；作者个人站 dominikmart.in 不要当本条规范 URL）。作者 dominikmartn（X @dominikmartn）。许可 MIT。安装是把 nothing-design 目录复制到 ~/.claude/skills/（README：git clone 后 cp -r nothing-design-skill/nothing-design ~/.claude/skills/）。触发方式为 /nothing-design 或说 Nothing style；SKILL.md 写明不要对泛用 UI 任务自动触发。包内含 SKILL.md 与 references/tokens.md、components.md、platform-mapping.md；文档写输出可为 HTML/CSS、SwiftUI 或 React/Tailwind，字体栈含 Space Grotesk、Space Mono、Doto。同作者另有 Ocelli、hue、Harp，不要和本条合并。2026-12-08 时 GitHub 显示约 2927 star，这是当天计数，不要写成永久数字。"
+status: published
+updated: "2026-12-08"
