@@ -1,0 +1,10 @@
+name: Better Icons
+url: https://github.com/better-auth/better-icons
+type: single-tool
+category: create
+blurb: MCP server and CLI that search 200k+ icons across 150+ collections and sync chosen icons into your project icons file.
+pricing: MIT 开源免费
+reason: 解决 AI 写界面时找不到/乱造图标的问题：按语义搜索多库图标，并可直接写入项目的 icons 文件，和 Lucide、Qing Icon、Hugeicons 这类图标库本身互补。按 Create 收工具，不要收到 Components（Components 留给图标库产品），也不要拆成 Skills。
+notes: "官方名是 Better Icons；规范 URL 用源仓库 https://github.com/better-auth/better-icons（better-auth 组织）。许可 MIT。安装可用 npx skills add better-auth/better-icons，或 npm/bun 全局装 better-icons；MCP 用 npx better-icons setup（Cursor / Claude Code / Windsurf 等）。README 写 200,000+ icons、150+ collections，以及 auto-learning 与 sync_icon；这些是文档口径，不要把具体库计数写成永久数字。和已收录的 Lucide / Qing Icon / Hugeicons / Remix Icon 不要合并。2026-12-08 时 GitHub 显示约 1515 star，这是当天计数，不要写成永久数字。"
+status: published
+updated: "2026-12-08"

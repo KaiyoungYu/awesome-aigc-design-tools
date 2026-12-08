@@ -14,6 +14,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 全库一次性 $49（终身访问、含未来更新与商用许可，2026-12-08 /pricing）；部分素材与工具可免费试用；Gradient Lab 免费导出至 1080p，更高分辨率属 Pro
   > 注意：官方名是 Backgrounds Supply；规范 URL 用 https://backgrounds.supply（canonical 与 og:url 均为该地址；https://www.backgrounds.supply 会 301 到 apex）。定价页 2026-12-08 写 2,249 handcrafted backgrounds across 59 collections、One payment of $49，这是当天官方计数与价格，不要写成永久数字。站内另有 Gradient Lab（https://backgrounds.supply/gradient-lab）以及 /tools 下的一批免费背景/渐变生成器；它们属于同一产品，notes 可提及，但不要拆成单独条目。不要把各个 wallpaper 合集页拆开单列。
 
+- [Better Icons](https://github.com/better-auth/better-icons) — MCP server and CLI that search 200k+ icons across 150+ collections and sync chosen icons into your project icons file.
+  > 推荐理由：解决 AI 写界面时找不到/乱造图标的问题：按语义搜索多库图标，并可直接写入项目的 icons 文件，和 Lucide、Qing Icon、Hugeicons 这类图标库本身互补。按 Create 收工具，不要收到 Components（Components 留给图标库产品），也不要拆成 Skills。
+  > Pricing: MIT 开源免费
+  > 注意：官方名是 Better Icons；规范 URL 用源仓库 https://github.com/better-auth/better-icons（better-auth 组织）。许可 MIT。安装可用 npx skills add better-auth/better-icons，或 npm/bun 全局装 better-icons；MCP 用 npx better-icons setup（Cursor / Claude Code / Windsurf 等）。README 写 200,000+ icons、150+ collections，以及 auto-learning 与 sync_icon；这些是文档口径，不要把具体库计数写成永久数字。和已收录的 Lucide / Qing Icon / Hugeicons / Remix Icon 不要合并。2026-12-08 时 GitHub 显示约 1515 star，这是当天计数，不要写成永久数字。
+
 - [Center Stage](https://reactbits.dev/tools/center-stage) — Turn screenshots or screen recordings into device-framed product shots with 3D tilt, depth of field, shadows and typography; export 4K images/video or GIF.
   > 推荐理由：把原始截图/录屏直接变成有景深、设备与光影的发布演示，补齐从界面做到产品展示的最后一步；比纯静态 mockup 更能处理视频和 GIF。
   > Stack: React · Pricing: 免费
@@ -62,10 +67,20 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 素材库免费（新建设计与 PRD 各体验 1 次）；Pro 买断早鸟 ¥99（至 2026-12-15），之后 ¥199，后续版本免费更新
   > 注意：仅 macOS 14+（Apple 芯片与 Intel）。应用暂未公证。数据默认存在本地「文稿/SpaceDesign」，仅在自备 API Key 生成或手动推送飞书时联网。Pro 激活码绑定 1 台 Mac。作者 空格.space（@kongge_space）。安装包与反馈 https://github.com/SpaceZephyr/space-design-releases。旧域名 design.konge.space 为同一产品。
 
+- [Taste Skill](https://tasteskill.dev) — An agent skill that builds company sites with a dealt design system, real photographs, and browser self-checks instead of generic AI landing pages.
+  > 推荐理由：给 coding agent 用的站点设计 skill：配色/字体/版式与素材库，再在真浏览器里按多宽度自检边距与空段，适合做落地页而不是再写一条提示词。按 Create 收产品，不要拆成 Skills，也不要放到 Plugins。
+  > Pricing: MIT 开源免费；无需 API key
+  > 注意：官方名是 Taste Skill；规范 URL 用 https://tasteskill.dev（仓库 homepage）。源仓库 https://github.com/Leonxlnx/taste-skill，作者 Leonxlnx（X @lexnlin）。许可 MIT。当前主技能安装名为 design-taste-frontend：npx skills add Leonxlnx/taste-skill（文档亦写 npx skills add … --skill "design-taste-frontend"）。需要 Node 22+ 与 Chrome/Edge/Chromium；可选 ffmpeg。旧版 taste / redesign / output / soft 等已迁到 taste-skill-classics、imagegen-skills、unlazy 等仓库，不要把它们拆成额外条目。同作者另有 Earshot 与 TasteCode（tastecode.dev 桌面应用），本条只收 Taste Skill，不要合并。不要把作者邮箱写进条目。2026-12-08 时 GitHub 显示约 126907 star，这是当天计数，不要写成永久数字。
+
 - [Texture Lab](https://reactbits.dev/tools/texture-lab) — Style photos, videos or camera input with 160 one-click looks and 75+ stackable animated effects, then export image, video, GIF or a shareable style.
   > 推荐理由：把 ASCII、半调、故障、玻璃等风格素材制作做成可叠加的实时编辑器，不只展示组件而是能直接产出图片/视频/GIF，做不同质感视觉很省事。
   > Stack: React, WebGL · Pricing: 免费
   > 注意：ReactBits Creative Tools 的独立产品；官方页面列有 160 一键风格与 75+ 可叠加动效。
+
+- [UI Design Brain](https://github.com/carmahhawwari/ui-design-brain) — A Cursor skill with best practices, layouts, and anti-patterns for 60+ UI components, plus five style presets for production-grade interfaces.
+  > 推荐理由：给 Cursor agent 补组件级设计知识（最佳实践、常见布局、反模式与无障碍要点），并带 SaaS / 极简 / 企业 / 创意 / 数据仪表盘五种方向，适合生成界面时减少「模板感」。按 Create 收技能包，不要塞进 Skills（Skills 只收单条可粘贴提示词），也不要把 60 个组件拆开单列。
+  > Pricing: MIT 开源免费
+  > 注意：官方名是 UI Design Brain；规范 URL 用 https://github.com/carmahhawwari/ui-design-brain。作者 carmahhawwari。许可 MIT（LICENSE.txt）。安装是把仓库放进 ~/.cursor/skills/ui-design-brain 或项目 .cursor/skills/。核心文件是 SKILL.md 与 components.md；组件数据来源注明 component.gallery。README 写 60 components 与 5 style presets，这是当天文档口径，不要写成永久数字。不要和 Impeccable、Taste Skill 或 UI Skills 目录合并。2026-12-08 时 GitHub 显示约 917 star，这是当天计数，不要写成永久数字。
 
 - [UIZard](https://uizard.io/) — Visualize, communicate, and iterate on wireframes and prototypes in minutes. Empower your product team with AI!
   > 推荐理由：把线框、沟通、迭代压到分钟级，适合产品/设计团队快速对齐界面方案。
@@ -316,6 +331,11 @@ Collect great AIGC powered ui ux design tools.
   > 推荐理由：Ian 策展的设计灵感画廊，并配有 Design Vocabulary：官方写明 105 条视觉设计术语，带交互式 Before/After，以及可直接给 AI 的 prompt，能把「说不清哪里不对」转成可执行指令，和只做作品集陈列的灵感站互补。
   > Pricing: 免费浏览
   > 注意：收录首页 https://topinspo.design，不要用带 ?feel=new 的分页。词汇页规范 URL 是 https://topinspo.design/vocabulary；?feel=new 只按最新 addedAt 日期筛选词条（源码中 2026-12-02 为 5 条）。Design Components / Design Prompts 导航标注 Coming soon。站点无定价页或许可证页；侧栏推广的 Design Engineer Notes 课程在 denotes.dev，不是本站定价。源码中画廊 latest 为 562 条，工具清单 80 个，Skills 88 个（starsCheckedAt: 2026-11-18）；这些是前端数据计数，站点未在对外文案中公布画廊或工具总数。作者在站内自称产品设计师 Ian（ianneo.xyz），并展示 Dribbble 10k+ followers、GitHub 10k+ stars、Twitter 10k+ followers。robots.txt Content-Signal: search=yes, ai-train=no, use=reference。
+
+- [UI Skills](https://www.ui-skills.com/) — A curated catalog of design-engineering agent skills — with CLI and MCP — spanning UI polish, accessibility, motion, and frontend craft.
+  > 推荐理由：面向设计工程的 Agent Skills 目录站，可浏览并经 CLI / MCP 接到 agent；适合挑技能、对照主题，而不是某一条提示词。按 Inspiration 收目录本身，不要拆 registry 里的技能，也不要收到 Skills。
+  > Pricing: 免费浏览与连接；未见独立付费墙
+  > 注意：官方名是 UI Skills；规范 URL 用 https://www.ui-skills.com/（https://ui-skills.com/ 会 301 到 www）。2026-12-08 的 /skills/registry.json 列出约 864 条技能（含 baseline-ui、fixing-accessibility、frontend-design、impeccable 等第三方条目），这是当天目录计数，不要写成永久数字，也不要把「约 15 个自有 skill」写成产品口径。站内另有 CLI 与 MCP 入口；本条收目录站，不要和 Visual Skills（https://visualskills.dev/）合并，也不要把 Impeccable 等已单独收录的产品再拆进 Skills。
 
 - [Visual Skills](https://visualskills.dev/) — A directory of visual GitHub agent skills — covering UI, video, illustration, 3D, presentations, and more — with collected demo videos and stills so you can preview the results.
   > 推荐理由：这是一个视觉向 Skills 的目录站，按 GitHub 仓库收录 3D、视频、生图、图表、PPT、动画和设计等方向的技能，并配有预览图和演示视频，适合找灵感或给 Agent 挑技能时对照效果。它不是某一条提示词，也不是作者的个人主页，按 Inspiration 里的灵感目录来收，链到首页。

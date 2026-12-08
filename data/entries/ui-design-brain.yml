@@ -1,0 +1,10 @@
+name: UI Design Brain
+url: https://github.com/carmahhawwari/ui-design-brain
+type: single-tool
+category: create
+blurb: A Cursor skill with best practices, layouts, and anti-patterns for 60+ UI components, plus five style presets for production-grade interfaces.
+pricing: MIT 开源免费
+reason: 给 Cursor agent 补组件级设计知识（最佳实践、常见布局、反模式与无障碍要点），并带 SaaS / 极简 / 企业 / 创意 / 数据仪表盘五种方向，适合生成界面时减少「模板感」。按 Create 收技能包，不要塞进 Skills（Skills 只收单条可粘贴提示词），也不要把 60 个组件拆开单列。
+notes: "官方名是 UI Design Brain；规范 URL 用 https://github.com/carmahhawwari/ui-design-brain。作者 carmahhawwari。许可 MIT（LICENSE.txt）。安装是把仓库放进 ~/.cursor/skills/ui-design-brain 或项目 .cursor/skills/。核心文件是 SKILL.md 与 components.md；组件数据来源注明 component.gallery。README 写 60 components 与 5 style presets，这是当天文档口径，不要写成永久数字。不要和 Impeccable、Taste Skill 或 UI Skills 目录合并。2026-12-08 时 GitHub 显示约 917 star，这是当天计数，不要写成永久数字。"
+status: published
+updated: "2026-12-08"
