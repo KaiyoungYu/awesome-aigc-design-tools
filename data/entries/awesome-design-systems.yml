@@ -1,0 +1,10 @@
+name: Awesome Design Systems
+url: https://github.com/alexpate/awesome-design-systems
+type: single-tool
+category: learn
+blurb: A curated awesome-list of company and product design systems, tagged for components, voice & tone, designer kits, and public source.
+pricing: 免费（Unlicense）
+reason: 把各家设计系统收成一张可查的表，按 Components / Voice & Tone / Designers Kit / Source code 标注能力，适合对照现成 design system 与找参考实现，而不是某一家的系统本身。按 Learn 收目录，不要把表里的系统拆开单列。
+notes: "官方名是 Awesome Design Systems；仓库 description 写 A collection of awesome design systems；维护者 alexpate。规范 URL 用 https://github.com/alexpate/awesome-design-systems（短链 https://git.io/design-systems 会 301 到该仓库）。许可 Unlicense。README 用表格列出各系统，并定义 Components、Voice & Tone、Designers Kit、Source code 等标签；2026-12-08 约有 160 行系统条目、GitHub 约 26510 star，这是当天计数，不要写成永久数字。默认分支 master。按 Learn 收列表本身，不要把 Ant Design、Primer 等表内项目拆成 Components 或 Inspiration 条目，也不要和 UI Style Guides 合并。"
+status: published
+updated: "2026-12-08"
