@@ -1,0 +1,10 @@
+name: The Component Gallery
+url: https://component.gallery/
+type: single-tool
+category: inspiration
+blurb: A reference repository of interface components drawn from real-world design systems, comparing how different systems name, design, and document each component.
+pricing: 免费
+reason: 把各家设计系统里的同一类组件（Accordion、Tabs、Pagination 等）放在一起对照，附定义、别名、截图和指向原系统的链接，适合给组件命名、设计新组件或搭建自己的 design system 时查参考。它本身不提供可安装的组件代码，按 Inspiration 收参考图库本身，不要放 Components 或 Learn。
+notes: "官方名是 The Component Gallery（条目名可简称 Component Gallery，以站点为准）；meta description 写 An up-to-date repository of interface components based on examples from the world of design systems, designed to be a reference for anyone building user interfaces. 规范 URL 用 https://component.gallery/（canonical 与 og:url 均为该地址，带尾斜线）；https://www.component.gallery/ 会 301 到 apex。项目作者 Iain Bean，用 Astro 构建、数据来自 Airtable、托管在 Cloudflare Pages。首页 2026-12-08 写 60 components, 95 design systems, 2,671 examples，这是当天官方计数，不要写成永久数字。About 页明确说 unlike a component library, most of these components aren't ready to use off-the-shelf，因此不要收到 Components。按 Inspiration 收横向对照图库；与 Awesome Design Systems（Learn）互补：那个按系统列表，本站按组件类型对照；About 页也把 Awesome Design Systems 列为相关资源。不要把站内列出的各设计系统拆开单列，也不要和 Learn 的 UI Style Guides 合并。已收录的 UI Design Brain（Create）注明组件数据来源是 component.gallery，二者是不同条目，不要合并。未见定价页或付费墙。"
+status: published
+updated: "2026-12-08"

@@ -1,0 +1,10 @@
+name: Mobbin
+url: https://mobbin.com
+type: single-tool
+category: inspiration
+blurb: UI & UX design reference library of shipped mobile and web app screens, flows, and animations, searchable by pattern, with an MCP for AI agents.
+pricing: 免费有限（Apps / Sites 有限，Flows、Animations、Search 不含）；Pro 年付折合 ¥1,500/月；Team 年付折合 ¥2,400/人/月；MCP 仅 Pro / Team（日本地区显示价，2026-12-08）
+reason: 收录大量已上线 App 和网站的真实截图、流程与动效，可按界面模式（onboarding、paywall 等）检索，适合做产品 UI 前做设计调研；MCP 可让 Cursor、Claude 等代理直接取参考。是应用界面灵感的头部库。
+notes: "官方名是 Mobbin；站点 title 是 Mobbin — UI & UX design inspiration for mobile & web apps。规范 URL 用 https://mobbin.com（canonical 为 https://mobbin.com，og:url 为 https://mobbin.com）；https://www.mobbin.com/ 会 308 到 apex。首页写 over 600,000 shipped screens，这是官方口径，不要写成永久精确总数；首页写 2018 年始于 Jiho 的 Dropbox 截图文件夹。定价页按访问地区显示日元：Pro ¥1,500/月（年付，年费 ¥18,000；季付 ¥6,750）、Team ¥2,400/人/月（年付，年费 ¥28,800；季付 ¥10,800）、Enterprise 定制；Finance+ 为 Team/Enterprise 的附加项（年付 ¥718,200/年，折合 ¥59,850/月）。其他地区可能显示美元等其他币种，不要把日元写成全球统一价。免费档：Apps/Sites 有限、不含 Flows/Animations/Search、收藏最多 3 个。MCP 仅 Pro 与 Team。不要和 60fps（Motion，App 动效）合并。"
+status: published
+updated: "2026-12-08"

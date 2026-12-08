@@ -287,6 +287,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费浏览；可投稿
   > 注意：官网未公布作品总数。2026-12-04 的 sitemap 中有 523 个 /cta/{slug} 详情页，这是 sitemap 计数，不是官方宣传数字。规范 URL 用 https://cta.gallery（会跳到 www）。创始人 Salim Lunat 在 About 页写过受到 footer.design 启发，但本条与 Footer 仍是两个独立站点，不要合并。
 
+- [Curated](https://curated.design/) — Hand-picked gallery of live websites and landing pages, tagged by industry and style, with each site cut into sections and written up as a design.md for coding agents.
+  > 推荐理由：人工逐个审核已上线的网站并按行业与风格归档，每条都跳转到真实站点；Pro 把落地页拆成 hero、定价表、FAQ 等区块，并为每个站点写 design.md（颜色、字体、字号阶梯、间距、圆角、动效），还能通过 MCP 交给 Claude Code / Cursor / Codex 先找参考再写代码。适合做网页与落地页时找真实参考。
+  > Pricing: 浏览免费；Pro $9/月或 $90/年（区块库、每个站点的完整 design.md、MCP、无限收藏与高级筛选）
+  > 注意：官方名是 Curated；站点 title 是 Web design inspiration from real, live websites — Curated，由 Craftwork 团队制作。规范 URL 用 https://curated.design/（canonical 与 og:url 均为该地址，带尾斜线）；https://www.curated.design/ 会 302 到 apex。首页 2026-12-08 写 2,940 websites，这是当天计数，不要写成永久数字。定价页写浏览免费；Pro $9/月或 $90/年（年付折合 $7.50/月，Save 17%），含区块库、design.md 全文、MCP、无限收藏与高级筛选；免费会员可解锁任意两个区块的 prompt、图片与 tokens。MCP 为 https://curated.design/api/mcp/，需 Pro，另有配套 SKILL.md。Store 卖 Craftwork 的 Framer 模板，是站内商店，不要拆开单列。新站投稿当天显示暂时暂停。定价 FAQ 里的投稿支持邮箱不要写进条目。不要和 One Page Love、DesignPrompts、CTA.gallery 合并。
+
 - [Designeer](https://designeer.xyz/) — Hand-curated catalogue of design inspiration, UI/motion resources, tools, and portfolios for designers and developers.
   > 推荐理由：手挑的设计工程师向目录——灵感站、UI/动效/字体资源、工具与作品集（数百条量级），缺灵感时翻一圈很管用；站内也收录 Agents/MCP 相关工具。
   > Pricing: 免费浏览
@@ -322,6 +327,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费浏览与加入；另有 Layers Plus 订阅（站内有 Plus 相关入口，2026-12-08 未见独立 /pricing 页）
   > 注意：官方名是 Layers；站点 title 是 Layers | A home for designers；tagline / meta 写 A home for designers、Explore the latest design layers from the community。规范 URL 用 https://layers.to/（og:url 带尾斜杠）；https://www.layers.to/ 会 301 到 https://layers.to/。创始人 Liam McCabe，About 写明 2022 年启动，面向设计师与 maker，可分享进行中或完成的作品、关注、反馈，并有 /jobs。浏览与注册免费；另有 Layers Plus（站内有 Plus badge / 相关资源），2026-12-08 访问 /pricing 为 404，不要把第三方评测里的具体月费写成站内已核对定价。/topics 提供按主题聚合的灵感（当天可见 mobile-ui、dashboard、templates、bento-grid、hero-section 等约 50 个主题 slug），适合按组件类型找参考，不要把主题页或单个设计师作品拆成 collection / Portfolios。法律页在 /legal/privacy-policy 与 /legal/terms-and-conditions。不要和 Dribbble、Behance、Inspora、Topinspo 合并。
 
+- [Mobbin](https://mobbin.com) — UI & UX design reference library of shipped mobile and web app screens, flows, and animations, searchable by pattern, with an MCP for AI agents.
+  > 推荐理由：收录大量已上线 App 和网站的真实截图、流程与动效，可按界面模式（onboarding、paywall 等）检索，适合做产品 UI 前做设计调研；MCP 可让 Cursor、Claude 等代理直接取参考。是应用界面灵感的头部库。
+  > Pricing: 免费有限（Apps / Sites 有限，Flows、Animations、Search 不含）；Pro 年付折合 ¥1,500/月；Team 年付折合 ¥2,400/人/月；MCP 仅 Pro / Team（日本地区显示价，2026-12-08）
+  > 注意：官方名是 Mobbin；站点 title 是 Mobbin — UI & UX design inspiration for mobile & web apps。规范 URL 用 https://mobbin.com（canonical 为 https://mobbin.com，og:url 为 https://mobbin.com）；https://www.mobbin.com/ 会 308 到 apex。首页写 over 600,000 shipped screens，这是官方口径，不要写成永久精确总数；首页写 2018 年始于 Jiho 的 Dropbox 截图文件夹。定价页按访问地区显示日元：Pro ¥1,500/月（年付，年费 ¥18,000；季付 ¥6,750）、Team ¥2,400/人/月（年付，年费 ¥28,800；季付 ¥10,800）、Enterprise 定制；Finance+ 为 Team/Enterprise 的附加项（年付 ¥718,200/年，折合 ¥59,850/月）。其他地区可能显示美元等其他币种，不要把日元写成全球统一价。免费档：Apps/Sites 有限、不含 Flows/Animations/Search、收藏最多 3 个。MCP 仅 Pro 与 Team。不要和 60fps（Motion，App 动效）合并。
+
 - [Motionin](https://www.motionin.design) — Premium library of physics-based, cursor-responsive web sections — copy each section's prompt and spec into an AI coding tool to rebuild it.
   > 推荐理由：面向 Claude Code、Codex、Cursor 等 AI 编程工具的付费动效区块提示词库，每个区块附好 prompt 和 spec，复制即可做出同款；和只做静态灵感收藏的站、以及整站级提示词库 MotionSites 互补。按 Inspiration 收，不要收到 Motion 分类或 Skills。
   > Pricing: 2026-12-08 的 /pricing：月付 $9（每月解锁 3 个区块，已解锁的可保留）；Lifetime 创始价 $99 一次（文案写 Founding rate — $149 after Sunday, December 13）；另有 Motion Club 代建服务（与本条库分开）。促销或创始价结束后价格可能变化。
@@ -337,15 +347,30 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 首页可浏览公开画廊；深度功能需登录或邀请，未见对外公布的订阅定价
   > 注意：官方名是 on.design；About 页写 Design, together — again，运营者写明 Operated by Charles Patterson, trading as on.design。规范 URL 用 https://on.design（canonical 与 og:url 均为该地址）。首页 Gallery 可公开浏览；Request invite / Sign in 后才能用社区功能，/discover 会跳到登录页。本站与 Godly / Recent 无关：Godly 的继任站是 Recent（https://recent.design），不要声称 godly.website 并入 on.design。不要把站内设计师个人页拆进 Portfolios。
 
+- [One Page Love](https://onepagelove.com) — One-page website inspiration gallery running since 2008, with page sections, typefaces, templates, and an MCP that lets AI agents study real sites and sections.
+  > 推荐理由：2008 年起人工挑选的单页网站灵感库，可按类别、风格、平台、技术筛选，另有按区块（social proof、testimonials、pricing 等）拆分的参考和字体索引；MCP 让 Claude Code / Codex / Cursor 检索真实网站与区块截图再做设计。做落地页、单页站时是老牌参考源。
+  > Pricing: 灵感库免费浏览；模板单独售卖（有免费和付费，首页可见 FREE 到 $39）；MCP 测试期免费、无需账号
+  > 注意：官方名是 One Page Love；站点 title 是 One Page Love — One Page Website Inspiration and Templates。规范 URL 用 https://onepagelove.com（canonical 与 og:url 均为该地址，不带尾斜线）；https://www.onepagelove.com/ 当天返回 525，不要用 www。About 页写 2008 年 3 月由 Rob Hope 上线；2026 年 7 月被 Some Studio 收购（负责人 Piet Terheyden）。API 页写 20,000+ curated sites going back to 2008，这是官方口径；API 仍在开发，beta 访问需登记邮箱。MCP 页写 currently free during beta、无需 One Page Love 账号或 API key、有频率限制。模板市场有免费与付费模板，这是第三方/自有模板售卖，不要把模板拆开单列。不要和 Curated、DesignPrompts、CTA.gallery、Footer 合并。
+
 - [perfolios](https://directoryyy.com) — A hand-picked directory of designer, developer, and studio portfolio sites, filterable by style, for inspiration.
   > 推荐理由：这是一个精选作品集导航站，按风格收录设计师、开发者和工作室的个人站，适合找灵感时翻看。它不是某一个设计师的个人主页，按 Inspiration 里的灵感目录来收，链到首页。
   > Pricing: 免费浏览
   > 注意：官方品牌名是 perfolios，域名是 directoryyy.com；JSON-LD 把 directoryyy、perfolios.、directoryyy.com 列为别名。规范 URL 用 https://directoryyy.com（https://www.directoryyy.com 无法正常打开）。首页文案写 353 portfolios and counting；2026-12-04 的 JSON-LD ItemList 也是 353 条，这是当时的官方计数，不要写成未核对的 309 或把 353 写成固定总数。风格筛选为 All、Minimal、Thoughtful、Playful、Creative、Showcase；Minimal 只是其中一个筛选（当天页内数据为 76 条），不要把整站写成只收极简站。浏览免费，未见定价页或付费墙。投稿入口在首页 “Know one that belongs here? / submit it”，没有独立 /submit 页。有赞助位（当天展示 Kobra）。页脚写 curated by shawn，X 为 @zzzzshawn，作者站是 https://shwn.design；Shawn 本人的作品集也在目录里，不要和本条合并。也不要把目录里的站点拆成 collection，或逐条收进 Portfolios。
 
+- [Rebrand Gallery](https://www.rebrand.gallery) — Curated reference library of rebrands and brand identities, with reveal videos, brand bentos, and shots filterable by industry, style, typeface, color, and studio.
+  > 推荐理由：专门收品牌重塑与品牌识别案例，配有品牌发布视频、bento 拼版和大量 shots，可按行业、风格、字体、颜色、工作室筛选，适合做品牌、logo、视觉识别时找参考；另有 MCP 可在 Claude / ChatGPT / Cursor 里检索品牌参考（需 Pro）。
+  > Pricing: 免费账号可浏览 intro 与 bento、每天 200 张 shots、搜索结果有限；Pro 月付 €7，年付 €59（折合 €4.92/月）；Teams 页显示 €6.25/席位/月（2026-12-08）
+  > 注意：官方名是 Rebrand Gallery（品牌简称 Rebrand）；站点 title 是 Rebrand Gallery — Rebranding Examples & Brand Identity Inspiration。规范 URL 用 https://www.rebrand.gallery（canonical 与 og:url 均为该地址，不带尾斜线）；https://rebrand.gallery/ 会 308 到 www。About 页写由 Sahkyo 于 2023 年 7 月创办。定价页 2026-12-08 默认年付视图：Free €0；Pro €4.92/月；Teams €6.25/席位/月（3 席起）。页面数据中的 Stripe 价格为 Rebrand Pro 月付 €7、年付 €59，另有月付 €2 与年付 €20 两档价格，页面未标明对应哪一档（FAQ 提到 early Legacy plan），不要写进定价。年付标 -30%。定价页计数 855 brands、16,639 shots，这是当天计数。投稿免费，入选后收费 €99 获得永久展示位（这是投稿展示费，不是订阅）。MCP 地址 https://mcp.rebrand.gallery/mcp，FAQ 写明搜索需要 Rebrand Pro。不要把投稿联系邮箱写进条目。
+
 - [Recent](https://recent.design) — Daily curated design inspiration feed spanning websites, interfaces, branding, motion, and more — plus Tools, Skills, and Jobs directories on the same site.
   > 推荐理由：每天更新的设计灵感合集，开工前刷几分钟找方向很方便；覆盖面比只收网站的图库更广，也和 Inspora、Topinspo 这类灵感站互补。按 Inspiration 收，链到首页，不要把站内 Tools 或 Skills 子目录拆开单列。
   > Pricing: 免费浏览（靠赞助与招聘位）
   > 注意：官方名是 Recent；站点 title 是 Recent — Design Inspiration。规范 URL 用 https://recent.design（canonical 与 og:url 均为该地址，不要用 www）。Info 页写明 Recent also takes the place of Godly；https://godly.website 会 301 到 http://recent.design/?ref=godly，因此 Godly 的继任站是 Recent，不要写成并入 on.design。导航另有 Launch Videos、Websites、OG Images、App Screenshots、App Icons、Resources、Tools、Skills、Jobs；/skills 与 /tools 是同一产品下的目录，不要拆开单列，也不要收到 Skills 或 Create。浏览首页不需要账号；登录后可收藏、投稿等。赞助与招聘位是站点变现方式，不要写成付费墙。
+
+- [The Component Gallery](https://component.gallery/) — A reference repository of interface components drawn from real-world design systems, comparing how different systems name, design, and document each component.
+  > 推荐理由：把各家设计系统里的同一类组件（Accordion、Tabs、Pagination 等）放在一起对照，附定义、别名、截图和指向原系统的链接，适合给组件命名、设计新组件或搭建自己的 design system 时查参考。它本身不提供可安装的组件代码，按 Inspiration 收参考图库本身，不要放 Components 或 Learn。
+  > Pricing: 免费
+  > 注意：官方名是 The Component Gallery（条目名可简称 Component Gallery，以站点为准）；meta description 写 An up-to-date repository of interface components based on examples from the world of design systems, designed to be a reference for anyone building user interfaces. 规范 URL 用 https://component.gallery/（canonical 与 og:url 均为该地址，带尾斜线）；https://www.component.gallery/ 会 301 到 apex。项目作者 Iain Bean，用 Astro 构建、数据来自 Airtable、托管在 Cloudflare Pages。首页 2026-12-08 写 60 components, 95 design systems, 2,671 examples，这是当天官方计数，不要写成永久数字。About 页明确说 unlike a component library, most of these components aren't ready to use off-the-shelf，因此不要收到 Components。按 Inspiration 收横向对照图库；与 Awesome Design Systems（Learn）互补：那个按系统列表，本站按组件类型对照；About 页也把 Awesome Design Systems 列为相关资源。不要把站内列出的各设计系统拆开单列，也不要和 Learn 的 UI Style Guides 合并。已收录的 UI Design Brain（Create）注明组件数据来源是 component.gallery，二者是不同条目，不要合并。未见定价页或付费墙。
 
 - [Topinspo](https://topinspo.design) — Design inspiration gallery curated by Ian, with a short tools list, GitHub skills for AI agents, and 105 visual design terms with interactive before/after examples you can turn into prompts.
   > 推荐理由：Ian 策展的设计灵感画廊，并配有 Design Vocabulary：官方写明 105 条视觉设计术语，带交互式 Before/After，以及可直接给 AI 的 prompt，能把「说不清哪里不对」转成可执行指令，和只做作品集陈列的灵感站互补。
