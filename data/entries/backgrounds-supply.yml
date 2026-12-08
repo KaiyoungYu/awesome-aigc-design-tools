@@ -1,0 +1,10 @@
+name: Backgrounds Supply
+url: https://backgrounds.supply
+type: single-tool
+category: create
+blurb: Handcrafted and AI-generated backgrounds, wallpapers, and gradients for projects, with free browser tools including Gradient Lab.
+pricing: 全库一次性 $49（终身访问、含未来更新与商用许可，2026-12-08 /pricing）；部分素材与工具可免费试用；Gradient Lab 免费导出至 1080p，更高分辨率属 Pro
+reason: 补网页、演示和产品视觉用的背景与渐变素材，同时带一批浏览器内生成器，比纯图库更适合「直接出图」。按 Create 收主站，不要把单个合集或工具拆开单列。
+notes: "官方名是 Backgrounds Supply；规范 URL 用 https://backgrounds.supply（canonical 与 og:url 均为该地址；https://www.backgrounds.supply 会 301 到 apex）。定价页 2026-12-08 写 2,249 handcrafted backgrounds across 59 collections、One payment of $49，这是当天官方计数与价格，不要写成永久数字。站内另有 Gradient Lab（https://backgrounds.supply/gradient-lab）以及 /tools 下的一批免费背景/渐变生成器；它们属于同一产品，notes 可提及，但不要拆成单独条目。不要把各个 wallpaper 合集页拆开单列。"
+status: published
+updated: "2026-12-08"

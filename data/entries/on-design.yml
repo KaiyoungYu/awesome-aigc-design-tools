@@ -1,0 +1,10 @@
+name: on.design
+url: https://on.design
+type: single-tool
+category: inspiration
+blurb: Invite-only designer community and gallery where members share work, follow peers, and browse UI, branding, and web design posts ranked by the community.
+pricing: 首页可浏览公开画廊；深度功能需登录或邀请，未见对外公布的订阅定价
+reason: 设计师社区和公开灵感画廊合在一处，适合看同侪作品与趋势；邀请制、偏社交，但仍可作为 Inspiration 参考源。用户明确要求收录。按 Inspiration 收，链到首页，不要把成员主页拆开单列，也不要收到 Portfolios。
+notes: "官方名是 on.design；About 页写 Design, together — again，运营者写明 Operated by Charles Patterson, trading as on.design。规范 URL 用 https://on.design（canonical 与 og:url 均为该地址）。首页 Gallery 可公开浏览；Request invite / Sign in 后才能用社区功能，/discover 会跳到登录页。本站与 Godly / Recent 无关：Godly 的继任站是 Recent（https://recent.design），不要声称 godly.website 并入 on.design。不要把站内设计师个人页拆进 Portfolios。"
+status: published
+updated: "2026-12-08"

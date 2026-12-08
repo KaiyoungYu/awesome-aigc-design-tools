@@ -1,0 +1,10 @@
+name: Recent
+url: https://recent.design
+type: single-tool
+category: inspiration
+blurb: Daily curated design inspiration feed spanning websites, interfaces, branding, motion, and more — plus Tools, Skills, and Jobs directories on the same site.
+pricing: 免费浏览（靠赞助与招聘位）
+reason: 每天更新的设计灵感合集，开工前刷几分钟找方向很方便；覆盖面比只收网站的图库更广，也和 Inspora、Topinspo 这类灵感站互补。按 Inspiration 收，链到首页，不要把站内 Tools 或 Skills 子目录拆开单列。
+notes: "官方名是 Recent；站点 title 是 Recent — Design Inspiration。规范 URL 用 https://recent.design（canonical 与 og:url 均为该地址，不要用 www）。Info 页写明 Recent also takes the place of Godly；https://godly.website 会 301 到 http://recent.design/?ref=godly，因此 Godly 的继任站是 Recent，不要写成并入 on.design。导航另有 Launch Videos、Websites、OG Images、App Screenshots、App Icons、Resources、Tools、Skills、Jobs；/skills 与 /tools 是同一产品下的目录，不要拆开单列，也不要收到 Skills 或 Create。浏览首页不需要账号；登录后可收藏、投稿等。赞助与招聘位是站点变现方式，不要写成付费墙。"
+status: published
+updated: "2026-12-08"

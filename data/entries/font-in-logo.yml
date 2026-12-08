@@ -1,0 +1,10 @@
+name: Font In Logo
+url: https://www.fontinlogo.com
+type: single-tool
+category: create
+blurb: Look up which typefaces famous brand logos use, then preview and generate logo-style text in the browser.
+pricing: 查询与预览免费、无需账号；Pro 去水印下载为月付 $9、年付 $29、Lifetime $99（2026-12-08 /pricing）
+reason: 查大牌 Logo 用字很直接，还能在站内文字生成器里试同款风格；和 Anyway.Fonts 这类字体预览工具同类，偏「打开就能查/试」而不是字体文件仓库。按 Create 收，不要收到 Fonts（Fonts 分类留给字库与字体服务本身）。
+notes: "官方名是 Font In Logo；站点 title 是 What Font Is This Logo? - Famous Brands Logo Fonts - Font In Logo。规范 URL 用 https://www.fontinlogo.com（canonical 与 og:url 均为该地址；https://fontinlogo.com 会 301 到 www）。核心是品牌 Logo 用字查询，另有 /text-generator 文字 Logo 生成器；生成器预览免费但带水印，Pro 提供去水印 PNG / SVG / PDF。FAQ 写明站内字体本身是开源许可，Pro 付的是渲染与导出服务，不是买断字体。页脚可见 Azwedo 相关产品链（含 Modulify、Wonderlist 等），不要和那些产品合并。不要把单个品牌 Logo 页拆开单列。"
+status: published
+updated: "2026-12-08"
