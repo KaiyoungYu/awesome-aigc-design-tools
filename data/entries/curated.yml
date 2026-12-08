@@ -1,0 +1,10 @@
+name: Curated
+url: https://curated.design/
+type: single-tool
+category: inspiration
+blurb: Hand-picked gallery of live websites and landing pages, tagged by industry and style, with each site cut into sections and written up as a design.md for coding agents.
+pricing: 浏览免费；Pro $9/月或 $90/年（区块库、每个站点的完整 design.md、MCP、无限收藏与高级筛选）
+reason: 人工逐个审核已上线的网站并按行业与风格归档，每条都跳转到真实站点；Pro 把落地页拆成 hero、定价表、FAQ 等区块，并为每个站点写 design.md（颜色、字体、字号阶梯、间距、圆角、动效），还能通过 MCP 交给 Claude Code / Cursor / Codex 先找参考再写代码。适合做网页与落地页时找真实参考。
+notes: "官方名是 Curated；站点 title 是 Web design inspiration from real, live websites — Curated，由 Craftwork 团队制作。规范 URL 用 https://curated.design/（canonical 与 og:url 均为该地址，带尾斜线）；https://www.curated.design/ 会 302 到 apex。首页 2026-12-08 写 2,940 websites，这是当天计数，不要写成永久数字。定价页写浏览免费；Pro $9/月或 $90/年（年付折合 $7.50/月，Save 17%），含区块库、design.md 全文、MCP、无限收藏与高级筛选；免费会员可解锁任意两个区块的 prompt、图片与 tokens。MCP 为 https://curated.design/api/mcp/，需 Pro，另有配套 SKILL.md。Store 卖 Craftwork 的 Framer 模板，是站内商店，不要拆开单列。新站投稿当天显示暂时暂停。定价 FAQ 里的投稿支持邮箱不要写进条目。不要和 One Page Love、DesignPrompts、CTA.gallery 合并。"
+status: published
+updated: "2026-12-08"

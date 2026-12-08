@@ -1,0 +1,10 @@
+name: One Page Love
+url: https://onepagelove.com
+type: single-tool
+category: inspiration
+blurb: One-page website inspiration gallery running since 2008, with page sections, typefaces, templates, and an MCP that lets AI agents study real sites and sections.
+pricing: 灵感库免费浏览；模板单独售卖（有免费和付费，首页可见 FREE 到 $39）；MCP 测试期免费、无需账号
+reason: 2008 年起人工挑选的单页网站灵感库，可按类别、风格、平台、技术筛选，另有按区块（social proof、testimonials、pricing 等）拆分的参考和字体索引；MCP 让 Claude Code / Codex / Cursor 检索真实网站与区块截图再做设计。做落地页、单页站时是老牌参考源。
+notes: "官方名是 One Page Love；站点 title 是 One Page Love — One Page Website Inspiration and Templates。规范 URL 用 https://onepagelove.com（canonical 与 og:url 均为该地址，不带尾斜线）；https://www.onepagelove.com/ 当天返回 525，不要用 www。About 页写 2008 年 3 月由 Rob Hope 上线；2026 年 7 月被 Some Studio 收购（负责人 Piet Terheyden）。API 页写 20,000+ curated sites going back to 2008，这是官方口径；API 仍在开发，beta 访问需登记邮箱。MCP 页写 currently free during beta、无需 One Page Love 账号或 API key、有频率限制。模板市场有免费与付费模板，这是第三方/自有模板售卖，不要把模板拆开单列。不要和 Curated、DesignPrompts、CTA.gallery、Footer 合并。"
+status: published
+updated: "2026-12-08"

@@ -1,0 +1,10 @@
+name: Rebrand Gallery
+url: https://www.rebrand.gallery
+type: single-tool
+category: inspiration
+blurb: Curated reference library of rebrands and brand identities, with reveal videos, brand bentos, and shots filterable by industry, style, typeface, color, and studio.
+pricing: 免费账号可浏览 intro 与 bento、每天 200 张 shots、搜索结果有限；Pro 月付 €7，年付 €59（折合 €4.92/月）；Teams 页显示 €6.25/席位/月（2026-12-08）
+reason: 专门收品牌重塑与品牌识别案例，配有品牌发布视频、bento 拼版和大量 shots，可按行业、风格、字体、颜色、工作室筛选，适合做品牌、logo、视觉识别时找参考；另有 MCP 可在 Claude / ChatGPT / Cursor 里检索品牌参考（需 Pro）。
+notes: "官方名是 Rebrand Gallery（品牌简称 Rebrand）；站点 title 是 Rebrand Gallery — Rebranding Examples & Brand Identity Inspiration。规范 URL 用 https://www.rebrand.gallery（canonical 与 og:url 均为该地址，不带尾斜线）；https://rebrand.gallery/ 会 308 到 www。About 页写由 Sahkyo 于 2023 年 7 月创办。定价页 2026-12-08 默认年付视图：Free €0；Pro €4.92/月；Teams €6.25/席位/月（3 席起）。页面数据中的 Stripe 价格为 Rebrand Pro 月付 €7、年付 €59，另有月付 €2 与年付 €20 两档价格，页面未标明对应哪一档（FAQ 提到 early Legacy plan），不要写进定价。年付标 -30%。定价页计数 855 brands、16,639 shots，这是当天计数。投稿免费，入选后收费 €99 获得永久展示位（这是投稿展示费，不是订阅）。MCP 地址 https://mcp.rebrand.gallery/mcp，FAQ 写明搜索需要 Rebrand Pro。不要把投稿联系邮箱写进条目。"
+status: published
+updated: "2026-12-08"
