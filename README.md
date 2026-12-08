@@ -9,15 +9,30 @@ Collect great AIGC powered ui ux design tools.
   > Stack: Web · Pricing: 免费（本机解析字体，不上传；建议 Chrome / Edge）
   > 注意：Safari 读本机第三方字体受限；字体文件不上传服务器。
 
+- [Backgrounds Supply](https://backgrounds.supply) — Handcrafted and AI-generated backgrounds, wallpapers, and gradients for projects, with free browser tools including Gradient Lab.
+  > 推荐理由：补网页、演示和产品视觉用的背景与渐变素材，同时带一批浏览器内生成器，比纯图库更适合「直接出图」。按 Create 收主站，不要把单个合集或工具拆开单列。
+  > Pricing: 全库一次性 $49（终身访问、含未来更新与商用许可，2026-12-08 /pricing）；部分素材与工具可免费试用；Gradient Lab 免费导出至 1080p，更高分辨率属 Pro
+  > 注意：官方名是 Backgrounds Supply；规范 URL 用 https://backgrounds.supply（canonical 与 og:url 均为该地址；https://www.backgrounds.supply 会 301 到 apex）。定价页 2026-12-08 写 2,249 handcrafted backgrounds across 59 collections、One payment of $49，这是当天官方计数与价格，不要写成永久数字。站内另有 Gradient Lab（https://backgrounds.supply/gradient-lab）以及 /tools 下的一批免费背景/渐变生成器；它们属于同一产品，notes 可提及，但不要拆成单独条目。不要把各个 wallpaper 合集页拆开单列。
+
 - [Center Stage](https://reactbits.dev/tools/center-stage) — Turn screenshots or screen recordings into device-framed product shots with 3D tilt, depth of field, shadows and typography; export 4K images/video or GIF.
   > 推荐理由：把原始截图/录屏直接变成有景深、设备与光影的发布演示，补齐从界面做到产品展示的最后一步；比纯静态 mockup 更能处理视频和 GIF。
   > Stack: React · Pricing: 免费
   > 注意：ReactBits Creative Tools 的独立产品，正式名称是 Center Stage（不是 Center Satge）。
 
+- [Font In Logo](https://www.fontinlogo.com) — Look up which typefaces famous brand logos use, then preview and generate logo-style text in the browser.
+  > 推荐理由：查大牌 Logo 用字很直接，还能在站内文字生成器里试同款风格；和 Anyway.Fonts 这类字体预览工具同类，偏「打开就能查/试」而不是字体文件仓库。按 Create 收，不要收到 Fonts（Fonts 分类留给字库与字体服务本身）。
+  > Pricing: 查询与预览免费、无需账号；Pro 去水印下载为月付 $9、年付 $29、Lifetime $99（2026-12-08 /pricing）
+  > 注意：官方名是 Font In Logo；站点 title 是 What Font Is This Logo? - Famous Brands Logo Fonts - Font In Logo。规范 URL 用 https://www.fontinlogo.com（canonical 与 og:url 均为该地址；https://fontinlogo.com 会 301 到 www）。核心是品牌 Logo 用字查询，另有 /text-generator 文字 Logo 生成器；生成器预览免费但带水印，Pro 提供去水印 PNG / SVG / PDF。FAQ 写明站内字体本身是开源许可，Pro 付的是渲染与导出服务，不是买断字体。页脚可见 Azwedo 相关产品链（含 Modulify、Wonderlist 等），不要和那些产品合并。不要把单个品牌 Logo 页拆开单列。
+
 - [Impeccable](https://impeccable.style) — A design vocabulary for coding agents — steer UI with named commands, review with critique and audit, and catch slop with a deterministic detector.
   > 推荐理由：这是给 coding agent 用的界面设计工具，不是一条提示词。安装后可以用 bolder、critique、audit、polish 等 24 条命令来做和改界面，同时带有不用模型的检测器、Chrome 扩展，以及浏览器里的 live 迭代。按 Create 收，作为一条产品，不要拆成 Skills，也不要放到 Plugins。
   > Pricing: Apache 2.0，免费，无需账号
   > 注意：官方名是 Impeccable；规范 URL 用 https://impeccable.style（文档在 https://impeccable.style/docs）。源仓库是 https://github.com/pbakaus/impeccable，作者是 Paul Bakaus（https://www.paulbakaus.com，@pbakaus）。许可 Apache 2.0，无需账号，安装命令是 npx impeccable install。仓库里有给 Cursor、Claude Code、Codex、GitHub Copilot、Grok Build 等许多 harness 的 skill 和插件发行物，但产品本身不是 Figma / Framer / Sketch 宿主插件，不要收到 Plugins。Skills 分类只收设计类提示词，也不要把这 24 条命令拆开单列。项目从 Anthropic 的 frontend-design skill 发展而来，不要和那个源仓库混淆。CLI 检测器官方写了 62 条确定性规则，不需要 LLM 或 API key；源文件扫描和需要渲染页面的规则（如对比度）范围不同，不要写成所有规则都能在纯源码上跑完。Live mode 只应用于本地 checkout，不要注入已部署站点。安装时遥测默认开启，用于方向目录的学习；可用 npx impeccable telemetry off、DO_NOT_TRACK=1 或配置关闭，关闭后新设计拿不到 catalog directions。项目名、文件、代码和 PRODUCT.md 官方称不会发送。2026-12-05 时 GitHub 显示约 122187 star，这是当天计数，不要写成永久数字。
+
+- [Modulify](https://modulify.ai) — AI platform that turns a prompt into a website or web app with layouts, copy, images, a CMS, database, analytics, and hosting included.
+  > 推荐理由：一句话就能生成可编辑、可发布的网站或 Web 应用，自带 CMS、数据库和托管，适合不想自己部署的人；和只导出代码的建站代理、或只拷提示词的库互补。按 Create 收，作为一条产品，不要和 Motionin 合并。
+  > Pricing: Free $0（一次性 35 credits、1 个站）；Starter $20/月；Pro $40/月（定价页另有按年计费的 Save 20% 选项）；另有 Enterprise Scale
+  > 注意：官方名是 Modulify；规范 URL 用 https://modulify.ai（canonical 为该地址；https://www.modulify.ai 会 301 到 apex）。定价页 2026-12-08：Free 为 forever $0，AI credits 写明 35 credits one time（不是每月刷新），含 Preview / Publish / Database / Storage / Realtime analytics / Free subdomain；Remove Modulify branding、Custom domain、View and export code 在 Free 档为 not included。Starter $20/月、Pro $40/月（页面展示 Billed yearly / Save 20% 的切换）。FAQ 写明站点与内容归用户所有。部分 Motionin 区块详情页有 Free in Modulify 克隆入口，那是跨产品引流，不要把两条合成一条。
 
 - [MotionSites Studio](https://studio.motionsites.ai) — AI website agent that restyles a MotionSites design with your brand, copy, images, and video, then lets you download the finished site code.
   > 推荐理由：同一团队在提示词库之外做的浏览器 AI 建站代理：选定 MotionSites 设计后，用 AI 改品牌、文案和媒体，再下载完整代码，适合不想自己把提示词贴进 Cursor / Claude 的人。
@@ -252,20 +267,40 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 免费浏览
   > 注意：规范 URL 用 https://www.human-md.ai/（https://human-md.ai 会 308 跳到 www；站点 canonical 与 og:url 也是 www）。官方名是 HUMAN.md，作者 Briana (Mazzio) May，页面日期 APR 28, 2026。站点自称 a working manifesto / notes-to-self，不是课程或作品集索引。免费浏览，未见定价页或付费墙。
 
+- [Iconly](https://iconly.design) — Curated inspiration library of real app, game, and web app icons you can browse and filter by category, style, and color.
+  > 推荐理由：专门收真实产品图标的灵感库，做 App 图标或品牌符号时可对照风格与配色；不是可下载商用的图标包。按 Inspiration 收，不要放到 Components（Components 留给 Lucide、Remix Icon、Hugeicons 这类可交付图标系统）。
+  > Pricing: 可免费浏览前 30 个图标；Iconly Pro 解锁全部库，2026-12-08 定价页默认年付档为 $39/年（页面写 Just $3.25/mo，较月付省 35%；另有 Monthly 切换）
+  > 注意：官方名是 Iconly；站点 title / meta 写 Browse app, game & web icons，并自称 2,600+（2026-12-08 的对外口径，不要写成永久精确总数；用户材料里的 2,400+ 以官网为准）。规范 URL 用 https://iconly.design（canonical 为 https://iconly.design/）。页脚写明 All icons are the property of their respective owners, shown for editorial and educational purposes，因此不要把它写成可商用图标下载站，也不要收到 Components。可按 Apps / Games / Web Apps 以及分类、颜色筛选。右下角可能出现 Modulify 推广徽章，那是托管/推广位，不要和 Modulify 产品条目混淆或合并。
+
 - [Inspora](https://www.inspora.design) — A curated archive of recent visual design inspiration — websites, product UI, logos, app icons, and other creative work — with creator profiles you can browse and save to.
   > 推荐理由：这是一个策展过的设计灵感墙，覆盖网页、产品界面、标识和视觉案例，适合找参考时翻看，而不是某一个设计师的个人主页。按 Inspiration 里的灵感目录来收，链到首页，不要把作品拆开单列，也不要收到 Portfolios。
   > Pricing: 免费浏览
   > 注意：官方名是 Inspora；站点 title 是 Design, Website & Logo Inspiration | Inspora。h1 写 Inspora is a curated archive of recent visual design inspiration and creative work。规范 URL 用 https://www.inspora.design（站点 canonical 与 og:url 均为该地址，不带尾斜线；https://www.inspora.design 无尾斜线返回 200）。https://inspora.design 与 https://inspora.design/ 会 308 跳到 www。http://inspora.design/ 在 2026-12-07 返回 500，只用 https。导航分类有 Web、Branding、Product、Motion、Illustration、3D、Print，另有 Latest / Featured 以及 /websites、/logos。浏览首页不需要账号；登录后可收藏灵感并管理创作者主页（Clerk 认证，可选连接 X 或 Google）。隐私政策写明当支付功能可用时由 Stripe 处理结账，但 2026-12-07 未见对外写明的本站定价方案；首页出现的「10% OFF Pro」是赞助位 affectUI 的优惠，不要写成 Inspora 自己的 Pro 方案。不要把目录里的作品或创作者主页拆开单列。
+
+- [Motionin](https://www.motionin.design) — Premium library of physics-based, cursor-responsive web sections — copy each section's prompt and spec into an AI coding tool to rebuild it.
+  > 推荐理由：面向 Claude Code、Codex、Cursor 等 AI 编程工具的付费动效区块提示词库，每个区块附好 prompt 和 spec，复制即可做出同款；和只做静态灵感收藏的站、以及整站级提示词库 MotionSites 互补。按 Inspiration 收，不要收到 Motion 分类或 Skills。
+  > Pricing: 2026-12-08 的 /pricing：月付 $9（每月解锁 3 个区块，已解锁的可保留）；Lifetime 创始价 $99 一次（文案写 Founding rate — $149 after Sunday, December 13）；另有 Motion Club 代建服务（与本条库分开）。促销或创始价结束后价格可能变化。
+  > 注意：官方品牌名是 Motion（application-name / 定价页标题均为 Motion），域名是 motionin.design；条目名用 Motionin，避免和仓库的 Motion 分类撞名。规范 URL 用 https://www.motionin.design（canonical 与 og:url 均为该地址；https://motionin.design 与 www 在 2026-12-08 均返回 200，不要随便改）。定价页当天写 all 54 sections / 54 sections and counting，这是当天官方口径，不要写成永久数字。页面数据里约 9 个区块标 isFree，其余付费；不要把免费数量写成固定总数。每个区块详情页可 Copy Prompt，并常有 Free in Modulify 链到 Modulify 模板；与 Modulify（https://modulify.ai）相关但相互独立，应分开收录，不要合并。需要外部 AI coding tool 粘贴提示词，本站本身不代写代码（代建是 Motion Club，不要并进本条）。不要把单个 gallery 区块拆开单列。
 
 - [MotionSites](https://motionsites.ai) — Library of 1,000+ cinematic website templates, 3D sites, and video backgrounds delivered as prompts you copy into AI coding tools.
   > 推荐理由：面向 Lovable、Cursor、Claude、v0 等 AI 编程工具的电影感 3D 网站提示词和图库，复制即可生成整站起点，和只做静态灵感收藏的站点互补。
   > Pricing: 2026-12-04 的 /unlimited 仍显示 50% off；当前 3 个月 $129（每天 3 次复制的公平使用）、年付 $279、终身 $399（划线价 $759）。另有 2/5/10 次下载的 prompt packs，页面默认显示 $49。促销结束后价格可能变化。
   > 注意：官方对外口径是 1,000+ templates / 3D sites / video backgrounds（首页 meta，2026-12-04），不要写未核对的精确目录总数。与 MotionSites Studio（https://studio.motionsites.ai）是同一团队的两个产品：本条是复制到外部工具使用的提示词库，Studio 是浏览器里代为改站并导出代码的 AI 代理，应分开收录，不要合并，也不要做成 skill 或 collection。Yearly 和 Lifetime 含 $10 Studio credits。运营者在页脚写明为 Viktor Oddy, sole trader。
 
+- [on.design](https://on.design) — Invite-only designer community and gallery where members share work, follow peers, and browse UI, branding, and web design posts ranked by the community.
+  > 推荐理由：设计师社区和公开灵感画廊合在一处，适合看同侪作品与趋势；邀请制、偏社交，但仍可作为 Inspiration 参考源。用户明确要求收录。按 Inspiration 收，链到首页，不要把成员主页拆开单列，也不要收到 Portfolios。
+  > Pricing: 首页可浏览公开画廊；深度功能需登录或邀请，未见对外公布的订阅定价
+  > 注意：官方名是 on.design；About 页写 Design, together — again，运营者写明 Operated by Charles Patterson, trading as on.design。规范 URL 用 https://on.design（canonical 与 og:url 均为该地址）。首页 Gallery 可公开浏览；Request invite / Sign in 后才能用社区功能，/discover 会跳到登录页。本站与 Godly / Recent 无关：Godly 的继任站是 Recent（https://recent.design），不要声称 godly.website 并入 on.design。不要把站内设计师个人页拆进 Portfolios。
+
 - [perfolios](https://directoryyy.com) — A hand-picked directory of designer, developer, and studio portfolio sites, filterable by style, for inspiration.
   > 推荐理由：这是一个精选作品集导航站，按风格收录设计师、开发者和工作室的个人站，适合找灵感时翻看。它不是某一个设计师的个人主页，按 Inspiration 里的灵感目录来收，链到首页。
   > Pricing: 免费浏览
   > 注意：官方品牌名是 perfolios，域名是 directoryyy.com；JSON-LD 把 directoryyy、perfolios.、directoryyy.com 列为别名。规范 URL 用 https://directoryyy.com（https://www.directoryyy.com 无法正常打开）。首页文案写 353 portfolios and counting；2026-12-04 的 JSON-LD ItemList 也是 353 条，这是当时的官方计数，不要写成未核对的 309 或把 353 写成固定总数。风格筛选为 All、Minimal、Thoughtful、Playful、Creative、Showcase；Minimal 只是其中一个筛选（当天页内数据为 76 条），不要把整站写成只收极简站。浏览免费，未见定价页或付费墙。投稿入口在首页 “Know one that belongs here? / submit it”，没有独立 /submit 页。有赞助位（当天展示 Kobra）。页脚写 curated by shawn，X 为 @zzzzshawn，作者站是 https://shwn.design；Shawn 本人的作品集也在目录里，不要和本条合并。也不要把目录里的站点拆成 collection，或逐条收进 Portfolios。
+
+- [Recent](https://recent.design) — Daily curated design inspiration feed spanning websites, interfaces, branding, motion, and more — plus Tools, Skills, and Jobs directories on the same site.
+  > 推荐理由：每天更新的设计灵感合集，开工前刷几分钟找方向很方便；覆盖面比只收网站的图库更广，也和 Inspora、Topinspo 这类灵感站互补。按 Inspiration 收，链到首页，不要把站内 Tools 或 Skills 子目录拆开单列。
+  > Pricing: 免费浏览（靠赞助与招聘位）
+  > 注意：官方名是 Recent；站点 title 是 Recent — Design Inspiration。规范 URL 用 https://recent.design（canonical 与 og:url 均为该地址，不要用 www）。Info 页写明 Recent also takes the place of Godly；https://godly.website 会 301 到 http://recent.design/?ref=godly，因此 Godly 的继任站是 Recent，不要写成并入 on.design。导航另有 Launch Videos、Websites、OG Images、App Screenshots、App Icons、Resources、Tools、Skills、Jobs；/skills 与 /tools 是同一产品下的目录，不要拆开单列，也不要收到 Skills 或 Create。浏览首页不需要账号；登录后可收藏、投稿等。赞助与招聘位是站点变现方式，不要写成付费墙。
 
 - [Topinspo](https://topinspo.design) — Design inspiration gallery curated by Ian, with a short tools list, GitHub skills for AI agents, and 105 visual design terms with interactive before/after examples you can turn into prompts.
   > 推荐理由：Ian 策展的设计灵感画廊，并配有 Design Vocabulary：官方写明 105 条视觉设计术语，带交互式 Before/After，以及可直接给 AI 的 prompt，能把「说不清哪里不对」转成可执行指令，和只做作品集陈列的灵感站互补。

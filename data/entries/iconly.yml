@@ -1,0 +1,10 @@
+name: Iconly
+url: https://iconly.design
+type: single-tool
+category: inspiration
+blurb: Curated inspiration library of real app, game, and web app icons you can browse and filter by category, style, and color.
+pricing: 可免费浏览前 30 个图标；Iconly Pro 解锁全部库，2026-12-08 定价页默认年付档为 $39/年（页面写 Just $3.25/mo，较月付省 35%；另有 Monthly 切换）
+reason: 专门收真实产品图标的灵感库，做 App 图标或品牌符号时可对照风格与配色；不是可下载商用的图标包。按 Inspiration 收，不要放到 Components（Components 留给 Lucide、Remix Icon、Hugeicons 这类可交付图标系统）。
+notes: "官方名是 Iconly；站点 title / meta 写 Browse app, game & web icons，并自称 2,600+（2026-12-08 的对外口径，不要写成永久精确总数；用户材料里的 2,400+ 以官网为准）。规范 URL 用 https://iconly.design（canonical 为 https://iconly.design/）。页脚写明 All icons are the property of their respective owners, shown for editorial and educational purposes，因此不要把它写成可商用图标下载站，也不要收到 Components。可按 Apps / Games / Web Apps 以及分类、颜色筛选。右下角可能出现 Modulify 推广徽章，那是托管/推广位，不要和 Modulify 产品条目混淆或合并。"
+status: published
+updated: "2026-12-08"

@@ -1,0 +1,10 @@
+name: Motionin
+url: https://www.motionin.design
+type: single-tool
+category: inspiration
+blurb: Premium library of physics-based, cursor-responsive web sections — copy each section's prompt and spec into an AI coding tool to rebuild it.
+pricing: 2026-12-08 的 /pricing：月付 $9（每月解锁 3 个区块，已解锁的可保留）；Lifetime 创始价 $99 一次（文案写 Founding rate — $149 after Sunday, December 13）；另有 Motion Club 代建服务（与本条库分开）。促销或创始价结束后价格可能变化。
+reason: 面向 Claude Code、Codex、Cursor 等 AI 编程工具的付费动效区块提示词库，每个区块附好 prompt 和 spec，复制即可做出同款；和只做静态灵感收藏的站、以及整站级提示词库 MotionSites 互补。按 Inspiration 收，不要收到 Motion 分类或 Skills。
+notes: "官方品牌名是 Motion（application-name / 定价页标题均为 Motion），域名是 motionin.design；条目名用 Motionin，避免和仓库的 Motion 分类撞名。规范 URL 用 https://www.motionin.design（canonical 与 og:url 均为该地址；https://motionin.design 与 www 在 2026-12-08 均返回 200，不要随便改）。定价页当天写 all 54 sections / 54 sections and counting，这是当天官方口径，不要写成永久数字。页面数据里约 9 个区块标 isFree，其余付费；不要把免费数量写成固定总数。每个区块详情页可 Copy Prompt，并常有 Free in Modulify 链到 Modulify 模板；与 Modulify（https://modulify.ai）相关但相互独立，应分开收录，不要合并。需要外部 AI coding tool 粘贴提示词，本站本身不代写代码（代建是 Motion Club，不要并进本条）。不要把单个 gallery 区块拆开单列。"
+status: published
+updated: "2026-12-08"

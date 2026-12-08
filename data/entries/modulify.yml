@@ -1,0 +1,10 @@
+name: Modulify
+url: https://modulify.ai
+type: single-tool
+category: create
+blurb: AI platform that turns a prompt into a website or web app with layouts, copy, images, a CMS, database, analytics, and hosting included.
+pricing: Free $0（一次性 35 credits、1 个站）；Starter $20/月；Pro $40/月（定价页另有按年计费的 Save 20% 选项）；另有 Enterprise Scale
+reason: 一句话就能生成可编辑、可发布的网站或 Web 应用，自带 CMS、数据库和托管，适合不想自己部署的人；和只导出代码的建站代理、或只拷提示词的库互补。按 Create 收，作为一条产品，不要和 Motionin 合并。
+notes: "官方名是 Modulify；规范 URL 用 https://modulify.ai（canonical 为该地址；https://www.modulify.ai 会 301 到 apex）。定价页 2026-12-08：Free 为 forever $0，AI credits 写明 35 credits one time（不是每月刷新），含 Preview / Publish / Database / Storage / Realtime analytics / Free subdomain；Remove Modulify branding、Custom domain、View and export code 在 Free 档为 not included。Starter $20/月、Pro $40/月（页面展示 Billed yearly / Save 20% 的切换）。FAQ 写明站点与内容归用户所有。部分 Motionin 区块详情页有 Free in Modulify 克隆入口，那是跨产品引流，不要把两条合成一条。"
+status: published
+updated: "2026-12-08"
