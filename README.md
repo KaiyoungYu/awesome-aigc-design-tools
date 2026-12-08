@@ -118,6 +118,11 @@ Collect great AIGC powered ui ux design tools.
   > Stack: React, Tailwind CSS v4, React Aria, Figma · Pricing: Freemium（基础 MIT 免费；图表 / agent 组件 / 整页模板 Pro）
   > 注意：约 103 组件 + 19 charts + 10 Pro templates；`npx boardui@latest`；MCP https://www.boardui.com/mcp。
 
+- [Dinggao](https://dinggao.design/) — Designer-finalized 60fps WebGL2 liquid-glass and UI motion pieces — play live, then copy single-file HTML and an AI Rebuild Pack into coding agents.
+  > 推荐理由：面向 Grok Build / Claude / Gemini / Codex 等 AI 编程工具的「定稿」级 UI 动效库：零依赖单文件 HTML，现场试玩后一键复制源码与 AI 复刻包，适合把液态玻璃与微交互落到产品里。按 Components 收，不要收到 Motion（那是动效参考片库）或 Inspiration（区块提示词库）。
+  > Stack: HTML, WebGL2, Canvas · Pricing: 2026-12-08 首页定价：可免费试玩；12 件 Free MIT；月付 $9（优惠码 FIRST5 首月 $4.9）；年付 $39（文案 $3.25/mo · Save 64%）；Founding Lifetime 一次性 $49（划线 $129）。促销与 Founding 名额结束后价格可能变化。
+  > 注意：官方名是 Dinggao（中文「定稿」）；规范 URL 用 https://dinggao.design/（og:url 为 https://dinggao.design；https://www.dinggao.design/ 会 301 到 apex）。og/twitter 描述当天写 168 zero-dependency … (12 Free MIT + 156 Pro)，这是当天官方计数，不要写成永久数字；首页 Featured Free 另写 10 curated free pieces，与 GitHub 上 12 件 MIT 开源集不完全同一口径，notes 可区分、不要混成一个固定免费数。免费 MIT 源码仓 https://github.com/VaneAi888/dinggao-ui（作者 Vane / X @VaneAILab）。每件可复制 AI Rebuild Pack 与单文件 HTML，可迁到 React / Vue / Next.js；不要把单个 finals 或开源组件拆开单列。同题材另有 Liquid Glass（https://liquid-glass.glassapp.dev/）等玻璃材质库，本条只收录 Dinggao，不要合并。不要把作者邮箱写进条目。
+
 - [Hugeicons](https://hugeicons.com/) — Large multi-style icon system (60k+; 6k+ free Stroke Rounded) for web, mobile, and Figma, with framework packages and MCP.
   > 推荐理由：体量大、线面与多风格齐全，适合功能图标的状态成组（开/关、展开/折叠等）；和 Lucide、Qing Icon 互补，偏产品完成度与多端交付。
   > Stack: React, Vue, Figma, MCP · Pricing: Freemium（免费 Stroke Rounded MIT；Pro 多风格按席位）
