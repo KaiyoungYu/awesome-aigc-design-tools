@@ -90,6 +90,11 @@ Collect great AIGC powered ui ux design tools.
 - [UIZard](https://uizard.io/) — Visualize, communicate, and iterate on wireframes and prototypes in minutes. Empower your product team with AI!
   > 推荐理由：把线框、沟通、迭代压到分钟级，适合产品/设计团队快速对齐界面方案。
 
+- [Variant](https://variant.com/) — An AI design tool that turns an app or site idea into endless visual options you explore by scrolling — more show-me than brief-me.
+  > 推荐理由：面向产品与网站的生成式设计探索：输入想法后持续刷出方案，适合找方向和发散视觉，而不是组件库或可粘贴提示词。按 Create 收产品本身。
+  > Pricing: 首页可免费浏览与试用；Pricing / Pro 需登录后查看（2026-12-08 未见公开价目表）；服务条款写明有按月或按年的 Paid Services，但未写站内已核对数字
+  > 注意：官方名是 Variant；站点 title 是 Variant – Endless designs for your ideas, just scroll；meta description 写 Enter an idea for an app or site and see endless design options just by scrolling.；首页文案另有 Most tools make you explain what you want. Variant just shows you.。规范 URL 用 https://variant.com/；https://www.variant.com/ 会跳到 apex。Terms of Service 写明运营方是 Variant Design, Inc.。首页可公开浏览（Sign up / Sign in 可选）；https://variant.com/pricing、/plans、/pro、/about 在 2026-12-08 会进登录墙，不要把未登录看不到的具体套餐价写成已核对定价。不要和第三方的 variant.com DESIGN.md / variant-skill 复刻包合并，也不要收到 Skills 或 Inspiration。
+
 - [Vitrum](https://usevitrum.com) — Browser-local tool that turns SVG/PNG logos into glass, metal, or colour 3D icons and exports PNG, GLB, or STL.
   > 推荐理由：轮廓自动识别且保留镂空，约 29 种材质预设，一条链路覆盖设计稿 PNG、Web 用 GLB 与打印 STL；全本地、零上手成本，补上「平面标 → 精致 3D 图标」这块空白。
   > Stack: TypeScript, Three.js · Pricing: 免费 / 开源（beta；无账号，文件不出设备）
@@ -375,6 +380,11 @@ Collect great AIGC powered ui ux design tools.
   > 注意：站点可免费访问，未见定价页或付费墙；页脚版权 © 2026 by Zachary Zhang。站内无“最后更新”字段，博客最新一篇标注 2026-12-01。官方英文名 Zachary Zhang，中文名張揚来自页脚 “BUILT REAL 張揚 MADE INTENTIONAL”，不要从域名猜测。自称 AI founder · Product & technology lead，现居纽约。页脚社交：LinkedIn / X @ZacharyZhang / Instagram / GitHub Raiden-MeixElysia / 小红书 / YouTube；邮箱 yang@zacharyzhang.com。作者给出的项目数字仅作背景、不是本站指标：Ely GPUI 1,272 个组件、43 章画廊、MIT；Mujica UI 100 个组件、MIT；8bit UI 500 个像素风组件、22 个类别；OmarchyCN 自称上线两天近一万次系统下载。博客目前列出 5 篇。本身不是 UI/UX 工具；若要收可落地组件库，应另开 Ely GPUI / Mujica UI / 8bit UI，不要和本条做成 collection。
 
 ## Learn
+
+- [Awesome Design Systems](https://github.com/alexpate/awesome-design-systems) — A curated awesome-list of company and product design systems, tagged for components, voice & tone, designer kits, and public source.
+  > 推荐理由：把各家设计系统收成一张可查的表，按 Components / Voice & Tone / Designers Kit / Source code 标注能力，适合对照现成 design system 与找参考实现，而不是某一家的系统本身。按 Learn 收目录，不要把表里的系统拆开单列。
+  > Pricing: 免费（Unlicense）
+  > 注意：官方名是 Awesome Design Systems；仓库 description 写 A collection of awesome design systems；维护者 alexpate。规范 URL 用 https://github.com/alexpate/awesome-design-systems（短链 https://git.io/design-systems 会 301 到该仓库）。许可 Unlicense。README 用表格列出各系统，并定义 Components、Voice & Tone、Designers Kit、Source code 等标签；2026-12-08 约有 160 行系统条目、GitHub 约 26510 star，这是当天计数，不要写成永久数字。默认分支 master。按 Learn 收列表本身，不要把 Ant Design、Primer 等表内项目拆成 Components 或 Inspiration 条目，也不要和 UI Style Guides 合并。
 
 - [Codrops](https://tympanus.net/codrops/) — A web design and frontend publication, founded in 2009, with tutorials, demos, case studies, and a curated exhibition of standout websites.
   > 推荐理由：2009 年起面向网页设计与前端的教程和实验性交互刊物，既有分步教程和可下载 demo，也有精选站点展览，适合对照高质量手写动效与交互，而不是只看 AI 速成案例。
