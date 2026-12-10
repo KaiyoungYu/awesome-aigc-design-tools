@@ -34,6 +34,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: 查询与预览免费、无需账号；Pro 去水印下载为月付 $9、年付 $29、Lifetime $99（2026-12-08 /pricing）
   > 注意：官方名是 Font In Logo；站点 title 是 What Font Is This Logo? - Famous Brands Logo Fonts - Font In Logo。规范 URL 用 https://www.fontinlogo.com（canonical 与 og:url 均为该地址；https://fontinlogo.com 会 301 到 www）。核心是品牌 Logo 用字查询，另有 /text-generator 文字 Logo 生成器；生成器预览免费但带水印，Pro 提供去水印 PNG / SVG / PDF。FAQ 写明站内字体本身是开源许可，Pro 付的是渲染与导出服务，不是买断字体。页脚可见 Azwedo 相关产品链（含 Modulify、Wonderlist 等），不要和那些产品合并。不要把单个品牌 Logo 页拆开单列。
 
+- [FrameSprite](https://www.framesprite.com/) — AI 2D sprite sheet animation generator and browser-based sprite slicer, packer, and tilemap editor.
+  > 推荐理由：面向游戏开发者与 2D 动效创作者的 AI 序列帧与精灵图工作台：支持一致性角色与动作序列帧生成、去背景及透明度边缘处理，并内置免登录浏览器端精灵图切片、打包、GIF/WebP 导出和 2D 瓦片地图工具，中文站点：https://cn.framesprite.com/。
+  > Stack: Web · Pricing: 浏览器端精灵图切片/打包等工具免登录永久免费；注册送 30 免费积分体验 AI 序列帧生成
+  > 注意：官方英文站为 https://www.framesprite.com/，中文站为 https://cn.framesprite.com/；纯浏览器端工具（/tools/sprite-sheet）无需登录即可使用。
+
 - [Impeccable](https://impeccable.style) — A design vocabulary for coding agents — steer UI with named commands, review with critique and audit, and catch slop with a deterministic detector.
   > 推荐理由：这是给 coding agent 用的界面设计工具，不是一条提示词。安装后可以用 bolder、critique、audit、polish 等 24 条命令来做和改界面，同时带有不用模型的检测器、Chrome 扩展，以及浏览器里的 live 迭代。按 Create 收，作为一条产品，不要拆成 Skills，也不要放到 Plugins。
   > Pricing: Apache 2.0，免费，无需账号
