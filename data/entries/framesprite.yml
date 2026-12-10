@@ -1,0 +1,12 @@
+name: FrameSprite
+url: https://www.framesprite.com/
+type: single-tool
+category: create
+blurb: AI 2D sprite sheet animation generator and browser-based sprite slicer, packer, and tilemap editor.
+stack:
+  - Web
+pricing: "浏览器端精灵图切片/打包等工具免登录永久免费；注册送 30 免费积分体验 AI 序列帧生成"
+reason: "面向游戏开发者与 2D 动效创作者的 AI 序列帧与精灵图工作台：支持一致性角色与动作序列帧生成、去背景及透明度边缘处理，并内置免登录浏览器端精灵图切片、打包、GIF/WebP 导出和 2D 瓦片地图工具，中文站点：https://cn.framesprite.com/。"
+notes: "官方英文站为 https://www.framesprite.com/，中文站为 https://cn.framesprite.com/；纯浏览器端工具（/tools/sprite-sheet）无需登录即可使用。"
+status: published
+updated: "2026-12-10"
