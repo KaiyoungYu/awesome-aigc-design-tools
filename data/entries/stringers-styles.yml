@@ -1,0 +1,10 @@
+name: Stringers Styles
+url: https://stringers.io/styles/
+type: single-tool
+category: inspiration
+blurb: A gallery of iOS-simulator-rendered mobile app UI styles, each with a DESIGN.md spec (color tokens, typography, radii, spacing, components) and four reference screens, plus one-click prompts and an installable Stringers skill for Claude Code, Cursor, and Codex.
+pricing: 风格库浏览、「复制给 AI」与 Stringers Skill 免费，免登录；仓库代码 MIT 开源
+reason: 301 套移动端 App UI 风格按极简现代、杂志排版、暗黑仪表、趣味插画、复古拟物、大胆撞色分组，每套附 DESIGN.md 与 4 张参考界面，点「复制给 AI」即可让 Claude Code / Cursor / Codex 照着这套风格设计或重做 SwiftUI / React Native / Flutter 界面，也可多选让 AI 出图对比。适合给移动 App 找界面风格、去掉「AI 味」。按 Inspiration 收风格库站点本身，与 DesignPrompts 的先例一致；不放 Skills（只收可粘贴提示词），也不把单套风格拆开单列。
+notes: "产品名是 Stringers，中文品牌「什么值得做」；风格页 title 是「301 套精选移动端 App UI 设计风格（DESIGN.md），一键给 Claude Code / Cursor 照着做 · 什么值得做」，英文页 title 是 301 Curated iOS UI Design Styles (DESIGN.md) for SwiftUI, Claude Code & Cursor · Stringers。规范 URL 用 https://stringers.io/styles/（canonical 为该地址，带尾斜线）；https://stringers.io/styles 不带斜线也能打开，英文版在 https://stringers.io/en/styles/。推荐帖 https://x.com/stringers_cn/status/2126991025344585747（2026-11-29）写「204 套」，帖内链接带 utm_source / utm_campaign，不要带参数；2026-12-11 线上中英文页、页面内 301 个 ?s= 风格链接与 /styles/index.tsv（301 行数据）均为 301 套，分类合计 66+46+88+44+17+40=301，这是当天计数，不要写成永久数字，也不要沿用帖子的 204。页头安装条复制的安装提示是「请帮我运行 npx skills add komako-workshop/stringers 安装 Stringers」；源仓库 https://github.com/komako-workshop/stringers，Claude Code 插件名为 stringer。该 Skill 是独立开发全流程工具箱，除 UI 风格外还含 60fps 动效、引导与付费墙、推广视频、ASO、过审预检与市场数据 MCP；本条只收 UI 风格库，不要把其他模块拆开单列。市场数据 MCP 的完整 20 个工具需在 stringers.io 免费登录（Google 或手机号），与风格库免登录无关。许可：仓库 README 写明仓库代码 MIT，stringers.io 上的文章、拆解与数据集归 Stringers 所有、引用需署名并附链接；风格库 DESIGN.md 托管在站点 /styles/cards/，不要把整站内容写成 MIT。不要和 Mobbin、Curated、DesignPrompts 合并，也不要和仓库 design-md/ 下的 300 个品牌 DESIGN.md（stringers.io/brands/）混淆。"
+status: published
+updated: "2026-12-11"
