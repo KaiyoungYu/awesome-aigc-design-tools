@@ -1,0 +1,10 @@
+name: Kite (kite.new)
+url: https://kite.new/
+type: single-tool
+category: create
+blurb: Agent-first design tool where people and AI agents share one canvas and edit the same HTML/CSS file.
+pricing: 免费方案：不限编辑者、3 个文件、每天 200 次 agent 操作。Pro 每位编辑者每月 $16（年付）或 $20（月付）
+reason: Claude、ChatGPT、Cursor 或 Codex 通过 Kite 的托管 MCP 在画布上画出可编辑图层（画板、文字、组件、自动布局），和团队在同一文件里实时编辑。可复制到 Figma，也可把任意画板复制为 HTML、React 或 Tailwind。有 Mac 和 Windows 应用，也可在浏览器使用。
+notes: 托管 MCP 地址为 https://kite.new/api/mcp。
+status: published
+updated: "2026-12-20"

@@ -39,6 +39,11 @@ Collect great AIGC powered ui ux design tools.
   > Pricing: Apache 2.0，免费，无需账号
   > 注意：官方名是 Impeccable；规范 URL 用 https://impeccable.style（文档在 https://impeccable.style/docs）。源仓库是 https://github.com/pbakaus/impeccable，作者是 Paul Bakaus（https://www.paulbakaus.com，@pbakaus）。许可 Apache 2.0，无需账号，安装命令是 npx impeccable install。仓库里有给 Cursor、Claude Code、Codex、GitHub Copilot、Grok Build 等许多 harness 的 skill 和插件发行物，但产品本身不是 Figma / Framer / Sketch 宿主插件，不要收到 Plugins。Skills 分类只收设计类提示词，也不要把这 24 条命令拆开单列。项目从 Anthropic 的 frontend-design skill 发展而来，不要和那个源仓库混淆。CLI 检测器官方写了 62 条确定性规则，不需要 LLM 或 API key；源文件扫描和需要渲染页面的规则（如对比度）范围不同，不要写成所有规则都能在纯源码上跑完。Live mode 只应用于本地 checkout，不要注入已部署站点。安装时遥测默认开启，用于方向目录的学习；可用 npx impeccable telemetry off、DO_NOT_TRACK=1 或配置关闭，关闭后新设计拿不到 catalog directions。项目名、文件、代码和 PRODUCT.md 官方称不会发送。2026-12-05 时 GitHub 显示约 122187 star，这是当天计数，不要写成永久数字。
 
+- [Kite (kite.new)](https://kite.new/) — Agent-first design tool where people and AI agents share one canvas and edit the same HTML/CSS file.
+  > 推荐理由：Claude、ChatGPT、Cursor 或 Codex 通过 Kite 的托管 MCP 在画布上画出可编辑图层（画板、文字、组件、自动布局），和团队在同一文件里实时编辑。可复制到 Figma，也可把任意画板复制为 HTML、React 或 Tailwind。有 Mac 和 Windows 应用，也可在浏览器使用。
+  > Pricing: 免费方案：不限编辑者、3 个文件、每天 200 次 agent 操作。Pro 每位编辑者每月 $16（年付）或 $20（月付）
+  > 注意：托管 MCP 地址为 https://kite.new/api/mcp。
+
 - [Modulify](https://modulify.ai) — AI platform that turns a prompt into a website or web app with layouts, copy, images, a CMS, database, analytics, and hosting included.
   > 推荐理由：一句话就能生成可编辑、可发布的网站或 Web 应用，自带 CMS、数据库和托管，适合不想自己部署的人；和只导出代码的建站代理、或只拷提示词的库互补。按 Create 收，作为一条产品，不要和 Motionin 合并。
   > Pricing: Free $0（一次性 35 credits、1 个站）；Starter $20/月；Pro $40/月（定价页另有按年计费的 Save 20% 选项）；另有 Enterprise Scale
