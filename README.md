@@ -138,6 +138,11 @@ Collect great AIGC powered ui ux design tools.
   > 推荐理由：动效完成度高、可复制进项目，工程友好，覆盖 Web + Native。
   > Stack: React, Next, Motion, Tailwind, RN · Pricing: MIT + Pro
 
+- [Bloub](https://bloub.meowsora.com/) — React 19 SVG avatar library with flat (BloubBot) and plush (PlushBot) styles, preset shapes, expressions and characters, pointer-following eyes, and state animations like thinking, wink and notify.
+  > 推荐理由：专给 AI Agent / 对话助手做动态头像的 React 组件库：改一个 state 属性就能让头像表现为空闲、思考（扁平成三点、毛绒头顶浮点）、眨眼、新消息角标等状态，空闲时视线可跟随鼠标；内置 14 种形状、12 种配色、16 种预设表情和 6 个毛绒角色，支持自定义颜色与表情、扁平动画序列循环和时间线控制；两种风格可按需引入，只装扁平头像时不打包毛绒代码和纹理。附在线 Playground 可实时预览调试。按 Components 收（可直接 npm 安装进项目的 UI / 动效组件），不放 Motion（动效参考片库）。
+  > Stack: React 19, TypeScript, SVG · Pricing: 免费 / 开源（MIT，含内置毛绒素材）
+  > 注意：官方名 Bloub，npm 包 @meowsora/bloub，安装 npm install @meowsora/bloub。规范 URL 用在线 Playground https://bloub.meowsora.com/（npm homepage 与 GitHub homepage 均为该地址，带尾斜线；不带斜线也能打开）。源码仓 https://github.com/meowsora/bloub（约 101 stars，2026-12-21），npm https://www.npmjs.com/package/@meowsora/bloub。版本：1.0.0 于 2026-12-19 发布（作者帖 https://x.com/meow2149/status/2134229856733020197 ）；之后 2.0.0 / 2.0.1 于 2026-12-20 发布，2.0.2 于 2026-12-21 02:39 ET 发布，是当天 npm latest。许可：1.0.0 为 MIT；2.0.0 把新增的毛绒部分改为 PolyForm Noncommercial 1.0.0；2.0.2 CHANGELOG 写明恢复整个包（含 PlushBot 及纹理）的 MIT 许可，2.0.2 的 LICENSE、npm license 字段与 README 均为 MIT，包内无 LICENSE-PLUSH.md。以后若再改许可，按当时版本同步 pricing。peer 依赖 react ^19.3.1，只支持 React 19；无其他运行时依赖；导出 . 与 ./plush 两个入口，带 TypeScript 类型。这是从 SolidJS 版 Bloub 移植的 React 版本，README 致谢上游 https://github.com/NorbertBodziony/bloub 的 v0.7.0（含 Jérémy Perret 的动画引擎与 Synthetify Labs 的毛绒代码和素材）及 MIT 许可的 v0.7.1 更新；上游 SolidJS 包 @norbert_bodziony/bloub 当前许可为 MIT AND PolyForm-Noncommercial-1.0.0，不要把上游许可写到本条。另有第三方 React 移植 bloub-react（npm，ShunquanWang/bloub-react），不是同一个项目，不要混用。作者移植时去掉了原项目的编辑器和文件导出功能，只保留核心头像组件。不要把作者联系方式写进条目。
+
 - [BoardUI](https://www.boardui.com/) — React + Tailwind v4 design system for dashboards and agentic UIs; CLI/MCP installs editable source components, charts, and Pro templates.
   > 推荐理由：源码落地、shadcn 风格 registry，并专做 agent composer、token meter 与 MCP，适合后台与 AI 产品界面，而不是锁定的 npm 黑盒组件库。
   > Stack: React, Tailwind CSS v4, React Aria, Figma · Pricing: Freemium（基础 MIT 免费；图表 / agent 组件 / 整页模板 Pro）
