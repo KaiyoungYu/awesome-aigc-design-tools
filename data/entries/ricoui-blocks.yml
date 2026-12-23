@@ -1,0 +1,14 @@
+name: RicoUI Blocks
+url: https://blocks.ricoui.com/
+type: collection
+category: components
+blurb: Stylized animated React + Tailwind CSS 4 components with a strong visual point of view — the halftone 2.5D "Dither Pop" series, optical magnifier, ASCII backgrounds, empty states and preloaders — distributed as copy-the-source or via shadcn Registry URLs.
+stack:
+  - React
+  - Tailwind CSS 4
+  - TypeScript
+pricing: 免费 / 开源（MIT，可商用，使用或分发时保留版权与许可声明；第三方代码、字体与素材保留各自许可）
+reason: 设计师 Rico 用 AI 设计并开发的风格化动效组件库，主打视觉辨识度强的独立组件，而不是又一套基础控件：Dither Pop（网点波普）系列用深藏蓝粗描边、饱和色块、规则半调网点和左上光源做出实体模型与丝网印刷质感，另有可拖拽的光学放大镜、跟随鼠标起涟漪的 ASCII 背景、空状态插画和网站开场加载动效。组件源码直接复制或用 shadcn CLI 加进项目，不引入 RicoUI 运行时依赖；仓库还开源了 Dither Pop 风格规范 DITHER-POP.md 和可独立使用的视觉提示词 VISUAL-PROMPT.md，方便让 Agent 按同一风格继续设计组件。按 Components 收（可直接放进项目的 UI / 动效组件库），不放 Motion（动效参考片库）。
+notes: "官方名 RicoUI Blocks（官网标题 RICOUI / COLLECTION，仓库描述写 Animated React/HTML components、blocks、Templates）。来源：作者 X @ricouii 的长文帖 https://x.com/ricouii/status/2133862201857585167（2026-12-18）。规范 URL 用 https://blocks.ricoui.com/（站点 canonical 与 og:url 均为该地址，带尾斜线）。源码仓 https://github.com/ricocc/ricoui-blocks（MIT，约 96 stars，2026-12-21）。分发方式：官网复制源码，或 npx shadcn@latest add https://blocks.ricoui.com/r/<slug>.json；不发布 npm 包。组件要求 React 与 Tailwind CSS 4，不依赖 shadcn/ui；Motion / GSAP / Three.js 按组件需要引入并在依赖里声明。版本：CHANGELOG 记录 1.0.0 于 2026-11-11 发布，当时 15 个组件；2026-12-21 官网首页与组件列表均为 16 个（新增 Dither Pop 系列的 Celebrate Button），registry.json 另有 1 个内部 lib 项 github-contributions，组件数仍是 16；README 组件表仍写 15 个，以官网为准，数量是当天计数，不要写成永久数字。分类：Dither Pop（Celebrate Button、GitHub Repo、Dither Progress、Flip Switch、File Organizer）、Display（Magnifier、Contribution Graph、Empty States、Kubai Empty States、Social Card）、Buttons（Button、Bell Button）、Backgrounds（ASCII Background）、Preloader（Popin、Clip Image、Step Overlap）。许可：项目自有代码 MIT（LICENSE 版权 2026 Ricocc）；官网自身用到的 TechText / PixelReveal 为 MIT + Commons Clause，不属于分发的组件源码；本地字体 OFL；Kubai Empty States 源码注明视觉灵感来自 Lumno，内嵌 Remix Icon v4.6.0 图标路径为 Apache-2.0。Dither Pop 规范在 docs/dither-pop/，其中 VISUAL-PROMPT.md 是面向 AI 生图的提示词，属于本组件库的配套文档，不要拆成单独的 Skills 条目。作者个人站 ricoui.com 与另一个项目 gradientshub.com 不在本条范围内。不要把单个组件拆开单列，不要把作者联系方式写进条目。"
+status: published
+updated: "2026-12-21"
