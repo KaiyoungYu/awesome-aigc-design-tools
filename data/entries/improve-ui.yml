@@ -1,0 +1,15 @@
+name: improve-ui
+url: https://github.com/ibelick/skills/tree/main/skills/improve-ui
+type: prompt
+category: skill
+blurb: An agent skill that audits an existing product surface against its own design evidence, keeps the product's identity, and writes self-contained implementation plans without modifying product source.
+prompt: |
+  Use the improve-ui skill to audit the target product surface against its own design evidence, keeping the product's existing identity.
+  Read the full SKILL.md and its plan template at references/plan-template.md first, and follow them:
+  https://github.com/ibelick/skills/tree/main/skills/improve-ui
+  Do not modify product source. Propose improvements, and for the changes I select, write self-contained implementation plans another agent can execute.
+reason: 对照产品自身的设计体系审查已有界面，保留原有风格，只读源码不改动，把用户选定的改动写成可交给其他 Agent 执行的独立方案，适合在不推翻原设计的前提下整理修改计划。
+notes: "官方 Skill 名是 improve-ui，来源仓库 https://github.com/ibelick/skills，作者 Julien Thibeaut（ibelick）。规范 URL 用技能目录 https://github.com/ibelick/skills/tree/main/skills/improve-ui。许可：MIT。安装命令为 npx skills add ibelick/skills。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。写方案时要求读取同目录的 references/plan-template.md（方案模板），另有 agents/openai.yaml；这些文件都在上游技能目录。源仓库是 ibelick/skills，不是 ibelick/ui-skills。Topinspo 的 Skills 页把本 Skill 链到 ibelick/ui-skills/tree/main/skills/improve-ui 并显示 11.2k Star，该路径返回 404，11.2k 是 UI Skills 目录站仓库的 Star 数，不要沿用。作者另做的 UI Skills 目录站 https://www.ui-skills.com/ 已作为 Inspiration 条目 UI Skills 收录，不要合并。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,772 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

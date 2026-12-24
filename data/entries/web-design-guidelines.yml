@@ -1,0 +1,15 @@
+name: web-design-guidelines
+url: https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines
+type: prompt
+category: skill
+blurb: An agent skill that reviews UI code against Vercel's Web Interface Guidelines and reports findings line by line in file:line format.
+prompt: |
+  Use the web-design-guidelines skill to review the target UI code against Vercel's Web Interface Guidelines.
+  Read the full SKILL.md and its bundled guidelines at references/command.md first, and follow them:
+  https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines
+  Check the files I specify against all rules, and report findings in the terse file:line format.
+reason: 对照 Vercel 的 Web Interface Guidelines 逐个文件检查界面代码，按 file:line 格式列出问题，适合在代码层面系统排查无障碍、交互和界面规范问题。
+notes: "官方 Skill 名是 web-design-guidelines，来源仓库 https://github.com/vercel-labs/agent-skills，作者 Vercel Labs。规范 URL 用技能目录 https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines。许可：仓库 README 写 MIT，但没有 LICENSE 文件。安装命令为 npx skills add vercel-labs/agent-skills。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能要求每次审查前先读取同目录的 references/command.md（内置的规范快照，固定到 vercel-labs/web-interface-guidelines 的某个提交，约 8 KB），并写明不要从网络拉取规则；该文件在上游技能目录，完整规则需从那里获取。许可：仓库没有 LICENSE 文件，GitHub 也未识别出许可，README 的 License 一节写的是 MIT，不要写成 GitHub 已标注 MIT。同仓库还有 react-best-practices 等 8 个 Skill，本条只收 web-design-guidelines。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 36,265 star，这是当天计数，不要写成永久数字。"
+pricing: README 标注 MIT，免费
+status: published
+updated: "2026-12-24"

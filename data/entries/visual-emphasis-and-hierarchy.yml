@@ -1,0 +1,15 @@
+name: visual-emphasis-and-hierarchy
+url: https://github.com/dembrandt/dembrandt-skills/tree/main/skills/visual-emphasis-and-hierarchy
+type: prompt
+category: skill
+blurb: "An agent skill on visual emphasis and hierarchy: using size, color, weight, and position to mark what matters most and keep one primary action per view."
+prompt: |
+  Use the visual-emphasis-and-hierarchy skill to review the target view's visual emphasis and hierarchy: how size, color, weight, position, and spacing mark what matters most.
+  Read the full SKILL.md first and follow its guidance:
+  https://github.com/dembrandt/dembrandt-skills/tree/main/skills/visual-emphasis-and-hierarchy
+  Check that each view has one clear primary action, and suggest specific changes where emphasis is weak or competing.
+reason: 讲清如何用大小、颜色、字重、位置和留白突出最重要的内容和主操作，并强调每个视图只保留一个主操作，适合设计或检查按钮组、CTA、卡片和仪表盘的视觉层级。
+notes: "官方 Skill 名是 visual-emphasis-and-hierarchy，来源仓库 https://github.com/dembrandt/dembrandt-skills，作者 Dembrandt。规范 URL 用技能目录 https://github.com/dembrandt/dembrandt-skills/tree/main/skills/visual-emphasis-and-hierarchy。许可：MIT。安装命令为 npx skills add dembrandt/dembrandt-skills --all，也可作为 Claude Code 插件安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 见该链接。技能目录只有 SKILL.md，没有附带参考文件。它更偏设计与实现时的层级指导，frontmatter 也以设计按钮组、CTA 等场景为触发条件，不完全是走查工具。仓库同时有 skills/ 和 dist/skills/ 两份，本条 url 用 skills/ 下的目录。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 265 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

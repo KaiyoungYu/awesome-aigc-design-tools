@@ -1,0 +1,15 @@
+name: anti-slop
+url: https://github.com/Gesso-Build/skills/tree/main/skills/anti-slop
+type: prompt
+category: skill
+blurb: An agent skill that runs 73 deterministic slop guards on HTML and CSS to catch tells that make UI read as AI-generated, auto-fixes safe cases, and reports the rest with concrete edits.
+prompt: |
+  Use the anti-slop skill to check the target HTML/CSS screen for tells that make UI read as AI-generated.
+  Read the full SKILL.md and its bundled references/rules.md first, then follow their rules:
+  https://github.com/Gesso-Build/skills/tree/main/skills/anti-slop
+  Apply the 73 slop guards, auto-fix only cases that are safe to rewrite, and report every remaining issue with a concrete edit.
+reason: 对 HTML/CSS 运行 73 条固定的「slop guard」规则，找出渐变裁切标题、默认靛蓝、emoji 图标等常见 AI 生成痕迹，能安全改写的自动修复，其余给出具体修改建议，也可接入 CI，适合不靠主观判断地检查界面。
+notes: "官方 Skill 名是 anti-slop，来源仓库 https://github.com/Gesso-Build/skills，作者 Gesso Build。规范 URL 用技能目录 https://github.com/Gesso-Build/skills/tree/main/skills/anti-slop。许可：MIT。安装命令为 npx -y @gessobuild/anti-slop install，也可用 npx skills add Gesso-Build/skills，或作为 Claude Code 插件安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能引用同目录的 references/rules.md（规则详情，约 65 KB），完整内容在上游技能目录；检测本身由 npm 包 @gessobuild/anti-slop 的确定性引擎执行，只复制 SKILL.md 不能运行检查。这是该仓库唯一的 Skill。miqdadbadjuber/anti-slop（antislop-ui 等）是另一个同名项目，不要混淆。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 98 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

@@ -1,0 +1,15 @@
+name: ux-audit
+url: https://github.com/jezweb/claude-skills/tree/main/plugins/dev-tools/skills/ux-audit
+type: prompt
+category: skill
+blurb: An agent skill that walks through a live web app as a real user, requiring proof of interaction, to find usability and behavioral bugs that static reviews miss.
+prompt: |
+  Use the ux-audit skill to walk through the target live web app as a real user, clicking and navigating, to find usability and behavioral bugs static reviews miss.
+  Read the full SKILL.md and the files in its references/ folder first, and follow them:
+  https://github.com/jezweb/claude-skills/tree/main/plugins/dev-tools/skills/ux-audit
+  Only report findings backed by proof of interaction, and include accessibility and performance checks.
+reason: 像真实用户一样在线上应用里点击、输入、操作，并要求留下交互证据才给结论，同时检查无障碍（axe-core）、性能预算和控制台错误，适合找出只看截图容易漏掉的流程和交互问题。
+notes: "官方 Skill 名是 ux-audit，来源仓库 https://github.com/jezweb/claude-skills，作者 Jeremy Dawes（Jezweb）。规范 URL 用技能目录 https://github.com/jezweb/claude-skills/tree/main/plugins/dev-tools/skills/ux-audit。许可：MIT。通过 Claude Code 插件安装：/plugin marketplace add jezweb/claude-skills，然后 /plugin install dev-tools@jezweb-skills。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能在各阶段大量引用同目录 references/ 下的 22 个文件（交互记录、报告模板、场景测试、压力测试等），这些文件都在上游技能目录。frontmatter 写了 compatibility: claude-code-only，即面向 Claude Code。同仓库共 63 个 SKILL.md（含 archive），本条只收 ux-audit。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 1,159 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

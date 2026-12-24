@@ -1,0 +1,15 @@
+name: refactoring-ui
+url: https://github.com/wondelai/skills/tree/main/refactoring-ui
+type: prompt
+category: skill
+blurb: An agent skill that audits and fixes visual hierarchy, spacing, typography, color, and depth in web UIs, based on the Refactoring UI framework.
+prompt: |
+  Use the refactoring-ui skill to audit the target web UI with the Refactoring UI framework: visual hierarchy, spacing, typography, color, and depth.
+  Read the full SKILL.md and the relevant files in its references/ folder first, and follow them:
+  https://github.com/wondelai/skills/tree/main/refactoring-ui
+  List what looks weak and why, then give specific fixes for each issue.
+reason: 按《Refactoring UI》的方法审查并修正网页界面的视觉层级、间距、字体、配色与景深，适合把看着粗糙、业余的页面整理出清晰结构和质感。
+notes: "官方 Skill 名是 refactoring-ui，来源仓库 https://github.com/wondelai/skills，作者 wondelai。规范 URL 用技能目录 https://github.com/wondelai/skills/tree/main/refactoring-ui。许可：MIT。安装命令为 npx skills add wondelai/skills/refactoring-ui --global，也可通过 Claude Code 插件 ux-design@wondelai-skills 安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能在涉及组件进阶模式、深色主题、无障碍、动效微交互、数据可视化时会引用同目录 references/ 下的 5 个文件，这些文件都在上游技能目录。与 ux-heuristics、design-everyday-things 同属 wondelai/skills，三条分开收录。GitHub 上还有多个同名的 Refactoring UI Skill 仓库（如 s0xDk/refactoring-ui-skill、edisonmbli/refactoring-ui-skill），本条对应 Topinspo Skills 页链接的 wondelai/skills，不要混用。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,765 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

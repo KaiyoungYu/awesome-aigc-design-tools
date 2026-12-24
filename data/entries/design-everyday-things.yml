@@ -1,0 +1,15 @@
+name: design-everyday-things
+url: https://github.com/wondelai/skills/tree/main/design-everyday-things
+type: prompt
+category: skill
+blurb: An agent skill that applies foundational design principles from The Design of Everyday Things, such as affordances, signifiers, constraints, feedback, and conceptual models, to explain confusing interfaces.
+prompt: |
+  Use the design-everyday-things skill to review the target interface with the principles of The Design of Everyday Things: affordances, signifiers, constraints, feedback, and conceptual models.
+  Read the full SKILL.md and its references/ files first, and follow them:
+  https://github.com/wondelai/skills/tree/main/design-everyday-things
+  Explain where users cannot discover or understand how to act, and suggest concrete fixes.
+reason: 用《设计心理学》（The Design of Everyday Things）里的可供性、意符、约束、反馈和心智模型，以及执行与评估的鸿沟，分析界面为什么让人不知道怎么用，适合排查可发现性和易理解性问题。
+notes: "官方 Skill 名是 design-everyday-things，来源仓库 https://github.com/wondelai/skills，作者 wondelai。规范 URL 用技能目录 https://github.com/wondelai/skills/tree/main/design-everyday-things。许可：MIT。安装命令为 npx skills add wondelai/skills/design-everyday-things --global，也可通过 Claude Code 插件 ux-design@wondelai-skills 安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能在各原则下会引用同目录 references/ 下的 10 个文件，这些文件都在上游技能目录。与 refactoring-ui、ux-heuristics 同属 wondelai/skills，三条分开收录。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,765 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"
