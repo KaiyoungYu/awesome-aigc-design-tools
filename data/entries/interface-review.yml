@@ -1,0 +1,15 @@
+name: interface-review
+url: https://github.com/jakubkrehel/skills/tree/main/skills/interface-review
+type: prompt
+category: skill
+blurb: An agent skill that reviews a branch, pull request, or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI, and motion.
+prompt: |
+  Use the interface-review skill to review the current branch, PR, or uncommitted work for interface problems they introduced or regressed, across accessibility, layout, writing, typography, color, and motion.
+  Read the full SKILL.md and its scope-resolution.md and removed-signals.md first, and follow them:
+  https://github.com/jakubkrehel/skills/tree/main/skills/interface-review
+  Do not edit the working tree; report findings with locations and fixes.
+reason: 只审查当前分支、PR 或未提交改动引入或导致退化的界面问题，覆盖无障碍、布局、文案、排版、颜色、UI 与动效，并要求不改动工作区，适合合并代码前做界面回归检查。
+notes: "官方 Skill 名是 interface-review，来源仓库 https://github.com/jakubkrehel/skills，作者 Jakub Krehel。规范 URL 用技能目录 https://github.com/jakubkrehel/skills/tree/main/skills/interface-review。许可：MIT。安装命令为 npx skills add jakubkrehel/skills。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能会引用同目录的 scope-resolution.md（审查目标的解析规则）和 removed-signals.md（判断被删除代码是否构成退化），另有 agents/openai.yaml；这些文件都在上游技能目录。frontmatter 写了 disable-model-invocation: true，即设计为由用户显式调用，不会被模型自动触发。同仓库另有 better-ui 等 16 个 Skill，本条只收 interface-review。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 14,536 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

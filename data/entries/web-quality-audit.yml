@@ -1,0 +1,15 @@
+name: web-quality-audit
+url: https://github.com/addyosmani/web-quality-skills/tree/main/skills/web-quality-audit
+type: prompt
+category: skill
+blurb: An agent skill that runs an evidence-led web quality audit covering performance, accessibility, SEO, best practices, and agentic browsing.
+prompt: |
+  Use the web-quality-audit skill to run an evidence-led quality audit of the target site or page, covering performance, accessibility, SEO, best practices, and agentic browsing.
+  Read the full SKILL.md and the files it points to first, and follow them:
+  https://github.com/addyosmani/web-quality-skills/tree/main/skills/web-quality-audit
+  Separate measured findings from hypotheses, rank them by user impact, and recommend specific fixes.
+reason: 基于 Lighthouse 等度量方式，从性能、无障碍、SEO、最佳实践和 agentic browsing 几个方面对网页做有证据的质量审计并按严重度输出，适合上线前整体体检。
+notes: "官方 Skill 名是 web-quality-audit，来源仓库 https://github.com/addyosmani/web-quality-skills，作者 Addy Osmani。规范 URL 用技能目录 https://github.com/addyosmani/web-quality-skills/tree/main/skills/web-quality-audit。许可：MIT。安装命令为 npx skills add addyosmani/web-quality-skills，也可作为 Claude Code 插件安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。页面可运行时要求读取同仓库 ../performance/references/MEASUREMENT.md 采集基线；源码冒烟检查用同目录的 scripts/analyze.sh；文末还链接同仓库的 performance、core-web-vitals、accessibility、seo、best-practices 等 Skill。这些文件都在上游仓库对应目录。README 自称是非官方（unofficial）的 Agent Skills 合集。同仓库共 6 个 Skill，本条只收 web-quality-audit。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,356 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

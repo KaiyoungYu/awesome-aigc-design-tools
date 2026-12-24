@@ -1,0 +1,15 @@
+name: ui-review
+url: https://github.com/arla6ka/design.how/tree/main/skills/ui-review
+type: prompt
+category: skill
+blurb: An agent skill that critiques a screen, flow, prototype, or running build, including accessibility, from captured renders at multiple widths, and ranks what is broken.
+prompt: |
+  Use the ui-review skill to critique the target screen, flow, prototype, or running build before it ships, including accessibility.
+  Read the full SKILL.md and its references/criteria.md (severity levels, criteria, and edge cases) first, and follow them:
+  https://github.com/arla6ka/design.how/tree/main/skills/ui-review
+  Base findings on renders captured at multiple widths, and rank what is broken by severity.
+reason: 以上线前的页面、流程、原型或运行中的构建为对象，按多种宽度截图取证，连同无障碍一起审查，并按严重度排出问题，适合发布前做界面走查。
+notes: "官方 Skill 名是 ui-review，来源仓库 https://github.com/arla6ka/design.how，作者 Arlan Marat（design.how）。规范 URL 用技能目录 https://github.com/arla6ka/design.how/tree/main/skills/ui-review。许可：MIT。安装命令为 npx skills@latest add https://design.how 或 npx skills@latest add arla6ka/design.how，会安装整套 Skill。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。严重度、13 条标准和边界情况写在同目录的 references/criteria.md，截图可借助同仓库 build-design-system 的 capture.mjs；这些文件都在上游仓库。同仓库收录约 85 个 SKILL.md（含设计系统和 vault 视觉效果），本条只收 ui-review。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 722 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

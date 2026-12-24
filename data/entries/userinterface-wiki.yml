@@ -1,0 +1,15 @@
+name: userinterface-wiki
+url: https://github.com/raphaelsalaja/userinterface-wiki/tree/main/skills
+type: prompt
+category: skill
+blurb: An agent skill distilled from userinterface.wiki, with UI/UX best-practice rules for web interfaces covering animation, CSS, audio, typography, UX patterns, prefetching, and icons.
+prompt: |
+  Use the userinterface-wiki skill to review the target web interface against the UI/UX best practices from userinterface.wiki, covering animation, CSS, audio, typography, UX patterns, prefetching, and icons.
+  Read the full SKILL.md, skills/AGENTS.md, and the rule files in skills/rules/ first, and follow them:
+  https://github.com/raphaelsalaja/userinterface-wiki/tree/main/skills
+  Report each violation in file:line format with a suggested fix.
+reason: 把 userinterface.wiki 的 Web UI 最佳实践整理成 Agent Skill，覆盖动效、CSS、音效、排版、UX 定律、预加载和图标等规则，审查时输出 file:line 形式的问题，适合按细颗粒度清单检查界面实现。
+notes: "官方 Skill 名是 userinterface-wiki，来源仓库 https://github.com/raphaelsalaja/userinterface-wiki，作者 Raphael Salaja。规范 URL 用技能目录 https://github.com/raphaelsalaja/userinterface-wiki/tree/main/skills。许可：MIT。安装命令为 npx skills add raphaelsalaja/userinterface-wiki（见 https://www.userinterface.wiki/skill）。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能目录下还有 skills/rules/ 中的逐条规则文件和 skills/AGENTS.md（完整展开版，约 87 KB），SKILL.md 写明完整指南见 AGENTS.md；这些文件都在上游技能目录。官网是 https://www.userinterface.wiki/，本条 url 用 GitHub 上的技能目录。SKILL.md 的 description 写覆盖 11 类，skills/AGENTS.md 摘要写 152 条规则、12 类，口径不一致，条目正文不写具体数量。这是该仓库唯一的 Skill。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 979 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

@@ -1,0 +1,15 @@
+name: ux-heuristics
+url: https://github.com/wondelai/skills/tree/main/ux-heuristics
+type: prompt
+category: skill
+blurb: An agent skill that evaluates interface usability with heuristic analysis based on Krug's principles and Nielsen's 10 heuristics, with severity ratings.
+prompt: |
+  Use the ux-heuristics skill to evaluate the usability of the target interface with Krug's principles and Nielsen's 10 usability heuristics.
+  Read the full SKILL.md and the files in its references/ folder first, and follow them:
+  https://github.com/wondelai/skills/tree/main/ux-heuristics
+  Give each problem a severity rating, and also flag dark patterns and accessibility issues.
+reason: 按 Krug 的可用性法则和尼尔森十大可用性原则做启发式走查，给问题标注严重度，并覆盖 dark pattern 识别和无障碍，适合系统性检查产品是否好用。
+notes: "官方 Skill 名是 ux-heuristics，来源仓库 https://github.com/wondelai/skills，作者 wondelai。规范 URL 用技能目录 https://github.com/wondelai/skills/tree/main/ux-heuristics。许可：MIT。安装命令为 npx skills add wondelai/skills/ux-heuristics --global，也可通过 Claude Code 插件 ux-design@wondelai-skills 安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能在需要完整方法、审查模板、WCAG 清单、文化差异、原则冲突和深色模式诱导细节时会引用同目录 references/ 下的 7 个文件，这些文件都在上游技能目录。与 refactoring-ui、design-everyday-things 同属 wondelai/skills，三条分开收录。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,765 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

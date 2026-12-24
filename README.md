@@ -470,6 +470,78 @@ Collect great AIGC powered ui ux design tools.
   以真实用户的认知负担与情绪体验为最终标准，目标是达到行业顶级，不是"能用就行"。
   ```
 
+- [anti-slop](https://github.com/Gesso-Build/skills/tree/main/skills/anti-slop) — An agent skill that runs 73 deterministic slop guards on HTML and CSS to catch tells that make UI read as AI-generated, auto-fixes safe cases, and reports the rest with concrete edits.
+  > 推荐理由：对 HTML/CSS 运行 73 条固定的「slop guard」规则，找出渐变裁切标题、默认靛蓝、emoji 图标等常见 AI 生成痕迹，能安全改写的自动修复，其余给出具体修改建议，也可接入 CI，适合不靠主观判断地检查界面。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 anti-slop，来源仓库 https://github.com/Gesso-Build/skills，作者 Gesso Build。规范 URL 用技能目录 https://github.com/Gesso-Build/skills/tree/main/skills/anti-slop。许可：MIT。安装命令为 npx -y @gessobuild/anti-slop install，也可用 npx skills add Gesso-Build/skills，或作为 Claude Code 插件安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能引用同目录的 references/rules.md（规则详情，约 65 KB），完整内容在上游技能目录；检测本身由 npm 包 @gessobuild/anti-slop 的确定性引擎执行，只复制 SKILL.md 不能运行检查。这是该仓库唯一的 Skill。miqdadbadjuber/anti-slop（antislop-ui 等）是另一个同名项目，不要混淆。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 98 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the anti-slop skill to check the target HTML/CSS screen for tells that make UI read as AI-generated.
+  Read the full SKILL.md and its bundled references/rules.md first, then follow their rules:
+  https://github.com/Gesso-Build/skills/tree/main/skills/anti-slop
+  Apply the 73 slop guards, auto-fix only cases that are safe to rewrite, and report every remaining issue with a concrete edit.
+  ```
+
+- [audit-ai-design-slop](https://github.com/MengTo/Skills/tree/main/agent-skills/ui/audit-ai-design-slop) — An agent skill that audits websites, apps, screenshots, mockups, and design code for harmful AI-design clichés, generic generated defaults, and established UI defects.
+  > 推荐理由：审查网站、应用、截图、设计稿或界面代码中的 AI 设计套路、通用生成默认样式和已知 UI 缺陷，给出有依据、以删减为主的清理方案，不擅自重新设计，适合排查「看着像 AI 生成」的界面。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 audit-ai-design-slop，来源仓库 https://github.com/MengTo/Skills，作者 Meng To。规范 URL 用技能目录 https://github.com/MengTo/Skills/tree/main/agent-skills/ui/audit-ai-design-slop。许可：MIT。UI Skills 页面给出的安装命令为 npx skills add https://github.com/MengTo/Skills --skill audit-ai-design-slop；仓库 README 写的是把对应 SKILL.md 交给 Codex、Claude Code 或 Cursor 使用。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。整页或整站审查时要求读取同仓库相邻目录的 ../no-ai-design-slop/ARTICLE.md；同目录另有 REFERENCES.md 和 agents/openai.yaml。这些文件都在上游仓库对应目录。同仓库收录约 310 个 SKILL.md，本条只收 audit-ai-design-slop，不要和同仓库的 no-ai-design-slop 混淆。Gesso-Build/skills 的 anti-slop 是另一个同主题 Skill。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 13,444 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the audit-ai-design-slop skill to audit the target website, app, screenshot, mockup, or design code for AI-design clichés, generic defaults, and established UI defects.
+  Read the full SKILL.md and the reference files it points to first, and follow them:
+  https://github.com/MengTo/Skills/tree/main/agent-skills/ui/audit-ai-design-slop
+  Report evidence-based findings and a cleanup plan that favors removal, without redesigning the product.
+  ```
+
+- [break-ui](https://github.com/emilkowalski/skills/tree/main/skills/break-ui) — An agent skill that stress-tests a component or screen with worst-case data, such as long names, empty lists, emoji, and non-Latin text, then reports what broke and how to fix it.
+  > 推荐理由：专门用超长名字、空列表、缺失字段、emoji、非拉丁文字等极端数据去压测组件或页面，把结果放在「Worst case」开关后面渲染，再逐条报告哪里坏了、怎么修，适合交付前排查只在真实数据下才暴露的布局和溢出问题。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 break-ui，来源仓库 https://github.com/emilkowalski/skills，作者 Emil Kowalski。规范 URL 用技能目录 https://github.com/emilkowalski/skills/tree/main/skills/break-ui。许可：MIT。安装命令为 npx skills@latest add emilkowalski/skills，也可作为 Claude Code 插件安装（/plugin marketplace add emilkowalski/skills）。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能运行时要求先读取同目录的 CATALOG.md（极端数据取值目录，约 8.3 KB），该文件在上游技能目录。SKILL.md 里出现的邮箱（如 acme.com、example.com）是极端数据示例，不是作者联系方式。同仓库另有 emil-design-eng 等 22 个 Skill，本条只收 break-ui。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 67,558 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the break-ui skill to stress-test the target component or screen with worst-case data such as very long names, empty lists, missing fields, emoji, and non-Latin text.
+  Read the full SKILL.md and its bundled CATALOG.md of extreme values first, and follow them:
+  https://github.com/emilkowalski/skills/tree/main/skills/break-ui
+  Render the worst-case states, then report what broke, why, and how to fix it.
+  ```
+
+- [design-everyday-things](https://github.com/wondelai/skills/tree/main/design-everyday-things) — An agent skill that applies foundational design principles from The Design of Everyday Things, such as affordances, signifiers, constraints, feedback, and conceptual models, to explain confusing interfaces.
+  > 推荐理由：用《设计心理学》（The Design of Everyday Things）里的可供性、意符、约束、反馈和心智模型，以及执行与评估的鸿沟，分析界面为什么让人不知道怎么用，适合排查可发现性和易理解性问题。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 design-everyday-things，来源仓库 https://github.com/wondelai/skills，作者 wondelai。规范 URL 用技能目录 https://github.com/wondelai/skills/tree/main/design-everyday-things。许可：MIT。安装命令为 npx skills add wondelai/skills/design-everyday-things --global，也可通过 Claude Code 插件 ux-design@wondelai-skills 安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能在各原则下会引用同目录 references/ 下的 10 个文件，这些文件都在上游技能目录。与 refactoring-ui、ux-heuristics 同属 wondelai/skills，三条分开收录。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,765 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the design-everyday-things skill to review the target interface with the principles of The Design of Everyday Things: affordances, signifiers, constraints, feedback, and conceptual models.
+  Read the full SKILL.md and its references/ files first, and follow them:
+  https://github.com/wondelai/skills/tree/main/design-everyday-things
+  Explain where users cannot discover or understand how to act, and suggest concrete fixes.
+  ```
+
+- [improve-ui](https://github.com/ibelick/skills/tree/main/skills/improve-ui) — An agent skill that audits an existing product surface against its own design evidence, keeps the product's identity, and writes self-contained implementation plans without modifying product source.
+  > 推荐理由：对照产品自身的设计体系审查已有界面，保留原有风格，只读源码不改动，把用户选定的改动写成可交给其他 Agent 执行的独立方案，适合在不推翻原设计的前提下整理修改计划。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 improve-ui，来源仓库 https://github.com/ibelick/skills，作者 Julien Thibeaut（ibelick）。规范 URL 用技能目录 https://github.com/ibelick/skills/tree/main/skills/improve-ui。许可：MIT。安装命令为 npx skills add ibelick/skills。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。写方案时要求读取同目录的 references/plan-template.md（方案模板），另有 agents/openai.yaml；这些文件都在上游技能目录。源仓库是 ibelick/skills，不是 ibelick/ui-skills。Topinspo 的 Skills 页把本 Skill 链到 ibelick/ui-skills/tree/main/skills/improve-ui 并显示 11.2k Star，该路径返回 404，11.2k 是 UI Skills 目录站仓库的 Star 数，不要沿用。作者另做的 UI Skills 目录站 https://www.ui-skills.com/ 已作为 Inspiration 条目 UI Skills 收录，不要合并。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,772 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the improve-ui skill to audit the target product surface against its own design evidence, keeping the product's existing identity.
+  Read the full SKILL.md and its plan template at references/plan-template.md first, and follow them:
+  https://github.com/ibelick/skills/tree/main/skills/improve-ui
+  Do not modify product source. Propose improvements, and for the changes I select, write self-contained implementation plans another agent can execute.
+  ```
+
+- [interface-review](https://github.com/jakubkrehel/skills/tree/main/skills/interface-review) — An agent skill that reviews a branch, pull request, or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI, and motion.
+  > 推荐理由：只审查当前分支、PR 或未提交改动引入或导致退化的界面问题，覆盖无障碍、布局、文案、排版、颜色、UI 与动效，并要求不改动工作区，适合合并代码前做界面回归检查。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 interface-review，来源仓库 https://github.com/jakubkrehel/skills，作者 Jakub Krehel。规范 URL 用技能目录 https://github.com/jakubkrehel/skills/tree/main/skills/interface-review。许可：MIT。安装命令为 npx skills add jakubkrehel/skills。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能会引用同目录的 scope-resolution.md（审查目标的解析规则）和 removed-signals.md（判断被删除代码是否构成退化），另有 agents/openai.yaml；这些文件都在上游技能目录。frontmatter 写了 disable-model-invocation: true，即设计为由用户显式调用，不会被模型自动触发。同仓库另有 better-ui 等 16 个 Skill，本条只收 interface-review。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 14,536 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the interface-review skill to review the current branch, PR, or uncommitted work for interface problems they introduced or regressed, across accessibility, layout, writing, typography, color, and motion.
+  Read the full SKILL.md and its scope-resolution.md and removed-signals.md first, and follow them:
+  https://github.com/jakubkrehel/skills/tree/main/skills/interface-review
+  Do not edit the working tree; report findings with locations and fixes.
+  ```
+
 - [IP as Logo](https://github.com/s1dashu/ip-as-logo-skill) — An agent skill for generating extremely simple, cute, rounded IP mascot character images with a dominant lower-left composition and a solid background color.
   > 推荐理由：这是一条可安装的设计类 Agent Skill，用来生成极简、圆润、略带新拟物感的 IP 吉祥物图，适合交给兼容的 Agent 按工作流出图，而不是一个灵感目录或独立设计工具。按 Skills 收，不要和 Visual Skills 目录合并，也不要改收成 https://ipaslogo.com。
   > Pricing: MIT，免费
@@ -591,6 +663,102 @@ Collect great AIGC powered ui ux design tools.
   - Do not block delivery, rank candidates as compliant or non-compliant, mark them as recommended or non-recommended, or automatically retry any result because of its background, colors, detail, composition, gradient, shading, or dimensionality.
   - Do not post-process a result to make it appear more compliant. If the user later requests another direction or replacement, generate a new independent candidate in response to that explicit request.
   ````
+
+- [refactoring-ui](https://github.com/wondelai/skills/tree/main/refactoring-ui) — An agent skill that audits and fixes visual hierarchy, spacing, typography, color, and depth in web UIs, based on the Refactoring UI framework.
+  > 推荐理由：按《Refactoring UI》的方法审查并修正网页界面的视觉层级、间距、字体、配色与景深，适合把看着粗糙、业余的页面整理出清晰结构和质感。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 refactoring-ui，来源仓库 https://github.com/wondelai/skills，作者 wondelai。规范 URL 用技能目录 https://github.com/wondelai/skills/tree/main/refactoring-ui。许可：MIT。安装命令为 npx skills add wondelai/skills/refactoring-ui --global，也可通过 Claude Code 插件 ux-design@wondelai-skills 安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能在涉及组件进阶模式、深色主题、无障碍、动效微交互、数据可视化时会引用同目录 references/ 下的 5 个文件，这些文件都在上游技能目录。与 ux-heuristics、design-everyday-things 同属 wondelai/skills，三条分开收录。GitHub 上还有多个同名的 Refactoring UI Skill 仓库（如 s0xDk/refactoring-ui-skill、edisonmbli/refactoring-ui-skill），本条对应 Topinspo Skills 页链接的 wondelai/skills，不要混用。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,765 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the refactoring-ui skill to audit the target web UI with the Refactoring UI framework: visual hierarchy, spacing, typography, color, and depth.
+  Read the full SKILL.md and the relevant files in its references/ folder first, and follow them:
+  https://github.com/wondelai/skills/tree/main/refactoring-ui
+  List what looks weak and why, then give specific fixes for each issue.
+  ```
+
+- [ui-review](https://github.com/arla6ka/design.how/tree/main/skills/ui-review) — An agent skill that critiques a screen, flow, prototype, or running build, including accessibility, from captured renders at multiple widths, and ranks what is broken.
+  > 推荐理由：以上线前的页面、流程、原型或运行中的构建为对象，按多种宽度截图取证，连同无障碍一起审查，并按严重度排出问题，适合发布前做界面走查。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 ui-review，来源仓库 https://github.com/arla6ka/design.how，作者 Arlan Marat（design.how）。规范 URL 用技能目录 https://github.com/arla6ka/design.how/tree/main/skills/ui-review。许可：MIT。安装命令为 npx skills@latest add https://design.how 或 npx skills@latest add arla6ka/design.how，会安装整套 Skill。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。严重度、13 条标准和边界情况写在同目录的 references/criteria.md，截图可借助同仓库 build-design-system 的 capture.mjs；这些文件都在上游仓库。同仓库收录约 85 个 SKILL.md（含设计系统和 vault 视觉效果），本条只收 ui-review。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 722 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the ui-review skill to critique the target screen, flow, prototype, or running build before it ships, including accessibility.
+  Read the full SKILL.md and its references/criteria.md (severity levels, criteria, and edge cases) first, and follow them:
+  https://github.com/arla6ka/design.how/tree/main/skills/ui-review
+  Base findings on renders captured at multiple widths, and rank what is broken by severity.
+  ```
+
+- [userinterface-wiki](https://github.com/raphaelsalaja/userinterface-wiki/tree/main/skills) — An agent skill distilled from userinterface.wiki, with UI/UX best-practice rules for web interfaces covering animation, CSS, audio, typography, UX patterns, prefetching, and icons.
+  > 推荐理由：把 userinterface.wiki 的 Web UI 最佳实践整理成 Agent Skill，覆盖动效、CSS、音效、排版、UX 定律、预加载和图标等规则，审查时输出 file:line 形式的问题，适合按细颗粒度清单检查界面实现。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 userinterface-wiki，来源仓库 https://github.com/raphaelsalaja/userinterface-wiki，作者 Raphael Salaja。规范 URL 用技能目录 https://github.com/raphaelsalaja/userinterface-wiki/tree/main/skills。许可：MIT。安装命令为 npx skills add raphaelsalaja/userinterface-wiki（见 https://www.userinterface.wiki/skill）。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能目录下还有 skills/rules/ 中的逐条规则文件和 skills/AGENTS.md（完整展开版，约 87 KB），SKILL.md 写明完整指南见 AGENTS.md；这些文件都在上游技能目录。官网是 https://www.userinterface.wiki/，本条 url 用 GitHub 上的技能目录。SKILL.md 的 description 写覆盖 11 类，skills/AGENTS.md 摘要写 152 条规则、12 类，口径不一致，条目正文不写具体数量。这是该仓库唯一的 Skill。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 979 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the userinterface-wiki skill to review the target web interface against the UI/UX best practices from userinterface.wiki, covering animation, CSS, audio, typography, UX patterns, prefetching, and icons.
+  Read the full SKILL.md, skills/AGENTS.md, and the rule files in skills/rules/ first, and follow them:
+  https://github.com/raphaelsalaja/userinterface-wiki/tree/main/skills
+  Report each violation in file:line format with a suggested fix.
+  ```
+
+- [ux-audit](https://github.com/jezweb/claude-skills/tree/main/plugins/dev-tools/skills/ux-audit) — An agent skill that walks through a live web app as a real user, requiring proof of interaction, to find usability and behavioral bugs that static reviews miss.
+  > 推荐理由：像真实用户一样在线上应用里点击、输入、操作，并要求留下交互证据才给结论，同时检查无障碍（axe-core）、性能预算和控制台错误，适合找出只看截图容易漏掉的流程和交互问题。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 ux-audit，来源仓库 https://github.com/jezweb/claude-skills，作者 Jeremy Dawes（Jezweb）。规范 URL 用技能目录 https://github.com/jezweb/claude-skills/tree/main/plugins/dev-tools/skills/ux-audit。许可：MIT。通过 Claude Code 插件安装：/plugin marketplace add jezweb/claude-skills，然后 /plugin install dev-tools@jezweb-skills。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能在各阶段大量引用同目录 references/ 下的 22 个文件（交互记录、报告模板、场景测试、压力测试等），这些文件都在上游技能目录。frontmatter 写了 compatibility: claude-code-only，即面向 Claude Code。同仓库共 63 个 SKILL.md（含 archive），本条只收 ux-audit。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 1,159 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the ux-audit skill to walk through the target live web app as a real user, clicking and navigating, to find usability and behavioral bugs static reviews miss.
+  Read the full SKILL.md and the files in its references/ folder first, and follow them:
+  https://github.com/jezweb/claude-skills/tree/main/plugins/dev-tools/skills/ux-audit
+  Only report findings backed by proof of interaction, and include accessibility and performance checks.
+  ```
+
+- [ux-heuristics](https://github.com/wondelai/skills/tree/main/ux-heuristics) — An agent skill that evaluates interface usability with heuristic analysis based on Krug's principles and Nielsen's 10 heuristics, with severity ratings.
+  > 推荐理由：按 Krug 的可用性法则和尼尔森十大可用性原则做启发式走查，给问题标注严重度，并覆盖 dark pattern 识别和无障碍，适合系统性检查产品是否好用。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 ux-heuristics，来源仓库 https://github.com/wondelai/skills，作者 wondelai。规范 URL 用技能目录 https://github.com/wondelai/skills/tree/main/ux-heuristics。许可：MIT。安装命令为 npx skills add wondelai/skills/ux-heuristics --global，也可通过 Claude Code 插件 ux-design@wondelai-skills 安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能在需要完整方法、审查模板、WCAG 清单、文化差异、原则冲突和深色模式诱导细节时会引用同目录 references/ 下的 7 个文件，这些文件都在上游技能目录。与 refactoring-ui、design-everyday-things 同属 wondelai/skills，三条分开收录。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,765 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the ux-heuristics skill to evaluate the usability of the target interface with Krug's principles and Nielsen's 10 usability heuristics.
+  Read the full SKILL.md and the files in its references/ folder first, and follow them:
+  https://github.com/wondelai/skills/tree/main/ux-heuristics
+  Give each problem a severity rating, and also flag dark patterns and accessibility issues.
+  ```
+
+- [visual-emphasis-and-hierarchy](https://github.com/dembrandt/dembrandt-skills/tree/main/skills/visual-emphasis-and-hierarchy) — An agent skill on visual emphasis and hierarchy: using size, color, weight, and position to mark what matters most and keep one primary action per view.
+  > 推荐理由：讲清如何用大小、颜色、字重、位置和留白突出最重要的内容和主操作，并强调每个视图只保留一个主操作，适合设计或检查按钮组、CTA、卡片和仪表盘的视觉层级。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 visual-emphasis-and-hierarchy，来源仓库 https://github.com/dembrandt/dembrandt-skills，作者 Dembrandt。规范 URL 用技能目录 https://github.com/dembrandt/dembrandt-skills/tree/main/skills/visual-emphasis-and-hierarchy。许可：MIT。安装命令为 npx skills add dembrandt/dembrandt-skills --all，也可作为 Claude Code 插件安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 见该链接。技能目录只有 SKILL.md，没有附带参考文件。它更偏设计与实现时的层级指导，frontmatter 也以设计按钮组、CTA 等场景为触发条件，不完全是走查工具。仓库同时有 skills/ 和 dist/skills/ 两份，本条 url 用 skills/ 下的目录。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 265 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the visual-emphasis-and-hierarchy skill to review the target view's visual emphasis and hierarchy: how size, color, weight, position, and spacing mark what matters most.
+  Read the full SKILL.md first and follow its guidance:
+  https://github.com/dembrandt/dembrandt-skills/tree/main/skills/visual-emphasis-and-hierarchy
+  Check that each view has one clear primary action, and suggest specific changes where emphasis is weak or competing.
+  ```
+
+- [web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) — An agent skill that reviews UI code against Vercel's Web Interface Guidelines and reports findings line by line in file:line format.
+  > 推荐理由：对照 Vercel 的 Web Interface Guidelines 逐个文件检查界面代码，按 file:line 格式列出问题，适合在代码层面系统排查无障碍、交互和界面规范问题。
+  > Pricing: README 标注 MIT，免费
+  > 注意：官方 Skill 名是 web-design-guidelines，来源仓库 https://github.com/vercel-labs/agent-skills，作者 Vercel Labs。规范 URL 用技能目录 https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines。许可：仓库 README 写 MIT，但没有 LICENSE 文件。安装命令为 npx skills add vercel-labs/agent-skills。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能要求每次审查前先读取同目录的 references/command.md（内置的规范快照，固定到 vercel-labs/web-interface-guidelines 的某个提交，约 8 KB），并写明不要从网络拉取规则；该文件在上游技能目录，完整规则需从那里获取。许可：仓库没有 LICENSE 文件，GitHub 也未识别出许可，README 的 License 一节写的是 MIT，不要写成 GitHub 已标注 MIT。同仓库还有 react-best-practices 等 8 个 Skill，本条只收 web-design-guidelines。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 36,265 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the web-design-guidelines skill to review the target UI code against Vercel's Web Interface Guidelines.
+  Read the full SKILL.md and its bundled guidelines at references/command.md first, and follow them:
+  https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines
+  Check the files I specify against all rules, and report findings in the terse file:line format.
+  ```
+
+- [web-quality-audit](https://github.com/addyosmani/web-quality-skills/tree/main/skills/web-quality-audit) — An agent skill that runs an evidence-led web quality audit covering performance, accessibility, SEO, best practices, and agentic browsing.
+  > 推荐理由：基于 Lighthouse 等度量方式，从性能、无障碍、SEO、最佳实践和 agentic browsing 几个方面对网页做有证据的质量审计并按严重度输出，适合上线前整体体检。
+  > Pricing: MIT 开源免费
+  > 注意：官方 Skill 名是 web-quality-audit，来源仓库 https://github.com/addyosmani/web-quality-skills，作者 Addy Osmani。规范 URL 用技能目录 https://github.com/addyosmani/web-quality-skills/tree/main/skills/web-quality-audit。许可：MIT。安装命令为 npx skills add addyosmani/web-quality-skills，也可作为 Claude Code 插件安装。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。页面可运行时要求读取同仓库 ../performance/references/MEASUREMENT.md 采集基线；源码冒烟检查用同目录的 scripts/analyze.sh；文末还链接同仓库的 performance、core-web-vitals、accessibility、seo、best-practices 等 Skill。这些文件都在上游仓库对应目录。README 自称是非官方（unofficial）的 Agent Skills 合集。同仓库共 6 个 Skill，本条只收 web-quality-audit。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 3,356 star，这是当天计数，不要写成永久数字。
+
+  ```
+  Use the web-quality-audit skill to run an evidence-led quality audit of the target site or page, covering performance, accessibility, SEO, best practices, and agentic browsing.
+  Read the full SKILL.md and the files it points to first, and follow them:
+  https://github.com/addyosmani/web-quality-skills/tree/main/skills/web-quality-audit
+  Separate measured findings from hypotheses, rank them by user impact, and recommend specific fixes.
+  ```
 
 - 视频动作拆解复刻 — A prompt that has an agent extract video frames, analyze motion and easing, then recreate the sequence in HTML and CSS until the frames match.
   > 推荐理由：把参考视频拆成可度量的动作、时长和缓动，再在 HTML/CSS 里复刻并对帧，适合学动效和交待给 Agent 做还原。

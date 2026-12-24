@@ -1,0 +1,15 @@
+name: break-ui
+url: https://github.com/emilkowalski/skills/tree/main/skills/break-ui
+type: prompt
+category: skill
+blurb: An agent skill that stress-tests a component or screen with worst-case data, such as long names, empty lists, emoji, and non-Latin text, then reports what broke and how to fix it.
+prompt: |
+  Use the break-ui skill to stress-test the target component or screen with worst-case data such as very long names, empty lists, missing fields, emoji, and non-Latin text.
+  Read the full SKILL.md and its bundled CATALOG.md of extreme values first, and follow them:
+  https://github.com/emilkowalski/skills/tree/main/skills/break-ui
+  Render the worst-case states, then report what broke, why, and how to fix it.
+reason: 专门用超长名字、空列表、缺失字段、emoji、非拉丁文字等极端数据去压测组件或页面，把结果放在「Worst case」开关后面渲染，再逐条报告哪里坏了、怎么修，适合交付前排查只在真实数据下才暴露的布局和溢出问题。
+notes: "官方 Skill 名是 break-ui，来源仓库 https://github.com/emilkowalski/skills，作者 Emil Kowalski。规范 URL 用技能目录 https://github.com/emilkowalski/skills/tree/main/skills/break-ui。许可：MIT。安装命令为 npx skills@latest add emilkowalski/skills，也可作为 Claude Code 插件安装（/plugin marketplace add emilkowalski/skills）。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。技能运行时要求先读取同目录的 CATALOG.md（极端数据取值目录，约 8.3 KB），该文件在上游技能目录。SKILL.md 里出现的邮箱（如 acme.com、example.com）是极端数据示例，不是作者联系方式。同仓库另有 emil-design-eng 等 22 个 Skill，本条只收 break-ui。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 67,558 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"

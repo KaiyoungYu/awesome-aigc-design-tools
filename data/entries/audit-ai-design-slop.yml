@@ -1,0 +1,15 @@
+name: audit-ai-design-slop
+url: https://github.com/MengTo/Skills/tree/main/agent-skills/ui/audit-ai-design-slop
+type: prompt
+category: skill
+blurb: An agent skill that audits websites, apps, screenshots, mockups, and design code for harmful AI-design clichés, generic generated defaults, and established UI defects.
+prompt: |
+  Use the audit-ai-design-slop skill to audit the target website, app, screenshot, mockup, or design code for AI-design clichés, generic defaults, and established UI defects.
+  Read the full SKILL.md and the reference files it points to first, and follow them:
+  https://github.com/MengTo/Skills/tree/main/agent-skills/ui/audit-ai-design-slop
+  Report evidence-based findings and a cleanup plan that favors removal, without redesigning the product.
+reason: 审查网站、应用、截图、设计稿或界面代码中的 AI 设计套路、通用生成默认样式和已知 UI 缺陷，给出有依据、以删减为主的清理方案，不擅自重新设计，适合排查「看着像 AI 生成」的界面。
+notes: "官方 Skill 名是 audit-ai-design-slop，来源仓库 https://github.com/MengTo/Skills，作者 Meng To。规范 URL 用技能目录 https://github.com/MengTo/Skills/tree/main/agent-skills/ui/audit-ai-design-slop。许可：MIT。UI Skills 页面给出的安装命令为 npx skills add https://github.com/MengTo/Skills --skill audit-ai-design-slop；仓库 README 写的是把对应 SKILL.md 交给 Codex、Claude Code 或 Cursor 使用。按维护者意见，本条 prompt 只写简短用法，并附上游技能目录链接；完整 SKILL.md 及技能附带的参考文件见该链接。整页或整站审查时要求读取同仓库相邻目录的 ../no-ai-design-slop/ARTICLE.md；同目录另有 REFERENCES.md 和 agents/openai.yaml。这些文件都在上游仓库对应目录。同仓库收录约 310 个 SKILL.md，本条只收 audit-ai-design-slop，不要和同仓库的 no-ai-design-slop 混淆。Gesso-Build/skills 的 anti-slop 是另一个同主题 Skill。来源是 Ian（@ianneo_ai）整理的 Topinspo Skills 页 Review 分类 https://www.topinspo.design/skills?category=Review；按维护者意见先收进 Skills，之后会重新整理分类。2026-12-23 GitHub 显示该仓库约 13,444 star，这是当天计数，不要写成永久数字。"
+pricing: MIT 开源免费
+status: published
+updated: "2026-12-24"
