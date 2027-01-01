@@ -1,0 +1,12 @@
+name: DESIGN:OS Studio
+url: https://github.com/jangtrinh/design-os-studio
+type: single-tool
+category: create
+blurb: Free native interface design tool that opens and saves .fig files and lets coding agents work on the open file through MCP.
+stack:
+  - Rust
+pricing: Free; source-available under PolyForm Shield 1.0.0
+reason: Lets designers edit interface files locally and use coding agents on the same file.
+notes: Free to use; nothing is sold. Source-available under PolyForm Shield 1.0.0.
+status: published
+updated: "2027-01-01"
