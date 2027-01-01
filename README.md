@@ -24,6 +24,11 @@ Collect great AIGC powered ui ux design tools.
   > Stack: React · Pricing: 免费
   > 注意：ReactBits Creative Tools 的独立产品，正式名称是 Center Stage（不是 Center Satge）。
 
+- [DESIGN:OS Studio](https://github.com/jangtrinh/design-os-studio) — Free native interface design tool that opens and saves .fig files and lets coding agents work on the open file through MCP.
+  > 推荐理由：Lets designers edit interface files locally and use coding agents on the same file.
+  > Stack: Rust · Pricing: Free; source-available under PolyForm Shield 1.0.0
+  > 注意：Free to use; nothing is sold. Source-available under PolyForm Shield 1.0.0.
+
 - [Earshot](https://leonxlnx.github.io/earshot-site/) — Ask a coding agent in plain words for UI and product sound effects; it renders from a 922-design catalogue, including a ready ui set of taps, toggles, notifications and errors.
   > 推荐理由：给 UI 微交互补界面声响的 agent 工具：用自然语言要 tap / hover / toggle / success / error 等，自带 ui 套装与 webm/mp3 sprite 导出，和浏览器里调参的 Sound Lab 互补。按 Create 收，作为一条产品，不要拆成 Skills，也不要放到 Plugins。
   > Pricing: MIT 开源免费；渲染出的音效可商用、无需署名
